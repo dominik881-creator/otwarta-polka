@@ -7953,6 +7953,61 @@
     "https://dl.flathub.org/media/net/ptilouk/nokta/ae1abc141574b82862ae139821623704/screenshots/image-3_624x351@1.png",
     "https://dl.flathub.org/media/net/ptilouk/nokta/ae1abc141574b82862ae139821623704/screenshots/image-4_624x351@1.png"
    ]
+  },
+  "dev.edfloreshz.Tasks": {
+   "strona": "https://tasks.edfloreshz.dev/",
+   "kod": "https://github.com/cosmic-ext-orbit/cosmic-ext-tasks",
+   "screens": [
+    "https://dl.flathub.org/media/dev/edfloreshz/Tasks/c61ce00ce358daf2c246635561491c7c/screenshots/image-1_624x567@1.png",
+    "https://dl.flathub.org/media/dev/edfloreshz/Tasks/c61ce00ce358daf2c246635561491c7c/screenshots/image-2_624x567@1.png",
+    "https://dl.flathub.org/media/dev/edfloreshz/Tasks/c61ce00ce358daf2c246635561491c7c/screenshots/image-3_624x567@1.png",
+    "https://dl.flathub.org/media/dev/edfloreshz/Tasks/c61ce00ce358daf2c246635561491c7c/screenshots/image-4_624x567@1.png"
+   ]
+  },
+  "org.beeref.BeeRef": {
+   "strona": "https://beeref.org/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/beeref/BeeRef/c9567d13535c0acaed6269bdf9e9ab3d/screenshots/image-1_624x312@1.png"
+   ]
+  },
+  "dev.skynomads.Seabird": {
+   "strona": "https://getseabird.github.io/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/dev/skynomads/Seabird/ea963f80ec94517a009fd73961e1d27a/screenshots/image-1_624x401@1.png"
+   ]
+  },
+  "page.codeberg.M23Snezhok.Vinyl": {
+   "strona": "https://codeberg.org/M23Snezhok/Vinyl",
+   "kod": "https://codeberg.org/M23Snezhok/Vinyl",
+   "screens": [
+    "https://dl.flathub.org/media/page/codeberg/M23Snezhok.Vinyl/49ab71558ce5dcbf000a2344f825ab6f/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/page/codeberg/M23Snezhok.Vinyl/49ab71558ce5dcbf000a2344f825ab6f/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/page/codeberg/M23Snezhok.Vinyl/49ab71558ce5dcbf000a2344f825ab6f/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/page/codeberg/M23Snezhok.Vinyl/49ab71558ce5dcbf000a2344f825ab6f/screenshots/image-4_orig.png"
+   ]
+  },
+  "re.sonny.Eloquent": {
+   "strona": "https://eloquent.sonny.re",
+   "kod": "https://eloquent.sonny.re/source",
+   "screens": [
+    "https://dl.flathub.org/media/re/sonny/Eloquent/75541daeb9c1941bba772ba95f590b6f/screenshots/image-1_624x488@1.png"
+   ]
+  },
+  "com.ultimaker.cura": {
+   "strona": "https://ultimaker.com/en/software/ultimaker-cura",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/ultimaker/cura.desktop/94b22455423f9270cbeeb5ad7efde85a/screenshots/image-1_624x351@1.png"
+   ]
+  },
+  "org.gnunet.Messenger": {
+   "strona": "https://www.gnunet.org",
+   "kod": "https://git.gnunet.org/messenger-gtk.git",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnunet/Messenger/1aada9fd121c7c874d6028b1842708bc/screenshots/image-1_624x442@1.png"
+   ]
   }
  },
  "opisy": {
@@ -15016,6 +15071,48 @@
    "haslo": "Zbiór edukacyjnych zasobów",
    "opis": "Endless Key oferuje bezpieczny dostęp do materiałów edukacyjnych z różnych dziedzin. Zawiera filmy, e-booki i zadania dla uczniów 5–9 klasy.",
    "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:dev.edfloreshz.Tasks": {
+   "haslo": "Zarządzaj zadaniami w prosty sposób",
+   "opis": "Aplikacja do listy zadań, pozwala szybko dodawać, oznaczać i usuwać zadania. Działa na Linuxie i obsługuje skróty klawiszowe oraz emotikony. Idealna dla osób potrzebujących lekkiego narzędzia do organizacji pracy.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.beeref.BeeRef": {
+   "haslo": "Przeglądaj obrazy referencyjne bez rozpraszania",
+   "opis": "BeeRef umożliwia szybkie układanie i podglądanie obrazów, które pomagają w twórczym procesie. Interfejs jest minimalistyczny, by nie przeszkadzać w pracy. Przeznaczona dla grafików i ilustratorów.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:dev.skynomads.Seabird": {
+   "haslo": "Zarządzaj klastrami Kubernetes w GNOME",
+   "opis": "Seabird to IDE dla Kubernetes, które pozwala eksplorować i modyfikować klastry z poziomu pulpitowego środowiska GNOME. Zawiera terminal, logi i edytor zasobów. Dla programistów i administratorów systemów.",
+   "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:page.codeberg.M23Snezhok.Vinyl": {
+   "haslo": "Odtwarzaj muzykę z prostym interfejsem",
+   "opis": "Vinyl to odtwarzacz muzyki zintegrowany z GNOME, obsługujący standard MPRIS i teksty piosenek w formacie .lrc. Zapewnia czysty, przyjazny interfejs. Dla użytkowników poszukujących lekkiego odtwarzacza.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:re.sonny.Eloquent": {
+   "haslo": "Popraw błędy w wielu językach offline",
+   "opis": "Eloquent sprawdza teksty w ponad 20 językach, wykrywając błędy, których zwykły korektor nie zauważy. Działa całkowicie offline dzięki serwerowi LanguageTool. Przydatne dla pisarzy i redaktorów.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:com.ultimaker.cura": {
+   "haslo": "Przygotuj modele do druku 3D",
+   "opis": "Cura to program, który dzieli modele 3D na warstwy i generuje instrukcje dla drukarki. Dostarcza gotowe profile dla różnych drukarek i materiałów. Ułatwia drukowanie bez konieczności ręcznej konfiguracji.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.gnunet.Messenger": {
+   "haslo": "Bezpieczna komunikacja w sieci GNUnet",
+   "opis": "Messenger-GTK to aplikacja do czatów prywatnych i grupowych, wykorzystująca sieć GNUnet. Umożliwia wysyłanie wiadomości tekstowych, głosowych i plików. Zapewnia prywatność i bezpieczeństwo użytkowników.",
+   "kategoria": "Prywatność i bezpieczeństwo",
    "zamiennik": ""
   }
  }
