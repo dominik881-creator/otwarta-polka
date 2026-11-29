@@ -8008,6 +8008,99 @@
    "screens": [
     "https://dl.flathub.org/media/org/gnunet/Messenger/1aada9fd121c7c874d6028b1842708bc/screenshots/image-1_624x442@1.png"
    ]
+  },
+  "io.github.smolblackcat.Progress": {
+   "strona": "https://github.com/smolBlackCat/progress-tracker",
+   "kod": "https://github.com/smolBlackCat/progress-tracker",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/smolblackcat.Progress/2c282fd926eea9b0db1ad9faf84dba67/screenshots/image-1_624x473@1.png",
+    "https://dl.flathub.org/media/io/github/smolblackcat.Progress/2c282fd926eea9b0db1ad9faf84dba67/screenshots/image-2_624x458@1.png",
+    "https://dl.flathub.org/media/io/github/smolblackcat.Progress/2c282fd926eea9b0db1ad9faf84dba67/screenshots/image-3_624x473@1.png",
+    "https://dl.flathub.org/media/io/github/smolblackcat.Progress/2c282fd926eea9b0db1ad9faf84dba67/screenshots/image-4_624x473@1.png"
+   ]
+  },
+  "com.github.ADBeveridge.Raider": {
+   "strona": "https://apps.gnome.org/Raider",
+   "kod": "https://github.com/ADBeveridge/raider",
+   "screens": [
+    "https://dl.flathub.org/media/com/github/ADBeveridge.Raider/1c2d1d3bc7113544417e93d0eb7f63bb/screenshots/image-1_624x488@1.png"
+   ]
+  },
+  "com.belmoussaoui.Obfuscate": {
+   "strona": "https://gitlab.gnome.org/World/obfuscate/",
+   "kod": "https://gitlab.gnome.org/World/obfuscate/",
+   "screens": [
+    "https://dl.flathub.org/media/com/belmoussaoui/Obfuscate/6158683998afcea6f4167dc6eb648b97/screenshots/image-1_624x720@1.png"
+   ]
+  },
+  "org.gnome.SoundRecorder": {
+   "strona": "https://wiki.gnome.org/Apps/SoundRecorder",
+   "kod": "https://gitlab.gnome.org/World/vocalis/",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/SoundRecorder.desktop/727f33e332c4af069e6a7056e0fac952/screenshots/image-1_624x416@1.png",
+    "https://dl.flathub.org/media/org/gnome/SoundRecorder.desktop/727f33e332c4af069e6a7056e0fac952/screenshots/image-2_624x416@1.png"
+   ]
+  },
+  "cz.krupkat.Xpano": {
+   "strona": "https://krupkat.github.io/xpano/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/cz/krupkat/Xpano/54a4737440c8f2a528f99d6daac565b4/screenshots/image-1_624x436@1.png",
+    "https://dl.flathub.org/media/cz/krupkat/Xpano/54a4737440c8f2a528f99d6daac565b4/screenshots/image-2_624x436@1.png",
+    "https://dl.flathub.org/media/cz/krupkat/Xpano/54a4737440c8f2a528f99d6daac565b4/screenshots/image-3_624x436@1.png",
+    "https://dl.flathub.org/media/cz/krupkat/Xpano/54a4737440c8f2a528f99d6daac565b4/screenshots/image-4_624x436@1.png"
+   ]
+  },
+  "com.belmoussaoui.ashpd.demo": {
+   "strona": "https://github.com/bilelmoussaoui/ashpd",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/belmoussaoui/ashpd.demo/e07db97781aa8ae4461f40ee888c6305/screenshots/image-1_624x519@1.png",
+    "https://dl.flathub.org/media/com/belmoussaoui/ashpd.demo/e07db97781aa8ae4461f40ee888c6305/screenshots/image-2_624x519@1.png",
+    "https://dl.flathub.org/media/com/belmoussaoui/ashpd.demo/e07db97781aa8ae4461f40ee888c6305/screenshots/image-3_624x519@1.png"
+   ]
+  },
+  "org.kde.keysmith": {
+   "strona": "https://apps.kde.org/keysmith/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/keysmith/691cebc3512e254f330ee58db623fb0b/screenshots/image-1_orig.png"
+   ]
+  },
+  "com.ranfdev.Geopard": {
+   "strona": "https://ranfdev.com/projects/Geopard",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/ranfdev/Geopard/2d0667d74a28601790d880f66b6def7f/screenshots/image-1_624x440@1.png",
+    "https://dl.flathub.org/media/com/ranfdev/Geopard/2d0667d74a28601790d880f66b6def7f/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/com/ranfdev/Geopard/2d0667d74a28601790d880f66b6def7f/screenshots/image-3_orig.png"
+   ]
+  },
+  "net.sourceforge.lgames.LMarbles": {
+   "strona": "https://lgames.sourceforge.io/LMarbles/",
+   "kod": "https://sourceforge.net/p/lgames/code/HEAD/tree/trunk/lmarbles/",
+   "screens": [
+    "https://dl.flathub.org/media/net/sourceforge/lgames.LMarbles/29b4d5bc2c49a4682c7a483e81124580/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/net/sourceforge/lgames.LMarbles/29b4d5bc2c49a4682c7a483e81124580/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/net/sourceforge/lgames.LMarbles/29b4d5bc2c49a4682c7a483e81124580/screenshots/image-3_orig.png"
+   ]
+  },
+  "fr.cnil.PIA": {
+   "strona": "https://www.cnil.fr/fr/outil-pia-telechargez-et-installez-le-logiciel-de-la-cnil",
+   "kod": "https://github.com/LINCnil/pia",
+   "screens": [
+    "https://dl.flathub.org/media/fr/cnil/PIA/ab4769b538ca59b67d88681cf95ebea0/screenshots/image-1_624x390@1.png"
+   ]
+  },
+  "com.naps2.Naps2": {
+   "strona": "https://www.naps2.com",
+   "kod": "https://github.com/cyanfish/naps2",
+   "screens": [
+    "https://dl.flathub.org/media/com/naps2/Naps2/5a71037c273832c0fa151e41005fa959/screenshots/image-1_624x312@1.png",
+    "https://dl.flathub.org/media/com/naps2/Naps2/5a71037c273832c0fa151e41005fa959/screenshots/image-2_624x520@1.png",
+    "https://dl.flathub.org/media/com/naps2/Naps2/5a71037c273832c0fa151e41005fa959/screenshots/image-3_624x411@1.png",
+    "https://dl.flathub.org/media/com/naps2/Naps2/5a71037c273832c0fa151e41005fa959/screenshots/image-4_624x387@1.png"
+   ]
   }
  },
  "opisy": {
@@ -15113,6 +15206,132 @@
    "haslo": "Bezpieczna komunikacja w sieci GNUnet",
    "opis": "Messenger-GTK to aplikacja do czatów prywatnych i grupowych, wykorzystująca sieć GNUnet. Umożliwia wysyłanie wiadomości tekstowych, głosowych i plików. Zapewnia prywatność i bezpieczeństwo użytkowników.",
    "kategoria": "Prywatność i bezpieczeństwo",
+   "zamiennik": ""
+  },
+  "flathub:net.sourceforge.lgames.LMarbles": {
+   "haslo": "Gra logiczna z kulkami",
+   "opis": "LMarbles to gra polegająca na układaniu kul w określone kształty w ograniczonym czasie. Działa na systemie Linux i wymaga myślenia przestrzennego. Nie ma reklam i jest darmowa.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "fdroid:org.kiwix.kiwixmobile.standalone": {
+   "haslo": "Czytanie Wikipedii offline",
+   "opis": "Kiwix pozwala na przeglądanie Wikipedia i innych stron bez połączenia z internetem. Dane są przechowywane w skompresowanym formacie ZIM na urządzeniu. Idealne przy słabym sygnale.",
+   "kategoria": "Czytanie",
+   "zamiennik": ""
+  },
+  "flathub:fr.cnil.PIA": {
+   "haslo": "Ocena ryzyka danych osobowych",
+   "opis": "PIA to narzędzie pomagające firmom przeprowadzić ocenę wpływu na ochronę danych zgodnie z GDPR. Dostarcza szablony i instrukcje krok po kroku. Dostępne na Linux.",
+   "kategoria": "Prywatność i bezpieczeństwo",
+   "zamiennik": ""
+  },
+  "flathub:com.naps2.Naps2": {
+   "haslo": "Skanowanie dokumentów do PDF",
+   "opis": "NAPS2 umożliwia skanowanie z drukarek USB i sieciowych, a następnie zapisanie wyników w PDF, TIFF, JPEG czy PNG. Można łatwo przyciąć, obrócić i poprawić kontrast. Działa na Linux.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "fdroid:com.wasimaster.wmkeyboard": {
+   "haslo": "Klawiatura offline z 955 językami",
+   "opis": "WM Keyboard to prywatna klawiatura na Androida, która działa całkowicie offline. Obsługuje przewidywanie, korektę i transliterację w ponad 1500 językach. Nie wysyła danych do serwera.",
+   "kategoria": "Komunikacja",
+   "zamiennik": ""
+  },
+  "fdroid:com.tharunbirla.librecuts": {
+   "haslo": "Edytor wideo bez reklam",
+   "opis": "LibreCuts to otwarty edytor wideo na Androida, pozwalający przycinać, łączyć i dodawać nakładki tekstowe. Wersja beta może zawierać błędy, ale działa całkowicie na urządzeniu.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "fdroid:io.github.jqssun.airplay": {
+   "haslo": "Odbiornik AirPlay na Androida",
+   "opis": "AirPlay Server umożliwia odbieranie strumieni wideo i audio z urządzeń Apple. Obsługuje H.264, H.265 oraz AAC. Działa na Androidzie i Android TV.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "fdroid:chromahub.rhythm.app": {
+   "haslo": "Odtwarzacz muzyki bez reklam",
+   "opis": "Rhythm to otwarty odtwarzacz muzyki na Androida, obsługujący lokalne pliki i streaming. Zapewnia wysoką jakość dźwięku i 10‑bandowy equalizer. Nie ma śledzenia użytkownika.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "fdroid:jp.nonbili.nora": {
+   "haslo": "Przeglądarka społecznościowa bez reklam",
+   "opis": "Nora łączy w jednej aplikacji Instagram, X, Reddit, TikTok i inne. Umożliwia logowanie się do wielu kont i przeglądanie treści bez algorytmów. Idealna dla osób, które chcą mieć wszystko pod ręką.",
+   "kategoria": "Internet i przeglądarki",
+   "zamiennik": ""
+  },
+  "fdroid:com.sosauce.cutemusic": {
+   "haslo": "Lokalny odtwarzacz muzyki z equalizerem",
+   "opis": "Chocola to lekki odtwarzacz, który odtwarza pliki z pamięci telefonu. Ma wbudowany equalizer i szybkie wyszukiwanie. Nie wymaga dodatkowych uprawnień.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.smolblackcat.Progress": {
+   "haslo": "Tabliczka Kanban do zarządzania zadaniami",
+   "opis": "Progress pozwala tworzyć kolumny i karty, aby śledzić postępy projektów. Prosty interfejs sprawia, że łatwo planować cele osobiste i zawodowe.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:com.github.ADBeveridge.Raider": {
+   "haslo": "Bezpieczne usuwanie plików",
+   "opis": "File Shredder nadpisuje dane, aby uniemożliwić ich odzyskanie. Działa najlepiej na tradycyjnych dyskach twardych, ale zwiększa bezpieczeństwo na SSD.",
+   "kategoria": "Prywatność i bezpieczeństwo",
+   "zamiennik": ""
+  },
+  "flathub:com.belmoussaoui.Obfuscate": {
+   "haslo": "Redagowanie zdjęć w celu ukrycia danych",
+   "opis": "Obfuscate pozwala wymazać wrażliwe informacje z obrazów, np. numery telefonów czy adresy. Prosty interfejs i szybka obróbka.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.SoundRecorder": {
+   "haslo": "Rejestrator dźwięku dla GNOME",
+   "opis": "Sound Recorder umożliwia nagrywanie i odtwarzanie dźwięku w kilku formatach. Ma podstawowe narzędzia do edycji i tworzenia notatek głosowych.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:cz.krupkat.Xpano": {
+   "haslo": "Łatwe tworzenie panoram z kilku zdjęć",
+   "opis": "Xpano automatycznie łączy zdjęcia w panoramy, pozwala podglądać wynik i wybrać projekcję. Eksportuje obrazy w pełnej rozdzielczości z metadanymi.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:com.belmoussaoui.ashpd.demo": {
+   "haslo": "Demo portali 3D w aplikacji",
+   "opis": "ASHPD Demo pokazuje, jak tworzyć i przeglądać portale w środowisku 3D. Używa biblioteki ASHPD do renderowania.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.keysmith": {
+   "haslo": "Generator kodów 2FA dla Linuxa",
+   "opis": "Keysmith tworzy jednorazowe kody do logowania dwuskładnikowego. Używa czasu i hasła, by generować tokeny. Przydatny dla osób korzystających z 2FA na komputerach i telefonach.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:com.ranfdev.Geopard": {
+   "haslo": "Przeglądarka Gemini dla Linuxa",
+   "opis": "Geopard pozwala przeglądać strony Gemini – lekką alternatywę dla WWW. Obsługuje kolory, szybkie ładowanie i buforowanie. Idealny dla osób szukających prostego i szybkie przeglądania treści.",
+   "kategoria": "Internet i przeglądarki",
+   "zamiennik": ""
+  },
+  "fdroid:com.orgzlyrevived": {
+   "haslo": "Notatnik w formacie Org-mode na Androida",
+   "opis": "Orgzly Revived to aplikacja do tworzenia notatek i list zadań w formacie Org-mode. Pliki są przechowywane w zwykłym tekście i mogą synchronizować się z urządzeniem lub WebDAV. Dobrze nadaje się do planowania projektów i pisania dokumentów.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "fdroid:com.caydey.ffshare": {
+   "haslo": "Kompresja multimediów przed udostępnieniem",
+   "opis": "FFShare zmniejsza rozmiar zdjęć, filmów i dźwięków przy pomocy ffmpeg, usuwając jednocześnie metadane. Po kompresji pojawia się nowy dialog udostępniania z zmniejszonym plikiem. Ułatwia wysyłanie dużych plików.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "fdroid:com.mantz_it.rfanalyzer": {
+   "haslo": "Analizator widma SDR na Androida",
+   "opis": "RF Analyzer zamienia telefon w analizator widma dla urządzeń SDR (RTL‑SDR, HackRF, Airspy). Pozwala wizualizować i słyszeć sygnały radiowe w czasie rzeczywistym. Przydatny dla hobbystów i amatorów radiowych.",
+   "kategoria": "Nauka i edukacja",
    "zamiennik": ""
   }
  }
