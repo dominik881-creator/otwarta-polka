@@ -8101,6 +8101,41 @@
     "https://dl.flathub.org/media/com/naps2/Naps2/5a71037c273832c0fa151e41005fa959/screenshots/image-3_624x411@1.png",
     "https://dl.flathub.org/media/com/naps2/Naps2/5a71037c273832c0fa151e41005fa959/screenshots/image-4_624x387@1.png"
    ]
+  },
+  "com.play0ad.zeroad": {
+   "strona": "https://play0ad.com/",
+   "kod": "https://gitea.wildfiregames.com/0ad/0ad",
+   "screens": [
+    "https://dl.flathub.org/media/com/play0ad/zeroad/fc68768a9464543510de651f0390401c/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/com/play0ad/zeroad/fc68768a9464543510de651f0390401c/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/com/play0ad/zeroad/fc68768a9464543510de651f0390401c/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/com/play0ad/zeroad/fc68768a9464543510de651f0390401c/screenshots/image-4_624x351@1.png"
+   ]
+  },
+  "io.github.leolost2605.gradebook": {
+   "strona": "https://github.com/leolost2605/Gradebook",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/leolost2605.gradebook/f213f420055e02e8d4f576790bccec9b/screenshots/image-1_624x440@1.png",
+    "https://dl.flathub.org/media/io/github/leolost2605.gradebook/f213f420055e02e8d4f576790bccec9b/screenshots/image-2_624x440@1.png",
+    "https://dl.flathub.org/media/io/github/leolost2605.gradebook/f213f420055e02e8d4f576790bccec9b/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/io/github/leolost2605.gradebook/f213f420055e02e8d4f576790bccec9b/screenshots/image-4_orig.png"
+   ]
+  },
+  "org.turbowarp.TurboWarp": {
+   "strona": "https://desktop.turbowarp.org/",
+   "kod": "https://github.com/TurboWarp/desktop",
+   "screens": [
+    "https://dl.flathub.org/media/org/turbowarp/TurboWarp/800be880ff57ef9aa75e3b927db01e4e/screenshots/image-1_624x397@1.png",
+    "https://dl.flathub.org/media/org/turbowarp/TurboWarp/800be880ff57ef9aa75e3b927db01e4e/screenshots/image-2_624x397@1.png"
+   ]
+  },
+  "io.github.nabbisen.Logolig": {
+   "strona": "https://github.com/nabbisen/logolig",
+   "kod": "https://github.com/nabbisen/logolig",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/nabbisen.Logolig/dd51c67aac2e34ec7a339c3c5ec23a1a/screenshots/image-1_624x685@1.png"
+   ]
   }
  },
  "opisy": {
@@ -15332,6 +15367,30 @@
    "haslo": "Analizator widma SDR na Androida",
    "opis": "RF Analyzer zamienia telefon w analizator widma dla urządzeń SDR (RTL‑SDR, HackRF, Airspy). Pozwala wizualizować i słyszeć sygnały radiowe w czasie rzeczywistym. Przydatny dla hobbystów i amatorów radiowych.",
    "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.nabbisen.Logolig": {
+   "haslo": "Tworzy zestaw ikon z jednego logo",
+   "opis": "Program zamienia pojedynczy plik z logo na wszystkie potrzebne ikony strony: favicon.ico, PNG w różnych rozmiarach, Apple touch icon, SVG i fragment kodu HTML. Umożliwia też generowanie manifestu i zestawów dla Microsoft Store. Działa na Linuxie.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.leolost2605.gradebook": {
+   "haslo": "Śledzenie ocen w szkole",
+   "opis": "Aplikacja pozwala wprowadzać oceny, przypisywać je do kategorii z różnym ważeniem i automatycznie oblicza średnią. Można dodawać notatki, które pomogą w przyszłości poprawić wyniki. Ułatwia kontrolę postępów w kursach.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:org.turbowarp.TurboWarp": {
+   "haslo": "Szybsza wersja Scratcha",
+   "opis": "TurboWarp to modyfikacja Scratcha, która przyspiesza uruchamianie projektów nawet do 100‑krotnie. Dostarcza tryb ciemny, dodatkowe wtyczki i lepszą integrację z systemem plików. Umożliwia tworzenie gier, animacji i historii.",
+   "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:com.play0ad.zeroad": {
+   "haslo": "Strategia czasu rzeczywistego o starożytnej tematyce",
+   "opis": "Gra 0 A.D. pozwala budować imperia i prowadzić bitwy w starożytnych cywilizacjach. Każda frakcja ma unikalne jednostki i budynki. Gra skupia się na realistycznej ekonomii i taktyce.",
+   "kategoria": "Gry",
    "zamiennik": ""
   }
  }
