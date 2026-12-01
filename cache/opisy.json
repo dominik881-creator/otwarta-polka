@@ -8136,6 +8136,62 @@
    "screens": [
     "https://dl.flathub.org/media/io/github/nabbisen.Logolig/dd51c67aac2e34ec7a339c3c5ec23a1a/screenshots/image-1_624x685@1.png"
    ]
+  },
+  "de.schmidhuberj.tubefeeder": {
+   "strona": "https://mobile.schmidhuberj.de/pipeline/",
+   "kod": "https://gitlab.com/schmiddi-on-mobile/pipeline",
+   "screens": [
+    "https://dl.flathub.org/media/de/schmidhuberj/tubefeeder/45db447c011efdb7e9335eea7fd7ee6b/screenshots/image-1_624x341@1.png",
+    "https://dl.flathub.org/media/de/schmidhuberj/tubefeeder/45db447c011efdb7e9335eea7fd7ee6b/screenshots/image-2_624x341@1.png",
+    "https://dl.flathub.org/media/de/schmidhuberj/tubefeeder/45db447c011efdb7e9335eea7fd7ee6b/screenshots/image-3_624x341@1.png",
+    "https://dl.flathub.org/media/de/schmidhuberj/tubefeeder/45db447c011efdb7e9335eea7fd7ee6b/screenshots/image-4_624x341@1.png"
+   ]
+  },
+  "org.gaphor.Gaphor": {
+   "strona": "https://gaphor.org",
+   "kod": "https://github.com/gaphor/gaphor",
+   "screens": [
+    "https://dl.flathub.org/media/org/gaphor/Gaphor/6e5c5dd8f32d9b9f8da18b61aa1f8c64/screenshots/image-1_624x368@1.png",
+    "https://dl.flathub.org/media/org/gaphor/Gaphor/6e5c5dd8f32d9b9f8da18b61aa1f8c64/screenshots/image-2_624x413@1.png",
+    "https://dl.flathub.org/media/org/gaphor/Gaphor/6e5c5dd8f32d9b9f8da18b61aa1f8c64/screenshots/image-3_624x311@1.png",
+    "https://dl.flathub.org/media/org/gaphor/Gaphor/6e5c5dd8f32d9b9f8da18b61aa1f8c64/screenshots/image-4_624x392@1.png"
+   ]
+  },
+  "org.nickvision.tagger": {
+   "strona": "https://github.com/NickvisionApps/Tagger",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/nickvision/tagger/c836db03b3db12f5e7b02c0db725335a/screenshots/image-1_624x478@1.png",
+    "https://dl.flathub.org/media/org/nickvision/tagger/c836db03b3db12f5e7b02c0db725335a/screenshots/image-2_624x478@1.png",
+    "https://dl.flathub.org/media/org/nickvision/tagger/c836db03b3db12f5e7b02c0db725335a/screenshots/image-3_624x478@1.png",
+    "https://dl.flathub.org/media/org/nickvision/tagger/c836db03b3db12f5e7b02c0db725335a/screenshots/image-4_624x478@1.png"
+   ]
+  },
+  "dev.geopjr.Archives": {
+   "strona": "https://archives.geopjr.dev/",
+   "kod": "https://codeberg.org/GeopJr/Archives",
+   "screens": [
+    "https://dl.flathub.org/media/dev/geopjr/Archives/9120514f4443b791a127734be75e0943/screenshots/image-1_624x457@1.png",
+    "https://dl.flathub.org/media/dev/geopjr/Archives/9120514f4443b791a127734be75e0943/screenshots/image-2_624x457@1.png",
+    "https://dl.flathub.org/media/dev/geopjr/Archives/9120514f4443b791a127734be75e0943/screenshots/image-3_orig.png"
+   ]
+  },
+  "dev.gbstudio.gb-studio": {
+   "strona": "https://www.gbstudio.dev",
+   "kod": "https://github.com/chrismaltby/gb-studio",
+   "screens": [
+    "https://dl.flathub.org/media/dev/gbstudio/gb-studio/02e81ea937c5ecb8b9f8409b7f36d471/screenshots/image-2_624x454@1.png",
+    "https://dl.flathub.org/media/dev/gbstudio/gb-studio/02e81ea937c5ecb8b9f8409b7f36d471/screenshots/image-3_624x453@1.png",
+    "https://dl.flathub.org/media/dev/gbstudio/gb-studio/02e81ea937c5ecb8b9f8409b7f36d471/screenshots/image-4_624x453@1.png",
+    "https://dl.flathub.org/media/dev/gbstudio/gb-studio/02e81ea937c5ecb8b9f8409b7f36d471/screenshots/image-5_624x453@1.png"
+   ]
+  },
+  "com.github.marhkb.Pods": {
+   "strona": "https://github.com/marhkb/pods",
+   "kod": "https://github.com/marhkb/pods",
+   "screens": [
+    "https://dl.flathub.org/media/com/github/marhkb.Pods/174d7d5765473728cf0f454457f98b19/screenshots/image-1_624x457@1.png"
+   ]
   }
  },
  "opisy": {
@@ -15391,6 +15447,42 @@
    "haslo": "Strategia czasu rzeczywistego o starożytnej tematyce",
    "opis": "Gra 0 A.D. pozwala budować imperia i prowadzić bitwy w starożytnych cywilizacjach. Każda frakcja ma unikalne jednostki i budynki. Gra skupia się na realistycznej ekonomii i taktyce.",
    "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:de.schmidhuberj.tubefeeder": {
+   "haslo": "Oglądaj i pobieraj filmy z YouTube i PeerTube w jednym miejscu",
+   "opis": "Pipeline pozwala na przeglądanie i pobieranie filmów z YouTube oraz PeerTube bez konieczności przechodzenia między stronami. Umożliwia subskrypcję kanałów, agregację wideo w jednym kanale oraz filtrowanie niechcianych treści. Działa na dowolnym ekranie dzięki adaptacyjnemu interfejsowi.",
+   "kategoria": "Internet i przeglądarki",
+   "zamiennik": ""
+  },
+  "flathub:org.gaphor.Gaphor": {
+   "haslo": "Narzędzie do tworzenia diagramów UML i SysML",
+   "opis": "Gaphor umożliwia tworzenie modeli UML, SysML, RAAML i C4 w prosty sposób. Program obsługuje pełny model danych UML 2, więc można tworzyć złożone diagramy. Jest przeznaczony dla początkujących i zaawansowanych użytkowników.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:org.nickvision.tagger": {
+   "haslo": "Edytuj tagi i okładki muzyki w wielu plikach jednocześnie",
+   "opis": "Tagger obsługuje popularne formaty audio (mp3, flac, wav, itp.) i pozwala na edycję tagów oraz okładek albumów w wielu plikach naraz. Można także importować i eksportować teksty piosenek w formacie LRC oraz konwertować nazwy plików na tagi i odwrotnie. Program korzysta z MusicBrainz do wyszukiwania informacji o utworach.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:dev.geopjr.Archives": {
+   "haslo": "Twórz i przeglądaj archiwa stron internetowych",
+   "opis": "Archives pozwala zapisywać dowolne strony internetowe wraz z zasobami w formacie HTML/ZIP, który można otworzyć w przeglądarce lub rozpakować. Program obsługuje także formaty WARC, WACZ, HAR i ZIM. Umożliwia przechowywanie stron, które mogą zostać usunięte z sieci.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:dev.gbstudio.gb-studio": {
+   "haslo": "Twórz gry na Game Boy bez kodowania",
+   "opis": "GB Studio to kreator gier na platformę Game Boy, który wykorzystuje przeciągnij-i-upuść oraz prosty skrypt. Użytkownicy bez doświadczenia programistycznego mogą tworzyć gry, a zaawansowani mają dostęp do kodu C i asemblera. Wynikowe pliki można uruchomić w emulatorze lub na stronie internetowej.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:com.github.marhkb.Pods": {
+   "haslo": "Zarządzaj kontenerami Podman/Docker z GNOME UI",
+   "opis": "Pods to graficzny interfejs do Podman i Docker, który pozwala na podłączanie się do lokalnych i zdalnych instancji, przeglądanie obrazów, kontenerów i podów oraz monitorowanie logów i procesów. Interfejs oparty jest na bibliotece libadwaita i spełnia wytyczne GNOME.",
+   "kategoria": "System",
    "zamiennik": ""
   }
  }
