@@ -8192,6 +8192,91 @@
    "screens": [
     "https://dl.flathub.org/media/com/github/marhkb.Pods/174d7d5765473728cf0f454457f98b19/screenshots/image-1_624x457@1.png"
    ]
+  },
+  "org.kde.falkon": {
+   "strona": "https://falkon.org",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/falkon.desktop/3aa1ae8e7d9cd13518c1bd8d2703face/screenshots/image-1_624x419@1.png"
+   ]
+  },
+  "com.beavernotes.beavernotes": {
+   "strona": "https://beavernotes.com",
+   "kod": "https://github.com/Beaver-Notes/Beaver-Notes",
+   "screens": [
+    "https://dl.flathub.org/media/com/beavernotes/beavernotes/2203a8809309411d1987a717dcf60a70/screenshots/image-1_624x381@1.png",
+    "https://dl.flathub.org/media/com/beavernotes/beavernotes/2203a8809309411d1987a717dcf60a70/screenshots/image-2_624x381@1.png"
+   ]
+  },
+  "io.github.tobagin.sonar": {
+   "strona": "https://github.com/tobagin/sonar",
+   "kod": "https://github.com/tobagin/sonar",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/tobagin.sonar/0c96428ba602104c3bdea35f1e1f670f/screenshots/image-1_624x479@1.png",
+    "https://dl.flathub.org/media/io/github/tobagin.sonar/0c96428ba602104c3bdea35f1e1f670f/screenshots/image-2_624x479@1.png",
+    "https://dl.flathub.org/media/io/github/tobagin.sonar/0c96428ba602104c3bdea35f1e1f670f/screenshots/image-3_624x479@1.png",
+    "https://dl.flathub.org/media/io/github/tobagin.sonar/0c96428ba602104c3bdea35f1e1f670f/screenshots/image-4_624x479@1.png"
+   ]
+  },
+  "com.toolstack.Folio": {
+   "strona": "https://github.com/toolstack/Folio",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/toolstack/Folio/ded7a90c389b6f92f62850de9650b6a5/screenshots/image-1_624x436@1.png",
+    "https://dl.flathub.org/media/com/toolstack/Folio/ded7a90c389b6f92f62850de9650b6a5/screenshots/image-2_624x436@1.png",
+    "https://dl.flathub.org/media/com/toolstack/Folio/ded7a90c389b6f92f62850de9650b6a5/screenshots/image-3_624x624@1.png",
+    "https://dl.flathub.org/media/com/toolstack/Folio/ded7a90c389b6f92f62850de9650b6a5/screenshots/image-4_624x477@1.png"
+   ]
+  },
+  "com.belmoussaoui.Decoder": {
+   "strona": "https://apps.gnome.org/Decoder/",
+   "kod": "https://gitlab.gnome.org/World/decoder/",
+   "screens": [
+    "https://dl.flathub.org/media/com/belmoussaoui/Decoder/e3f41d77a8ed9bf018d93b5c3dee25a5/screenshots/image-1_624x685@1.png",
+    "https://dl.flathub.org/media/com/belmoussaoui/Decoder/e3f41d77a8ed9bf018d93b5c3dee25a5/screenshots/image-2_624x685@1.png",
+    "https://dl.flathub.org/media/com/belmoussaoui/Decoder/e3f41d77a8ed9bf018d93b5c3dee25a5/screenshots/image-3_624x685@1.png"
+   ]
+  },
+  "com.sidevesh.Luminance": {
+   "strona": "https://github.com/sidevesh/Luminance",
+   "kod": "https://github.com/sidevesh/Luminance",
+   "screens": [
+    "https://dl.flathub.org/media/com/sidevesh/Luminance/2330e81b3b5fab9b08653b97224e69d2/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/com/sidevesh/Luminance/2330e81b3b5fab9b08653b97224e69d2/screenshots/image-2_624x351@1.png"
+   ]
+  },
+  "org.kde.kile": {
+   "strona": "https://kile.sourceforge.io",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/kile/e620fdae38f24103ed09f88b78cea9de/screenshots/image-1_orig.png"
+   ]
+  },
+  "page.kramo.Sly": {
+   "strona": "https://kramo.page/sly",
+   "kod": "https://git.kramo.page/sly",
+   "screens": [
+    "https://dl.flathub.org/media/page/kramo/Sly/45b1b39cde482a4dc562c5dbba6ab0b3/screenshots/image-1_624x427@1.png",
+    "https://dl.flathub.org/media/page/kramo/Sly/45b1b39cde482a4dc562c5dbba6ab0b3/screenshots/image-2_624x427@1.png",
+    "https://dl.flathub.org/media/page/kramo/Sly/45b1b39cde482a4dc562c5dbba6ab0b3/screenshots/image-3_624x1206@1.png"
+   ]
+  },
+  "com.github.finefindus.eyedropper": {
+   "strona": "https://apps.gnome.org/Eyedropper",
+   "kod": "https://github.com/FineFindus/eyedropper",
+   "screens": [
+    "https://dl.flathub.org/media/com/github/finefindus.eyedropper/0d2fd07ec4c896a0ca1f97647bb94139/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/com/github/finefindus.eyedropper/0d2fd07ec4c896a0ca1f97647bb94139/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/com/github/finefindus.eyedropper/0d2fd07ec4c896a0ca1f97647bb94139/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/com/github/finefindus.eyedropper/0d2fd07ec4c896a0ca1f97647bb94139/screenshots/image-4_orig.png"
+   ]
+  },
+  "org.kde.cantor": {
+   "strona": "https://cantor.kde.org/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/cantor.desktop/e08570a2fa0af91c0825e2f1262884cf/screenshots/image-1_624x472@1.png"
+   ]
   }
  },
  "opisy": {
@@ -15483,6 +15568,72 @@
    "haslo": "Zarządzaj kontenerami Podman/Docker z GNOME UI",
    "opis": "Pods to graficzny interfejs do Podman i Docker, który pozwala na podłączanie się do lokalnych i zdalnych instancji, przeglądanie obrazów, kontenerów i podów oraz monitorowanie logów i procesów. Interfejs oparty jest na bibliotece libadwaita i spełnia wytyczne GNOME.",
    "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:com.beavernotes.beavernotes": {
+   "haslo": "Praca i notatki w jednym miejscu",
+   "opis": "Beaver Notes to aplikacja do pisania i organizacji notatek. Umożliwia szyfrowanie, formatowanie w Markdown oraz synchronizację między urządzeniami. Działa offline i nie wymaga konta w chmurze.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:io.github.tobagin.sonar": {
+   "haslo": "Debugowanie webhooków w jednym miejscu",
+   "opis": "Sonar pozwala przechwytywać i analizować przychodzące żądania webhooków. Dostarcza publiczne adresy URL i szczegółowe podglądy nagłówków oraz treści. Ułatwia testowanie i diagnozowanie integracji.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:com.toolstack.Folio": {
+   "haslo": "Notatnik z obsługą Markdown",
+   "opis": "Folio umożliwia tworzenie zeszytów i notatek w formacie Markdown. Posiada podgląd WYSIWYG, wyszukiwanie oraz automatyczne linkowanie adresów i e‑maili. Zapisuje zmiany automatycznie i pozwala na eksport dokumentów.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:com.belmoussaoui.Decoder": {
+   "haslo": "Skanowanie i tworzenie kodów QR",
+   "opis": "Decoder to prosty program do odczytu i generowania kodów QR. Umożliwia skanowanie kamerą, zrzutów ekranu oraz wyświetlanie zawartości kodów w czytelnej formie.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:com.sidevesh.Luminance": {
+   "haslo": "Regulacja jasności ekranów",
+   "opis": "Luminance pozwala kontrolować jasność wszystkich podłączonych monitorów, w tym zewnętrznych, przy użyciu protokołu DDC/CI. Aplikacja jest lekka i działa w tle.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.kile": {
+   "haslo": "Edytor LaTeX z podglądem",
+   "opis": "Kile to graficzny edytor LaTeX, który umożliwia kompilację, podgląd i automatyczne uzupełnianie poleceń. Pomaga w tworzeniu dokumentów naukowych i technicznych bez konieczności pisania kodu ręcznie.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:page.kramo.Sly": {
+   "haslo": "Prosty edytor zdjęć",
+   "opis": "Sly pozwala na szybkie przycinanie, obracanie i regulację jasności oraz kontrastu zdjęć. Nie wymaga połączenia z internetem i oferuje podstawowe efekty, takie jak wignette czy ramka.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:com.github.finefindus.eyedropper": {
+   "haslo": "Wybieranie i konwertowanie kolorów",
+   "opis": "Eyedropper umożliwia wybór koloru z ekranu oraz podgląd w różnych formatach (Hex, RGB, HSL, CMYK). Pozwala na edycję i konwersję kolorów bezpośrednio w aplikacji.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.cantor": {
+   "haslo": "Matematyczny interfejs dla wielu pakietów",
+   "opis": "Cantor łączy w sobie narzędzia do matematyki i statystyki, takie jak Maxima, R czy Sage, w przyjazny interfejs z arkuszami. Umożliwia pracę z różnymi językami i środowiskami obliczeniowymi. Jest przeznaczony dla uczniów, studentów i badaczy.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "fdroid:ru.playsoftware.j2meloader": {
+   "haslo": "Emulator gier J2ME na Androida",
+   "opis": "J2ME Loader pozwala uruchamiać klasyczne gry i aplikacje J2ME na smartfonach. Obsługuje 2D i 3D, wirtualną klawiaturę oraz indywidualne ustawienia dla każdej aplikacji. Jest przydatny dla osób szukających starszych gier.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.falkon": {
+   "haslo": "Lekki przeglądarka internetowa",
+   "opis": "Falkon to szybka przeglądarka oparta na Qt, dostępna na wszystkich głównych platformach. Oferuje zakładki, historię, karty oraz obsługę kanałów RSS. Jest przeznaczona dla użytkowników szukających prostego i wydajnego narzędzia do przeglądania sieci.",
+   "kategoria": "Internet i przeglądarki",
    "zamiennik": ""
   }
  }
