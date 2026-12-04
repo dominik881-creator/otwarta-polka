@@ -8277,6 +8277,39 @@
    "screens": [
     "https://dl.flathub.org/media/org/kde/cantor.desktop/e08570a2fa0af91c0825e2f1262884cf/screenshots/image-1_624x472@1.png"
    ]
+  },
+  "io.github.dagargo.Elektroid": {
+   "strona": "https://dagargo.github.io/elektroid/",
+   "kod": "https://github.com/dagargo/elektroid",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/dagargo.Elektroid/c23b04047bbb8ef611a6ef281ce85c8c/screenshots/image-1_624x430@1.png"
+   ]
+  },
+  "org.kde.arianna": {
+   "strona": "https://apps.kde.org/arianna/",
+   "kod": "https://invent.kde.org/graphics/arianna",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/arianna/6c628f5f97fa211fe69ab4ce0e34454e/screenshots/image-1_624x439@1.png",
+    "https://dl.flathub.org/media/org/kde/arianna/6c628f5f97fa211fe69ab4ce0e34454e/screenshots/image-2_624x455@1.png",
+    "https://dl.flathub.org/media/org/kde/arianna/6c628f5f97fa211fe69ab4ce0e34454e/screenshots/image-3_624x465@1.png"
+   ]
+  },
+  "net.krafting.PlaylifinVoyager": {
+   "strona": "https://gitlab.com/Krafting/playlifin-voyager-gtk",
+   "kod": "https://gitlab.com/Krafting/playlifin-voyager-gtk",
+   "screens": [
+    "https://dl.flathub.org/media/net/krafting/PlaylifinVoyager/d0a54688e726430f5a32ef4418ada6b3/screenshots/image-1_624x421@1.png",
+    "https://dl.flathub.org/media/net/krafting/PlaylifinVoyager/d0a54688e726430f5a32ef4418ada6b3/screenshots/image-2_624x463@1.png"
+   ]
+  },
+  "com.playonlinux.PlayOnLinux4": {
+   "strona": "https://www.playonlinux.com/",
+   "kod": "https://github.com/PlayOnLinux/POL-POM-4",
+   "screens": [
+    "https://dl.flathub.org/media/com/playonlinux/PlayOnLinux4/dfb77fd87b7cba17e912978b8af820f8/screenshots/image-1_624x441@1.png",
+    "https://dl.flathub.org/media/com/playonlinux/PlayOnLinux4/dfb77fd87b7cba17e912978b8af820f8/screenshots/image-2_624x374@1.png",
+    "https://dl.flathub.org/media/com/playonlinux/PlayOnLinux4/dfb77fd87b7cba17e912978b8af820f8/screenshots/image-3_624x448@1.png"
+   ]
   }
  },
  "opisy": {
@@ -15634,6 +15667,30 @@
    "haslo": "Lekki przeglądarka internetowa",
    "opis": "Falkon to szybka przeglądarka oparta na Qt, dostępna na wszystkich głównych platformach. Oferuje zakładki, historię, karty oraz obsługę kanałów RSS. Jest przeznaczona dla użytkowników szukających prostego i wydajnego narzędzia do przeglądania sieci.",
    "kategoria": "Internet i przeglądarki",
+   "zamiennik": ""
+  },
+  "flathub:io.github.dagargo.Elektroid": {
+   "haslo": "Menedżer próbek i urządzeń MIDI",
+   "opis": "Elektroid pozwala przechowywać, przeglądać i przesyłać próbki oraz sterować urządzeniami MIDI. Jest przeznaczony dla muzyków i producentów, którzy potrzebują prostego interfejsu do obsługi sprzętu Elektron i innych producentów.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.arianna": {
+   "haslo": "Czytnik e-booków z automatycznym katalogowaniem",
+   "opis": "Arianna odczytuje pliki .epub, automatycznie wykrywa książki i grupuje je według autorów, gatunków i kategorii. Umożliwia łatwe przeglądanie biblioteki i czytanie w wygodnym interfejsie.",
+   "kategoria": "Czytanie",
+   "zamiennik": ""
+  },
+  "flathub:net.krafting.PlaylifinVoyager": {
+   "haslo": "Eksport i import playlist do Jellyfin",
+   "opis": "Playlifin Voyager pozwala przenosić listy odtwarzania pomiędzy komputerem a serwerem Jellyfin. Użytkownik może łatwo synchronizować ulubione utwory i kolekcje w jednym miejscu.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:com.playonlinux.PlayOnLinux4": {
+   "haslo": "Graficzny interfejs do uruchamiania programów Windows",
+   "opis": "PlayOnLinux 4 upraszcza instalację i uruchamianie aplikacji Windows na Linuxie poprzez Wine. Użytkownik wybiera program z bazy danych i zainstaluje go jednym kliknięciem, bez ręcznego konfigurowania środowiska.",
+   "kategoria": "Narzędzia",
    "zamiennik": ""
   }
  }
