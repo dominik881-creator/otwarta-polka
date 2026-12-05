@@ -8310,6 +8310,75 @@
     "https://dl.flathub.org/media/com/playonlinux/PlayOnLinux4/dfb77fd87b7cba17e912978b8af820f8/screenshots/image-2_624x374@1.png",
     "https://dl.flathub.org/media/com/playonlinux/PlayOnLinux4/dfb77fd87b7cba17e912978b8af820f8/screenshots/image-3_624x448@1.png"
    ]
+  },
+  "xyz.riothedev.emojify": {
+   "strona": "https://github.com/riothedev/emojify",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/xyz/riothedev/emojify/e542449de387f9664b7c0427989683ea/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/xyz/riothedev/emojify/e542449de387f9664b7c0427989683ea/screenshots/image-2_orig.png"
+   ]
+  },
+  "moe.emmaexe.ntfyDesktop": {
+   "strona": "https://github.com/emmaexe/ntfyDesktop/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/moe/emmaexe/ntfyDesktop/e122fef5135cf0bfae663f207b8138a7/screenshots/image-1_624x374@1.png",
+    "https://dl.flathub.org/media/moe/emmaexe/ntfyDesktop/e122fef5135cf0bfae663f207b8138a7/screenshots/image-2_624x508@1.png",
+    "https://dl.flathub.org/media/moe/emmaexe/ntfyDesktop/e122fef5135cf0bfae663f207b8138a7/screenshots/image-3_624x391@1.png",
+    "https://dl.flathub.org/media/moe/emmaexe/ntfyDesktop/e122fef5135cf0bfae663f207b8138a7/screenshots/image-4_624x374@1.png"
+   ]
+  },
+  "io.github.mpobaschnig.Vaults": {
+   "strona": "https://github.com/mpobaschnig/vaults",
+   "kod": "https://github.com/mpobaschnig/vaults",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/mpobaschnig.Vaults/0d178dd96b4ac5345af7d6503fd32642/screenshots/image-1_624x559@1.png"
+   ]
+  },
+  "org.previewqt.PreviewQt": {
+   "strona": "https://previewqt.org/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/previewqt/PreviewQt/ae053e9c691be35b474a33515d34d47c/screenshots/image-1_624x508@1.png",
+    "https://dl.flathub.org/media/org/previewqt/PreviewQt/ae053e9c691be35b474a33515d34d47c/screenshots/image-2_624x508@1.png",
+    "https://dl.flathub.org/media/org/previewqt/PreviewQt/ae053e9c691be35b474a33515d34d47c/screenshots/image-3_624x508@1.png",
+    "https://dl.flathub.org/media/org/previewqt/PreviewQt/ae053e9c691be35b474a33515d34d47c/screenshots/image-4_624x508@1.png"
+   ]
+  },
+  "com.github.PopoutApps.popout3d": {
+   "strona": "https://popout3d.proboards.com/",
+   "kod": "https://github.com/PopoutApps/popout3d",
+   "screens": [
+    "https://dl.flathub.org/media/com/github/PopoutApps.popout3d/bc322c8d069c4fb15244a15d40b94740/screenshots/image-1_624x392@1.png"
+   ]
+  },
+  "io.gpt4all.gpt4all": {
+   "strona": "https://www.nomic.ai/gpt4all",
+   "kod": "https://github.com/nomic-ai/gpt4all",
+   "screens": [
+    "https://dl.flathub.org/media/io/gpt4all/gpt4all/1ee7ca0d1b164d3843c20316bf440a88/screenshots/image-1_624x403@1.png",
+    "https://dl.flathub.org/media/io/gpt4all/gpt4all/1ee7ca0d1b164d3843c20316bf440a88/screenshots/image-2_624x403@1.png"
+   ]
+  },
+  "org.gnome.Lollypop": {
+   "strona": "https://wiki.gnome.org/Apps/Lollypop",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/Lollypop/8864ba25706c14dd299d9b5521343b22/screenshots/image-1_624x389@1.png",
+    "https://dl.flathub.org/media/org/gnome/Lollypop/8864ba25706c14dd299d9b5521343b22/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/org/gnome/Lollypop/8864ba25706c14dd299d9b5521343b22/screenshots/image-3_orig.png"
+   ]
+  },
+  "org.photoqt.PhotoQt": {
+   "strona": "https://photoqt.org",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/photoqt/PhotoQt/41b1bf3a3f0b6f847a6a8a8b77c7eb6e/screenshots/image-1_624x451@1.png",
+    "https://dl.flathub.org/media/org/photoqt/PhotoQt/41b1bf3a3f0b6f847a6a8a8b77c7eb6e/screenshots/image-2_624x451@1.png",
+    "https://dl.flathub.org/media/org/photoqt/PhotoQt/41b1bf3a3f0b6f847a6a8a8b77c7eb6e/screenshots/image-3_624x451@1.png",
+    "https://dl.flathub.org/media/org/photoqt/PhotoQt/41b1bf3a3f0b6f847a6a8a8b77c7eb6e/screenshots/image-4_624x451@1.png"
+   ]
   }
  },
  "opisy": {
@@ -15691,6 +15760,54 @@
    "haslo": "Graficzny interfejs do uruchamiania programów Windows",
    "opis": "PlayOnLinux 4 upraszcza instalację i uruchamianie aplikacji Windows na Linuxie poprzez Wine. Użytkownik wybiera program z bazy danych i zainstaluje go jednym kliknięciem, bez ręcznego konfigurowania środowiska.",
    "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:xyz.riothedev.emojify": {
+   "haslo": "Wybieraj emotikony szybko",
+   "opis": "Emojify pozwala znaleźć i skopiować emotikony w kilku kliknięciach. Jest lekki i działa bezpośrednio na pulpicie GNOME. Nie wymaga połączenia z internetem.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:moe.emmaexe.ntfyDesktop": {
+   "haslo": "Odbieraj powiadomienia z ntfy",
+   "opis": "Ntfy Desktop subskrybuje tematy z serwera ntfy i wyświetla powiadomienia na pulpicie. Działa w tle i nie potrzebuje dodatkowych aplikacji.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.mpobaschnig.Vaults": {
+   "haslo": "Zabezpiecz pliki szyfrowaniem",
+   "opis": "Vaults tworzy zaszyfrowane skrytki, w których możesz przechowywać dokumenty. Używa gocryptfs i CryFS, co zapewnia prywatność bez połączenia z siecią.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.previewqt.PreviewQt": {
+   "haslo": "Podgląd wszystkich plików",
+   "opis": "PreviewQt pozwala szybko zobaczyć zawartość obrazów, wideo, dokumentów i innych formatów. Aplikacja jest lekka i działa z ikonką w zasobniku systemowym.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:com.github.PopoutApps.popout3d": {
+   "haslo": "Twórz obrazy 3D z fotografii",
+   "opis": "Popout3D konwertuje zwykłe zdjęcia 2D na obrazy 3D w formatach anaglif, side‑by‑side i crossover. Wymaga tylko kilku kliknięć, aby uzyskać efekt trójwymiarowy.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:io.gpt4all.gpt4all": {
+   "haslo": "Chatbot oparty na otwartym LLM",
+   "opis": "GPT4ALL to interfejs Qt do modeli GPT‑4‑all, działający na CPU i GPU. Pozwala ładować różne modele i przełączać się między nimi bez instalacji dodatkowego oprogramowania.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.Lollypop": {
+   "haslo": "Odtwarzaj i organizuj muzykę",
+   "opis": "Lollypop to lekki odtwarzacz muzyki dla środowiska GNOME. Obsługuje playlisty, pobiera teksty i grafikę oraz automatycznie dopasowuje głośność.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:org.photoqt.PhotoQt": {
+   "haslo": "Przeglądaj i zarządzaj zdjęciami",
+   "opis": "PhotoQt to szybki i konfigurowalny przeglądarka obrazów i wideo. Obsługuje ponad 100 formatów i pozwala na przypisanie skrótów klawiszowych.",
+   "kategoria": "Grafika i zdjęcia",
    "zamiennik": ""
   }
  }
