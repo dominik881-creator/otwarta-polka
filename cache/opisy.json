@@ -8379,6 +8379,71 @@
     "https://dl.flathub.org/media/org/photoqt/PhotoQt/41b1bf3a3f0b6f847a6a8a8b77c7eb6e/screenshots/image-3_624x451@1.png",
     "https://dl.flathub.org/media/org/photoqt/PhotoQt/41b1bf3a3f0b6f847a6a8a8b77c7eb6e/screenshots/image-4_624x451@1.png"
    ]
+  },
+  "org.gnome.Brasero": {
+   "strona": "https://wiki.gnome.org/Apps/Brasero",
+   "kod": "https://gitlab.gnome.org/GNOME/brasero",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/Brasero/97abc58bbe8863f32963d6da96fcbc53/screenshots/image-1_624x399@1.png",
+    "https://dl.flathub.org/media/org/gnome/Brasero/97abc58bbe8863f32963d6da96fcbc53/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/org/gnome/Brasero/97abc58bbe8863f32963d6da96fcbc53/screenshots/image-3_624x399@1.png",
+    "https://dl.flathub.org/media/org/gnome/Brasero/97abc58bbe8863f32963d6da96fcbc53/screenshots/image-4_624x399@1.png"
+   ]
+  },
+  "io.github.tapscodes.MuseAmp": {
+   "strona": "https://github.com/tapscodes/MuseAmp",
+   "kod": "https://github.com/tapscodes/MuseAmp",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/tapscodes.MuseAmp/5264459e15dac3fde90986d22966d6d2/screenshots/image-1_624x436@1.png",
+    "https://dl.flathub.org/media/io/github/tapscodes.MuseAmp/5264459e15dac3fde90986d22966d6d2/screenshots/image-2_624x436@1.png",
+    "https://dl.flathub.org/media/io/github/tapscodes.MuseAmp/5264459e15dac3fde90986d22966d6d2/screenshots/image-3_624x436@1.png"
+   ]
+  },
+  "org.hnefatafl.hnefatafl_client": {
+   "strona": "https://hnefatafl.org/",
+   "kod": "https://codeberg.org/dcampbell/hnefatafl",
+   "screens": [
+    "https://dl.flathub.org/media/org/hnefatafl/hnefatafl_client/da946157ffd10bfe7820507802e9b706/screenshots/image-1_624x436@1.png",
+    "https://dl.flathub.org/media/org/hnefatafl/hnefatafl_client/da946157ffd10bfe7820507802e9b706/screenshots/image-2_624x436@1.png",
+    "https://dl.flathub.org/media/org/hnefatafl/hnefatafl_client/da946157ffd10bfe7820507802e9b706/screenshots/image-3_624x436@1.png",
+    "https://dl.flathub.org/media/org/hnefatafl/hnefatafl_client/da946157ffd10bfe7820507802e9b706/screenshots/image-4_624x436@1.png"
+   ]
+  },
+  "sm.puri.Chatty": {
+   "strona": "https://gitlab.gnome.org/World/Chatty",
+   "kod": "https://gitlab.gnome.org/World/Chatty",
+   "screens": [
+    "https://dl.flathub.org/media/sm/puri/Chatty/1cc8e49cdc33cbca9714f8b52d546f77/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/sm/puri/Chatty/1cc8e49cdc33cbca9714f8b52d546f77/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/sm/puri/Chatty/1cc8e49cdc33cbca9714f8b52d546f77/screenshots/image-3_624x671@1.png",
+    "https://dl.flathub.org/media/sm/puri/Chatty/1cc8e49cdc33cbca9714f8b52d546f77/screenshots/image-4_624x1248@1.png"
+   ]
+  },
+  "com.core447.StreamController": {
+   "strona": "https://github.com/StreamController/StreamController",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/core447/StreamController/6ec987881f554c7a8bd0442b487d1829/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/com/core447/StreamController/6ec987881f554c7a8bd0442b487d1829/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/com/core447/StreamController/6ec987881f554c7a8bd0442b487d1829/screenshots/image-3_624x351@1.png"
+   ]
+  },
+  "net.mkiol.Jupii": {
+   "strona": "https://github.com/mkiol/Jupii",
+   "kod": "https://github.com/mkiol/Jupii",
+   "screens": [
+    "https://dl.flathub.org/media/net/mkiol/Jupii/fdc8ed37c4d4cd33114e0ec15e85cb6f/screenshots/image-1_624x483@1.png",
+    "https://dl.flathub.org/media/net/mkiol/Jupii/fdc8ed37c4d4cd33114e0ec15e85cb6f/screenshots/image-2_624x483@1.png"
+   ]
+  },
+  "org.kde.chessament": {
+   "strona": "https://apps.kde.org/chessament/",
+   "kod": "https://invent.kde.org/games/chessament",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/chessament/0abd3f9ec75595fcab5c34554f6f6029/screenshots/image-1_624x473@1.png",
+    "https://dl.flathub.org/media/org/kde/chessament/0abd3f9ec75595fcab5c34554f6f6029/screenshots/image-2_624x473@1.png",
+    "https://dl.flathub.org/media/org/kde/chessament/0abd3f9ec75595fcab5c34554f6f6029/screenshots/image-3_624x473@1.png"
+   ]
   }
  },
  "opisy": {
@@ -15808,6 +15873,48 @@
    "haslo": "Przeglądaj i zarządzaj zdjęciami",
    "opis": "PhotoQt to szybki i konfigurowalny przeglądarka obrazów i wideo. Obsługuje ponad 100 formatów i pozwala na przypisanie skrótów klawiszowych.",
    "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.chessament": {
+   "haslo": "Menedżer turniejów szachowych",
+   "opis": "Umożliwia prowadzenie turniejów szachowych w systemie szwajcarskim. Dla szachistów, trenerów i organizatorów turniejów. Nie wymaga specjalistycznej wiedzy, wystarczy wprowadzić zawodników i wyniki.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.tapscodes.MuseAmp": {
+   "haslo": "Normalizator głośności audio",
+   "opis": "Dostosowuje poziom głośności plików audio, aby odtwarzane były na tej samej wysokości. Przydatny dla muzyków, podcastów i osób z biblioteka muzyczną. Obsługuje MP3, FLAC i M4A oraz tagowanie ReplayGain 2.0.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": "MP3Gain"
+  },
+  "flathub:org.hnefatafl.hnefatafl_client": {
+   "haslo": "Klient gry Hnefatafl",
+   "opis": "Łączy się z serwerem Hnefatafl i pozwala grać w starożytną wojnę szwedzką online. Dla fanów gier planszowych i historycznych. Prosta instalacja i obsługa.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:sm.puri.Chatty": {
+   "haslo": "Aplikacja do wiadomości tekstowych",
+   "opis": "Obsługuje SMS, MMS, XMPP i Matrix, umożliwiając komunikację 1:1 i w małych grupach. Dla osób szukających alternatywy dla komercyjnych messengerów. Łatwa w użyciu i dostępna na desktop i mobilne.",
+   "kategoria": "Komunikacja",
+   "zamiennik": ""
+  },
+  "flathub:com.core447.StreamController": {
+   "haslo": "Sterowanie Elgato Stream Deck na Linux",
+   "opis": "Pozwala na podłączenie i konfigurowanie Elgato Stream Deck z dodatkami i automatycznym przełączaniem stron. Dla streamerów i twórców treści. Obsługuje wiele środowisk graficznych.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:net.mkiol.Jupii": {
+   "haslo": "Odtwarzanie multimediów na urządzenia UPnP/DLNA",
+   "opis": "Można odtwarzać audio, wideo i obrazy na dowolnym urządzeniu sieciowym, np. smart TV czy konsoli. Dodatkowo integruje się z serwisami muzycznymi i YouTube. Dla osób chcących korzystać z mediów w domu.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.Brasero": {
+   "haslo": "Płytowe nagrywanie CD/DVD",
+   "opis": "Pozwala nagrywać, kopiować i tworzyć płyty CD/DVD z danymi lub dźwiękiem. Dla użytkowników GNOME, którzy potrzebują prostego narzędzia do wypalania płyt. Obsługuje drag‑and‑drop i wiele formatów.",
+   "kategoria": "Narzędzia",
    "zamiennik": ""
   }
  }
