@@ -8444,6 +8444,86 @@
     "https://dl.flathub.org/media/org/kde/chessament/0abd3f9ec75595fcab5c34554f6f6029/screenshots/image-2_624x473@1.png",
     "https://dl.flathub.org/media/org/kde/chessament/0abd3f9ec75595fcab5c34554f6f6029/screenshots/image-3_624x473@1.png"
    ]
+  },
+  "jp.nonbili.noutube": {
+   "strona": "https://github.com/nonbili/NouTube-Desktop",
+   "kod": "https://github.com/nonbili/NouTube",
+   "screens": [
+    "https://dl.flathub.org/media/jp/nonbili/noutube/ff601d133e5c8d2a281aa227273fe994/screenshots/image-1_624x382@1.png",
+    "https://dl.flathub.org/media/jp/nonbili/noutube/ff601d133e5c8d2a281aa227273fe994/screenshots/image-2_624x382@1.png",
+    "https://dl.flathub.org/media/jp/nonbili/noutube/ff601d133e5c8d2a281aa227273fe994/screenshots/image-3_624x382@1.png"
+   ]
+  },
+  "org.gnome.Quadrapassel": {
+   "strona": "https://wiki.gnome.org/Apps/Quadrapassel/",
+   "kod": "https://gitlab.gnome.org/GNOME/quadrapassel/",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/Quadrapassel/9704723155398b9b327b093ec8594a6d/screenshots/image-1_orig.png"
+   ]
+  },
+  "it.mijorus.whisper": {
+   "strona": "https://whisper.mijorus.it",
+   "kod": "https://github.com/mijorus/whisper",
+   "screens": [
+    "https://dl.flathub.org/media/it/mijorus/whisper/38ca5beba35693a9f72d26097ea26b3d/screenshots/image-1_624x566@1.png",
+    "https://dl.flathub.org/media/it/mijorus/whisper/38ca5beba35693a9f72d26097ea26b3d/screenshots/image-2_624x707@1.png",
+    "https://dl.flathub.org/media/it/mijorus/whisper/38ca5beba35693a9f72d26097ea26b3d/screenshots/image-3_624x707@1.png"
+   ]
+  },
+  "org.kde.drawy": {
+   "strona": "https://invent.kde.org/graphics/drawy",
+   "kod": "https://invent.kde.org/graphics/drawy",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/drawy/bcabe4938a53c3ffb2951014faebb521/screenshots/image-1_624x389@1.png",
+    "https://dl.flathub.org/media/org/kde/drawy/bcabe4938a53c3ffb2951014faebb521/screenshots/image-2_624x389@1.png",
+    "https://dl.flathub.org/media/org/kde/drawy/bcabe4938a53c3ffb2951014faebb521/screenshots/image-3_624x389@1.png",
+    "https://dl.flathub.org/media/org/kde/drawy/bcabe4938a53c3ffb2951014faebb521/screenshots/image-4_624x389@1.png"
+   ]
+  },
+  "org.gnome.Hitori": {
+   "strona": "https://wiki.gnome.org/Apps/Hitori",
+   "kod": "https://gitlab.gnome.org/GNOME/hitori",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/Hitori/91c3dce0eeb78b69ba93a11b7fcdb962/screenshots/image-1_orig.png"
+   ]
+  },
+  "com.rabbit_company.passky": {
+   "strona": "https://passky.org",
+   "kod": "https://github.com/Rabbit-Company/Passky-Client",
+   "screens": [
+    "https://dl.flathub.org/media/com/rabbit_company/passky/b03a4c81b6b546e52ec4d9b3f5f6851a/screenshots/image-1_624x444@1.png",
+    "https://dl.flathub.org/media/com/rabbit_company/passky/b03a4c81b6b546e52ec4d9b3f5f6851a/screenshots/image-2_624x444@1.png",
+    "https://dl.flathub.org/media/com/rabbit_company/passky/b03a4c81b6b546e52ec4d9b3f5f6851a/screenshots/image-3_624x444@1.png",
+    "https://dl.flathub.org/media/com/rabbit_company/passky/b03a4c81b6b546e52ec4d9b3f5f6851a/screenshots/image-4_624x444@1.png"
+   ]
+  },
+  "io.github.vikdevelop.SaveDesktop": {
+   "strona": "https://vikdevelop.github.io/SaveDesktop",
+   "kod": "https://github.com/vikdevelop/SaveDesktop",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/vikdevelop.SaveDesktop/fb5b319864968fdcf1bcd7ffaf125daa/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/vikdevelop.SaveDesktop/fb5b319864968fdcf1bcd7ffaf125daa/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/io/github/vikdevelop.SaveDesktop/fb5b319864968fdcf1bcd7ffaf125daa/screenshots/image-3_orig.png"
+   ]
+  },
+  "io.github.OrangeDrangon.android-messages-desktop": {
+   "strona": "https://github.com/OrangeDrangon/android-messages-desktop",
+   "kod": "https://github.com/OrangeDrangon/android-messages-desktop",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/OrangeDrangon.android-messages-desktop/0240271f11e8ba8f0f4e40cb4650a208/screenshots/image-1_624x483@1.png",
+    "https://dl.flathub.org/media/io/github/OrangeDrangon.android-messages-desktop/0240271f11e8ba8f0f4e40cb4650a208/screenshots/image-2_624x458@1.png",
+    "https://dl.flathub.org/media/io/github/OrangeDrangon.android-messages-desktop/0240271f11e8ba8f0f4e40cb4650a208/screenshots/image-3_624x458@1.png"
+   ]
+  },
+  "com.codedead.deadhash": {
+   "strona": "https://codedead.com",
+   "kod": "https://github.com/CodeDead/DeadHash-js",
+   "screens": [
+    "https://dl.flathub.org/media/com/codedead/deadhash/1238e5d766aa7d518ec9645bd35b0c63/screenshots/image-1_624x473@1.png",
+    "https://dl.flathub.org/media/com/codedead/deadhash/1238e5d766aa7d518ec9645bd35b0c63/screenshots/image-2_624x473@1.png",
+    "https://dl.flathub.org/media/com/codedead/deadhash/1238e5d766aa7d518ec9645bd35b0c63/screenshots/image-3_624x473@1.png",
+    "https://dl.flathub.org/media/com/codedead/deadhash/1238e5d766aa7d518ec9645bd35b0c63/screenshots/image-4_624x473@1.png"
+   ]
   }
  },
  "opisy": {
@@ -15916,6 +15996,66 @@
    "opis": "Pozwala nagrywać, kopiować i tworzyć płyty CD/DVD z danymi lub dźwiękiem. Dla użytkowników GNOME, którzy potrzebują prostego narzędzia do wypalania płyt. Obsługuje drag‑and‑drop i wiele formatów.",
    "kategoria": "Narzędzia",
    "zamiennik": ""
+  },
+  "flathub:io.github.OrangeDrangon.android-messages-desktop": {
+   "haslo": "Wysyłaj i odbieraj SMS i RCS z komputera",
+   "opis": "Aplikacja pozwala na korzystanie z Google Messages na Linuxie bez otwierania przeglądarki. Umożliwia pisanie wiadomości, otrzymywanie powiadomień i podgląd rozmów. Działa w tle i obsługuje formaty tekstowe oraz multimedialne.",
+   "kategoria": "Komunikacja",
+   "zamiennik": "Android Messages"
+  },
+  "fdroid:com.shifenmiao.app": {
+   "haslo": "Uniwersalny zestaw narzędzi AI i edycji",
+   "opis": "OneBox otwiera ponad 100 formatów plików i oferuje 90+ narzędzi do edycji zdjęć, PDF‑ów i tekstów. Dodatkowo posiada czat AI z wieloma modelami. Użytkownik może korzystać z gotowych funkcji lub podłączyć własny API.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:com.codedead.deadhash": {
+   "haslo": "Oblicz i weryfikuj sumy kontrolne plików",
+   "opis": "DeadHash to narzędzie do generowania i sprawdzania hashów i checksumów. Obsługuje szeroki zakres algorytmów, w tym SHA, BLAKE, CRC i XXH3. Praca jest wielowątkowa, a interfejs jest prosty i szybki.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.Quadrapassel": {
+   "haslo": "Klasyczna gra w klocki",
+   "opis": "Quadrapassel to wersja popularnej gry Tetris. Klocki spadają, a gracz musi je dopasować, aby wypełnić linie. Gra staje się trudniejsza, gdy poziom rośnie. Idealna dla osób lubiących wyzwania logiczne.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:it.mijorus.whisper": {
+   "haslo": "Odtwarzaj dźwięk z mikrofonu na głośnikach",
+   "opis": "Whisper pozwala na natychmiastowe odsłuchiwanie sygnału z mikrofonu przez głośniki. Działa w systemie Pipewire i nie wymaga dodatkowych konfiguracji. Użyteczne przy testowaniu audio lub w sytuacjach, gdy trzeba słyszeć, co się mówi.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.drawy": {
+   "haslo": "Wirtualna tablica do notatek i diagramów",
+   "opis": "Drawy umożliwia rysowanie, dodawanie tekstu i obrazów na nieskończonym płótnie. Obsługuje tablet z czujnikiem nacisku i pozwala eksportować prace jako obrazy. Jest lekki i szybki, co czyni go przydatnym w nauce i pracy.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.Hitori": {
+   "haslo": "Logiczna gra w eliminację liczb",
+   "opis": "Hitori to łamigłówka podobna do Sudoku. Gracz musi usunąć powtarzające się cyfry w każdym wierszu i kolumnie, aby uzyskać poprawny układ. Gra oferuje różne rozmiary planszy i podpowiedzi dla trudniejszych poziomów.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:com.rabbit_company.passky": {
+   "haslo": "Bezpieczny menedżer haseł i kluczy",
+   "opis": "Passky przechowuje hasła, klucze SSH, PGP i notatki w zaszyfrowanym sejfie. Dostęp jest chroniony jednym hasłem głównym i synchronizowany na wszystkich urządzeniach. Dodatkowo obsługuje współdzielenie folderów z innymi użytkownikami.",
+   "kategoria": "Prywatność i bezpieczeństwo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.vikdevelop.SaveDesktop": {
+   "haslo": "Zapisuje i przywraca ustawienia pulpitu",
+   "opis": "Pomaga tworzyć kopie zapasowe i synchronizować motywy, ikony, czcionki, tapety, rozszerzenia i aplikacje Flatpak. Umożliwia wybór elementów i automatyczne zapisywanie.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:jp.nonbili.noutube": {
+   "haslo": "Jedna aplikacja do YouTube i YouTube Music",
+   "opis": "Pozwala przeglądać filmy i muzykę bez logowania, zarządzać historią i biblioteką, usuwać reklamy, pobierać wideo oraz blokować krótkie klipy. Nie wymaga konta Google.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": "YouTube"
   }
  }
 }
