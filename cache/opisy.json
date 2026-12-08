@@ -8524,6 +8524,51 @@
     "https://dl.flathub.org/media/com/codedead/deadhash/1238e5d766aa7d518ec9645bd35b0c63/screenshots/image-3_624x473@1.png",
     "https://dl.flathub.org/media/com/codedead/deadhash/1238e5d766aa7d518ec9645bd35b0c63/screenshots/image-4_624x473@1.png"
    ]
+  },
+  "org.openscad.OpenSCAD": {
+   "strona": "https://www.openscad.org/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/openscad/OpenSCAD/3424be39c64c435a830df964350e8607/screenshots/image-1_624x340@1.png",
+    "https://dl.flathub.org/media/org/openscad/OpenSCAD/3424be39c64c435a830df964350e8607/screenshots/image-2_624x362@1.png"
+   ]
+  },
+  "net.krafting.PedantiK": {
+   "strona": "https://gitlab.com/Krafting/pedantik",
+   "kod": "https://gitlab.com/Krafting/pedantik",
+   "screens": [
+    "https://dl.flathub.org/media/net/krafting/PedantiK/dcd22b188d66fef913fdc95e2f239697/screenshots/image-1_624x505@1.png",
+    "https://dl.flathub.org/media/net/krafting/PedantiK/dcd22b188d66fef913fdc95e2f239697/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/net/krafting/PedantiK/dcd22b188d66fef913fdc95e2f239697/screenshots/image-3_624x505@1.png"
+   ]
+  },
+  "org.vanillaos.ApxGUI": {
+   "strona": "https://apx.vanillaos.org",
+   "kod": "https://github.com/Vanilla-OS/apx-gui",
+   "screens": [
+    "https://dl.flathub.org/media/org/vanillaos/ApxGUI/ba6aa0b2d49e70b877dcf8201a9dca90/screenshots/image-1_624x470@1.png",
+    "https://dl.flathub.org/media/org/vanillaos/ApxGUI/ba6aa0b2d49e70b877dcf8201a9dca90/screenshots/image-2_624x470@1.png",
+    "https://dl.flathub.org/media/org/vanillaos/ApxGUI/ba6aa0b2d49e70b877dcf8201a9dca90/screenshots/image-3_624x470@1.png",
+    "https://dl.flathub.org/media/org/vanillaos/ApxGUI/ba6aa0b2d49e70b877dcf8201a9dca90/screenshots/image-4_624x470@1.png"
+   ]
+  },
+  "io.github.lanmessenger.lmc": {
+   "strona": "https://lanmessenger.github.io/",
+   "kod": "https://github.com/lanmessenger/lanmessenger",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/lanmessenger.lmc/5ae5c73e3f6447470a8d725e4480020c/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/lanmessenger.lmc/5ae5c73e3f6447470a8d725e4480020c/screenshots/image-2_orig.png"
+   ]
+  },
+  "com.elasticvue.Elasticvue": {
+   "strona": "https://elasticvue.com",
+   "kod": "https://github.com/cars10/elasticvue",
+   "screens": [
+    "https://dl.flathub.org/media/com/elasticvue/Elasticvue/d981219641270b81f6d1a3aa93454bc3/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/com/elasticvue/Elasticvue/d981219641270b81f6d1a3aa93454bc3/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/com/elasticvue/Elasticvue/d981219641270b81f6d1a3aa93454bc3/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/com/elasticvue/Elasticvue/d981219641270b81f6d1a3aa93454bc3/screenshots/image-4_624x351@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16056,6 +16101,42 @@
    "opis": "Pozwala przeglądać filmy i muzykę bez logowania, zarządzać historią i biblioteką, usuwać reklamy, pobierać wideo oraz blokować krótkie klipy. Nie wymaga konta Google.",
    "kategoria": "Muzyka i wideo",
    "zamiennik": "YouTube"
+  },
+  "flathub:io.github.lanmessenger.lmc": {
+   "haslo": "Wiadomości w sieci lokalnej",
+   "opis": "LAN Messenger pozwala wysyłać i odbierać wiadomości w ramach jednej sieci LAN. Użyteczny przy pracy w biurze lub w domu, gdy nie ma dostępu do internetu. Nie wymaga konta ani połączenia z serwerem.",
+   "kategoria": "Komunikacja",
+   "zamiennik": "Telegram (wersja offline)"
+  },
+  "flathub:com.elasticvue.Elasticvue": {
+   "haslo": "GUI do zarządzania Elasticsearch",
+   "opis": "Elasticvue to graficzny interfejs do monitorowania i konfigurowania klastrów Elasticsearch i OpenSearch. Pokazuje stan węzłów, indeksów i pozwala na wyszukiwanie dokumentów. Działa z wersjami od 1 do 9.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:net.krafting.SemantiK": {
+   "haslo": "Gra słowna o słowach semantycznych",
+   "opis": "SemantiK polega na zgadywaniu ukrytego słowa poprzez podawanie słów powiązanych semantycznie. Im bliżej, tym lepiej. Domyślnie francuski, ale można dodać inne języki.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:org.openscad.OpenSCAD": {
+   "haslo": "Modelowanie 3D w stylu CAD",
+   "opis": "OpenSCAD tworzy trójwymiarowe modele solidne, skupiając się na parametrycznym projektowaniu. Idealny do części mechanicznych, ale nie do animacji filmowych. Model tworzony jest przez kod, a nie rysowanie.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:net.krafting.PedantiK": {
+   "haslo": "Gra polegająca na odkrywaniu artykułów Wikipedii",
+   "opis": "PedantiK wymaga od gracza odgadnięcia tytułu losowego artykułu Wikipedii, odsłuchując fragment tekstu. Działa tylko w językach francuskim i angielskim.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:org.vanillaos.ApxGUI": {
+   "haslo": "Przenośne środowiska programistyczne",
+   "opis": "Apx GUI to przyjazny interfejs do Apx, który wykorzystuje Distrobox do tworzenia odtwarzalnych, przenośnych środowisk developerskich. Można go używać na dowolnym Linuxie.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
   }
  }
 }
