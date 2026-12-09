@@ -8569,6 +8569,60 @@
     "https://dl.flathub.org/media/com/elasticvue/Elasticvue/d981219641270b81f6d1a3aa93454bc3/screenshots/image-3_624x351@1.png",
     "https://dl.flathub.org/media/com/elasticvue/Elasticvue/d981219641270b81f6d1a3aa93454bc3/screenshots/image-4_624x351@1.png"
    ]
+  },
+  "de.wwwtech.gitte": {
+   "strona": "https://codeberg.org/ckruse/Gitte",
+   "kod": "https://codeberg.org/ckruse/Gitte",
+   "screens": [
+    "https://dl.flathub.org/media/de/wwwtech/gitte/592cd4935f83435ed748285663224338/screenshots/image-1_624x436@1.png",
+    "https://dl.flathub.org/media/de/wwwtech/gitte/592cd4935f83435ed748285663224338/screenshots/image-2_624x436@1.png",
+    "https://dl.flathub.org/media/de/wwwtech/gitte/592cd4935f83435ed748285663224338/screenshots/image-3_624x435@1.png",
+    "https://dl.flathub.org/media/de/wwwtech/gitte/592cd4935f83435ed748285663224338/screenshots/image-4_624x436@1.png"
+   ]
+  },
+  "net.base_art.Glide": {
+   "strona": "https://github.com/philn/glide",
+   "kod": "https://github.com/philn/glide",
+   "screens": [
+    "https://dl.flathub.org/media/net/base_art/Glide/cafd564d263fad5a56bf422a234d6525/screenshots/image-1_624x350@1.png",
+    "https://dl.flathub.org/media/net/base_art/Glide/cafd564d263fad5a56bf422a234d6525/screenshots/image-2_624x350@1.png"
+   ]
+  },
+  "org.mypaint.MyPaint": {
+   "strona": "http://mypaint.org/",
+   "kod": "https://github.com/mypaint/mypaint",
+   "screens": [
+    "https://dl.flathub.org/media/org/mypaint/MyPaint/7ae5ec387d1933b7b5e5ede0c53a9d32/screenshots/image-1_624x351@1.png"
+   ]
+  },
+  "io.github.archisman_panigrahi.typhoon": {
+   "strona": "https://archisman-panigrahi.github.io/typhoon",
+   "kod": "https://github.com/archisman-panigrahi/typhoon",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/archisman_panigrahi.typhoon/e5ebeeaed0bb1c4b688fa7d2f62432b1/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/archisman_panigrahi.typhoon/e5ebeeaed0bb1c4b688fa7d2f62432b1/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/io/github/archisman_panigrahi.typhoon/e5ebeeaed0bb1c4b688fa7d2f62432b1/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/io/github/archisman_panigrahi.typhoon/e5ebeeaed0bb1c4b688fa7d2f62432b1/screenshots/image-4_orig.png"
+   ]
+  },
+  "com.github.geigi.cozy": {
+   "strona": "https://cozy.sh",
+   "kod": "https://github.com/geigi/cozy/",
+   "screens": [
+    "https://dl.flathub.org/media/com/github/geigi.cozy/e3ce495980956e4876d5802750612e0d/screenshots/image-1_624x439@1.png",
+    "https://dl.flathub.org/media/com/github/geigi.cozy/e3ce495980956e4876d5802750612e0d/screenshots/image-2_624x439@1.png",
+    "https://dl.flathub.org/media/com/github/geigi.cozy/e3ce495980956e4876d5802750612e0d/screenshots/image-3_624x439@1.png"
+   ]
+  },
+  "io.github.bardiakz.Qrypt": {
+   "strona": "https://github.com/bardiakz/qrypt",
+   "kod": "https://github.com/bardiakz/qrypt",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/bardiakz.Qrypt/27d912d654a4ddfa7b6e813edd6b65c9/screenshots/image-1_624x397@1.png",
+    "https://dl.flathub.org/media/io/github/bardiakz.Qrypt/27d912d654a4ddfa7b6e813edd6b65c9/screenshots/image-2_624x397@1.png",
+    "https://dl.flathub.org/media/io/github/bardiakz.Qrypt/27d912d654a4ddfa7b6e813edd6b65c9/screenshots/image-3_624x397@1.png",
+    "https://dl.flathub.org/media/io/github/bardiakz.Qrypt/27d912d654a4ddfa7b6e813edd6b65c9/screenshots/image-4_624x397@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16136,6 +16190,42 @@
    "haslo": "Przenośne środowiska programistyczne",
    "opis": "Apx GUI to przyjazny interfejs do Apx, który wykorzystuje Distrobox do tworzenia odtwarzalnych, przenośnych środowisk developerskich. Można go używać na dowolnym Linuxie.",
    "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.bardiakz.Qrypt": {
+   "haslo": "Bezpieczne szyfrowanie tekstu",
+   "opis": "Qrypt pozwala ręcznie szyfrować, kompresować i ukrywać tekst. Użytkownik sam wybiera metodę szyfrowania i kontroluje klucze. Idealne dla osób, które potrzebują prywatności przy przesyłaniu wiadomości.",
+   "kategoria": "Prywatność i bezpieczeństwo",
+   "zamiennik": ""
+  },
+  "flathub:de.wwwtech.gitte": {
+   "haslo": "Zarządzanie historią kodu",
+   "opis": "Gitte ułatwia przeglądanie i przygotowywanie zmian w kodzie. Pozwala na wybieranie linii, bloków lub całych plików do zatwierdzenia. Dodatkowo pokazuje historię projektu w graficznym wykresie.",
+   "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:net.base_art.Glide": {
+   "haslo": "Prosty odtwarzacz multimedialny",
+   "opis": "Glide odtwarza filmy i dźwięk w dowolnym formacie obsługiwanym przez GStreamer. Użytkownik może zmieniać ścieżki audio i napisy oraz przełączać tryb pełnoekranowy.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:org.mypaint.MyPaint": {
+   "haslo": "Program do rysowania cyfrowego",
+   "opis": "MyPaint to szybkie i darmowe narzędzie dla grafików. Skupia się na malowaniu, a interfejs jest minimalistyczny. Działa najlepiej z tabletami graficznymi i oferuje wiele konfigurowalnych pędzli.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.archisman_panigrahi.typhoon": {
+   "haslo": "Aplikacja pogodowa z widgetem",
+   "opis": "Typhoon wyświetla aktualną pogodę i prognozę na cztery dni. Użytkownik może dostosować jednostki i wygląd widgetu. Dane pochodzą z Open-Meteo i OpenStreetMap.",
+   "kategoria": "Internet i przeglądarki",
+   "zamiennik": ""
+  },
+  "flathub:com.github.geigi.cozy": {
+   "haslo": "Odtwarzacz książek audio",
+   "opis": "Cozy pozwala importować i odtwarzać książki audio w formatach mp3, m4b, flac i innych. Zapamiętuje pozycję odtwarzania, oferuje timer i kontrolę prędkości odtwarzania.",
+   "kategoria": "Muzyka i wideo",
    "zamiennik": ""
   }
  }
