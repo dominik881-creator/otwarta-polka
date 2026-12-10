@@ -8623,6 +8623,25 @@
     "https://dl.flathub.org/media/io/github/bardiakz.Qrypt/27d912d654a4ddfa7b6e813edd6b65c9/screenshots/image-3_624x397@1.png",
     "https://dl.flathub.org/media/io/github/bardiakz.Qrypt/27d912d654a4ddfa7b6e813edd6b65c9/screenshots/image-4_624x397@1.png"
    ]
+  },
+  "io.github.diegoivan.pdf_metadata_editor": {
+   "strona": "https://github.com/Diego-Ivan/Paper-Clip",
+   "kod": "https://github.com/Diego-Ivan/Paper-Clip",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/diegoivan.pdf_metadata_editor/4b0a1b97a7962e3efe8e92c287443823/screenshots/image-1_624x537@1.png",
+    "https://dl.flathub.org/media/io/github/diegoivan.pdf_metadata_editor/4b0a1b97a7962e3efe8e92c287443823/screenshots/image-2_624x537@1.png",
+    "https://dl.flathub.org/media/io/github/diegoivan.pdf_metadata_editor/4b0a1b97a7962e3efe8e92c287443823/screenshots/image-3_624x537@1.png",
+    "https://dl.flathub.org/media/io/github/diegoivan.pdf_metadata_editor/4b0a1b97a7962e3efe8e92c287443823/screenshots/image-4_624x537@1.png"
+   ]
+  },
+  "org.freedesktop.Bustle": {
+   "strona": "https://apps.gnome.org/Bustle/",
+   "kod": "https://gitlab.gnome.org/World/bustle",
+   "screens": [
+    "https://dl.flathub.org/media/org/freedesktop/Bustle/5fd7eb8e9581f4d7427bbe184df6442d/screenshots/image-1_624x421@1.png",
+    "https://dl.flathub.org/media/org/freedesktop/Bustle/5fd7eb8e9581f4d7427bbe184df6442d/screenshots/image-2_624x427@1.png",
+    "https://dl.flathub.org/media/org/freedesktop/Bustle/5fd7eb8e9581f4d7427bbe184df6442d/screenshots/image-3_624x487@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16226,6 +16245,18 @@
    "haslo": "Odtwarzacz książek audio",
    "opis": "Cozy pozwala importować i odtwarzać książki audio w formatach mp3, m4b, flac i innych. Zapamiętuje pozycję odtwarzania, oferuje timer i kontrolę prędkości odtwarzania.",
    "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.diegoivan.pdf_metadata_editor": {
+   "haslo": "Edytuj metadane PDF",
+   "opis": "Zmienia tytuł, autora i słowa kluczowe w dokumentach PDF. Przydatne dla osób, które chcą uporządkować biblioteki cyfrowe. Prosta aplikacja bez dodatkowych funkcji.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:org.freedesktop.Bustle": {
+   "haslo": "Wizualizacja aktywności D-Bus",
+   "opis": "Pokazuje diagramy sekwencji wywołań i sygnałów w D-Bus z czasem trwania. Pomaga diagnozować problemy z wydajnością aplikacji korzystających z D-Bus. Dostarcza statystyki częstotliwości sygnałów.",
+   "kategoria": "Narzędzia",
    "zamiennik": ""
   }
  }
