@@ -8642,6 +8642,119 @@
     "https://dl.flathub.org/media/org/freedesktop/Bustle/5fd7eb8e9581f4d7427bbe184df6442d/screenshots/image-2_624x427@1.png",
     "https://dl.flathub.org/media/org/freedesktop/Bustle/5fd7eb8e9581f4d7427bbe184df6442d/screenshots/image-3_624x487@1.png"
    ]
+  },
+  "org.kde.gcompris": {
+   "strona": "https://gcompris.net/",
+   "kod": "https://invent.kde.org/education/gcompris",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/gcompris/6b4a73b3e227329bd88ac50017e42bbb/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/org/kde/gcompris/6b4a73b3e227329bd88ac50017e42bbb/screenshots/image-2_624x410@1.png",
+    "https://dl.flathub.org/media/org/kde/gcompris/6b4a73b3e227329bd88ac50017e42bbb/screenshots/image-3_624x405@1.png",
+    "https://dl.flathub.org/media/org/kde/gcompris/6b4a73b3e227329bd88ac50017e42bbb/screenshots/image-4_624x405@1.png"
+   ]
+  },
+  "org.gnome.Mahjongg": {
+   "strona": "https://apps.gnome.org/Mahjongg/",
+   "kod": "https://gitlab.gnome.org/GNOME/gnome-mahjongg",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/Mahjongg/f5530064ec456485ae5d0fbde892c864/screenshots/image-1_624x492@1.png",
+    "https://dl.flathub.org/media/org/gnome/Mahjongg/f5530064ec456485ae5d0fbde892c864/screenshots/image-2_624x492@1.png",
+    "https://dl.flathub.org/media/org/gnome/Mahjongg/f5530064ec456485ae5d0fbde892c864/screenshots/image-3_624x492@1.png"
+   ]
+  },
+  "org.pipewire.Helvum": {
+   "strona": "https://gitlab.freedesktop.org/pipewire/helvum",
+   "kod": "https://gitlab.freedesktop.org/pipewire/helvum",
+   "screens": [
+    "https://dl.flathub.org/media/org/pipewire/Helvum/885f92e1f06d4f3d8821fcfe0913db35/screenshots/image-1_624x351@1.png"
+   ]
+  },
+  "org.gnome.Keysign": {
+   "strona": "https://wiki.gnome.org/Apps/Keysign",
+   "kod": "https://github.com/gnome-keysign/gnome-keysign/",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/Keysign/cf54bc948d63658bfa100ef83c8adbe6/screenshots/image-1_624x510@1.png",
+    "https://dl.flathub.org/media/org/gnome/Keysign/cf54bc948d63658bfa100ef83c8adbe6/screenshots/image-2_624x510@1.png"
+   ]
+  },
+  "app.rewamp.Rewamp": {
+   "strona": "https://rewamp.app",
+   "kod": "https://github.com/yoyofr/rewamp-app",
+   "screens": [
+    "https://dl.flathub.org/media/app/rewamp/Rewamp/ec413b09254511415a33d388402b9837/screenshots/image-1_624x438@1.png",
+    "https://dl.flathub.org/media/app/rewamp/Rewamp/ec413b09254511415a33d388402b9837/screenshots/image-2_624x438@1.png",
+    "https://dl.flathub.org/media/app/rewamp/Rewamp/ec413b09254511415a33d388402b9837/screenshots/image-3_624x438@1.png",
+    "https://dl.flathub.org/media/app/rewamp/Rewamp/ec413b09254511415a33d388402b9837/screenshots/image-4_624x438@1.png"
+   ]
+  },
+  "org.spotube.spotube": {
+   "strona": "https://spotube.org",
+   "kod": "https://github.com/team-spotube/spotube",
+   "screens": [
+    "https://dl.flathub.org/media/org/spotube/spotube/ef64ce1e71caacc7f25366039bec07b8/screenshots/image-1_624x420@1.png",
+    "https://dl.flathub.org/media/org/spotube/spotube/ef64ce1e71caacc7f25366039bec07b8/screenshots/image-2_624x420@1.png",
+    "https://dl.flathub.org/media/org/spotube/spotube/ef64ce1e71caacc7f25366039bec07b8/screenshots/image-3_624x420@1.png",
+    "https://dl.flathub.org/media/org/spotube/spotube/ef64ce1e71caacc7f25366039bec07b8/screenshots/image-4_624x420@1.png"
+   ]
+  },
+  "net.dashbeam.DashBeam": {
+   "strona": "https://dashbeam.net",
+   "kod": "https://github.com/tonyantony300/dashbeam",
+   "screens": [
+    "https://dl.flathub.org/media/net/dashbeam/DashBeam/122d23067253138e9e8c041aeb65535b/screenshots/image-1_624x359@1.png",
+    "https://dl.flathub.org/media/net/dashbeam/DashBeam/122d23067253138e9e8c041aeb65535b/screenshots/image-2_624x359@1.png",
+    "https://dl.flathub.org/media/net/dashbeam/DashBeam/122d23067253138e9e8c041aeb65535b/screenshots/image-3_624x359@1.png"
+   ]
+  },
+  "me.proton.Meet": {
+   "strona": "https://proton.me/meet",
+   "kod": "https://github.com/ProtonMail/WebClients",
+   "screens": [
+    "https://dl.flathub.org/media/me/proton/Meet/bfe4938240b762fe4cf7fc72c87b08f6/screenshots/image-1_624x405@1.png",
+    "https://dl.flathub.org/media/me/proton/Meet/bfe4938240b762fe4cf7fc72c87b08f6/screenshots/image-2_624x577@1.png"
+   ]
+  },
+  "dev.couthi.limon": {
+   "strona": "https://invent.kde.org/couthi/limon",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/dev/couthi/limon/ee8c194ae69a96418f44de4441abc360/screenshots/image-1_624x334@1.png",
+    "https://dl.flathub.org/media/dev/couthi/limon/ee8c194ae69a96418f44de4441abc360/screenshots/image-2_624x334@1.png"
+   ]
+  },
+  "io.github.gnostiko.ready2rip": {
+   "strona": "https://github.com/gnostiko/ready2rip",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/gnostiko.ready2rip/730a713d2038eaac161d9406281aa916/screenshots/image-1_624x457@1.png"
+   ]
+  },
+  "me.anirudhsevugan.SimpliPlay": {
+   "strona": "https://simpliplay.netlify.app/",
+   "kod": "https://github.com/A-Star100/simpliplay-desktop",
+   "screens": [
+    "https://dl.flathub.org/media/me/anirudhsevugan/SimpliPlay/2de0eb06f1417448468e459b35a45c10/screenshots/image-1_624x348@1.png",
+    "https://dl.flathub.org/media/me/anirudhsevugan/SimpliPlay/2de0eb06f1417448468e459b35a45c10/screenshots/image-2_624x348@1.png",
+    "https://dl.flathub.org/media/me/anirudhsevugan/SimpliPlay/2de0eb06f1417448468e459b35a45c10/screenshots/image-3_624x350@1.png",
+    "https://dl.flathub.org/media/me/anirudhsevugan/SimpliPlay/2de0eb06f1417448468e459b35a45c10/screenshots/image-4_624x348@1.png"
+   ]
+  },
+  "com.transmissionbt.Transmission-qt": {
+   "strona": "https://transmissionbt.com",
+   "kod": "https://github.com/transmission/transmission",
+   "screens": [
+    "https://dl.flathub.org/media/com/transmissionbt/Transmission-qt/9b23637c45632ce13bc03ea192042e5c/screenshots/image-1_orig.png"
+   ]
+  },
+  "nl.euro_office.desktopeditors": {
+   "strona": "https://github.com/Euro-Office/DesktopEditors",
+   "kod": "https://github.com/Euro-Office/DesktopEditors",
+   "screens": [
+    "https://dl.flathub.org/media/nl/euro_office/desktopeditors/0a93e97d398358ed623a79be66753ed4/screenshots/image-1_624x374@1.png",
+    "https://dl.flathub.org/media/nl/euro_office/desktopeditors/0a93e97d398358ed623a79be66753ed4/screenshots/image-2_624x374@1.png",
+    "https://dl.flathub.org/media/nl/euro_office/desktopeditors/0a93e97d398358ed623a79be66753ed4/screenshots/image-3_624x374@1.png",
+    "https://dl.flathub.org/media/nl/euro_office/desktopeditors/0a93e97d398358ed623a79be66753ed4/screenshots/image-4_624x374@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16257,6 +16370,96 @@
    "haslo": "Wizualizacja aktywności D-Bus",
    "opis": "Pokazuje diagramy sekwencji wywołań i sygnałów w D-Bus z czasem trwania. Pomaga diagnozować problemy z wydajnością aplikacji korzystających z D-Bus. Dostarcza statystyki częstotliwości sygnałów.",
    "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:app.rewamp.Rewamp": {
+   "haslo": "Odtwarzacz muzyki z emulacją chipów",
+   "opis": "Rewamp odtwarza muzykę z dawnych konsol i komputerów, emulując ich układy dźwiękowe. Obsługuje ponad 1200 formatów plików, w tym MOD, XM, S3M, IT i wiele innych. Idealny dla fanów retro‑muzyki i twórców dźwięku.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "fdroid:cn.yooss.moodiary": {
+   "haslo": "Dziennik nastrojów offline",
+   "opis": "Moodiary to aplikacja do zapisywania nastrojów i notatek z możliwością dodawania zdjęć, dźwięków i wideo. Umożliwia przeglądanie historii w kalendarzu oraz filtrowanie po kategoriach. Działa całkowicie offline i nie wymaga konta.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:org.spotube.spotube": {
+   "haslo": "Klient streamingowy z pluginami",
+   "opis": "Spotube to otwarty odtwarzacz muzyki, który korzysta z wtyczek do pobierania utworów z różnych serwisów. Pozwala na własne metadane i playlisty oraz wyświetla synchronizowane teksty piosenek. Nie gromadzi danych użytkownika.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:net.dashbeam.DashBeam": {
+   "haslo": "Bezpośrednia wymiana plików",
+   "opis": "DashBeam przesyła pliki bezpośrednio między urządzeniami przez szyfrowane połączenie peer‑to‑peer. Nie wymaga konta ani serwera pośredniczącego, a transfery nie mają limitu rozmiaru.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:me.proton.Meet": {
+   "haslo": "Wideokonferencje z szyfrowaniem E2E",
+   "opis": "Proton Meet umożliwia prowadzenie spotkań wideo z pełnym szyfrowaniem end‑to‑end. Tylko uczestnicy widzą i słyszą siebie, a ekran można udostępniać. Łatwe dołączenie przez link.",
+   "kategoria": "Komunikacja",
+   "zamiennik": ""
+  },
+  "flathub:dev.couthi.limon": {
+   "haslo": "Prosty odtwarzacz dźwięku",
+   "opis": "Limon to lekki program do odtwarzania plików audio. Nie ma zbędnych funkcji, po prostu odtwarza wybrany plik i zamyka się po zakończeniu. Stworzony dla producentów muzyki, którzy potrzebują szybkiego odtwarzania próbek.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.gnostiko.ready2rip": {
+   "haslo": "Odtwarzanie płyt CD na komputer",
+   "opis": "Ready2Rip to prosty program do nagrywania muzyki z płyt CD. Obsługuje różne formaty wyjściowe (FLAC, WAV, AIFF, MP3, AAC, Opus) oraz tagi i okładki albumów. Ma tryby bezpieczeństwa i szybkiego nagrywania.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:me.anirudhsevugan.SimpliPlay": {
+   "haslo": "Odtwarzacz multimedialny z dodatkami",
+   "opis": "SimpliPlay to prosty odtwarzacz obsługujący filmy i audio, w tym strumienie HLS i MPEG‑DASH. Umożliwia instalowanie wtyczek JavaScript do zmiany wyglądu i funkcji. Obsługuje napisy i zrzuty ekranu.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:com.transmissionbt.Transmission-qt": {
+   "haslo": "Klient BitTorrent z prostym interfejsem",
+   "opis": "Pozwala pobierać i udostępniać pliki przez protokół BitTorrent. Działa na Linuxie, Windowsie i macOS. Umożliwia kontrolę transferów i zarządzanie listą zadań.",
+   "kategoria": "Internet i przeglądarki",
+   "zamiennik": "uTorrent"
+  },
+  "flathub:nl.euro_office.desktopeditors": {
+   "haslo": "Pakiet biurowy bez połączenia z Internetem",
+   "opis": "Edytuje dokumenty tekstowe, arkusze kalkulacyjne, prezentacje i PDF-y. Obsługuje formaty Office Open XML i OpenDocument. Przechowuje pliki lokalnie, bez potrzeby sieci.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": "LibreOffice"
+  },
+  "flathub:org.gnome.Mahjongg": {
+   "haslo": "Gra w Mahjong Solitaire",
+   "opis": "Rozgrywka polega na łączeniu par identycznych kafelków. Celem jest wyczyszczenie planszy w jak najkrótszym czasie. Gra dostępna w wielu wersjach i stylach.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:org.pipewire.Helvum": {
+   "haslo": "Wizualny patchbay dla PipeWire",
+   "opis": "Pozwala tworzyć i usuwać połączenia pomiędzy aplikacjami oraz urządzeniami audio, wideo i MIDI. Umożliwia przekierowywanie strumieni dźwięku i wideo w czasie rzeczywistym. Interfejs jest graficzny i intuicyjny.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.Keysign": {
+   "haslo": "Pomocnik podpisywania kluczy OpenPGP",
+   "opis": "Umożliwia bezpieczne podpisywanie kluczy OpenPGP przez sieć lokalną lub Bluetooth. Obsługuje skanowanie kodów kreskowych kluczy. Wysyła podpisy do zaufanych użytkowników przez skonfigurowanego klienta e‑mail.",
+   "kategoria": "Prywatność i bezpieczeństwo",
+   "zamiennik": "GnuPG"
+  },
+  "fdroid:com.termux.api": {
+   "haslo": "Rozszerzenie Termux do funkcji Androida",
+   "opis": "Pozwala z terminala wysyłać SMS-y, odczytywać GPS, korzystać z klawiatury i innych funkcji systemowych. Działa jako wtyczka do aplikacji Termux. Umożliwia automatyzację zadań na Androidzie.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.gcompris": {
+   "haslo": "Zestaw gier edukacyjnych dla dzieci",
+   "opis": "Zawiera liczne aktywności dla dzieci w wieku 2‑10 lat, uczące liczenia, czytania i logicznego myślenia. Każda gra ma prosty interfejs i jest przeznaczona do nauki w formie zabawy. Dostępne w wielu językach.",
+   "kategoria": "Nauka i edukacja",
    "zamiennik": ""
   }
  }
