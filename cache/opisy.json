@@ -8755,6 +8755,85 @@
     "https://dl.flathub.org/media/nl/euro_office/desktopeditors/0a93e97d398358ed623a79be66753ed4/screenshots/image-3_624x374@1.png",
     "https://dl.flathub.org/media/nl/euro_office/desktopeditors/0a93e97d398358ed623a79be66753ed4/screenshots/image-4_624x374@1.png"
    ]
+  },
+  "com.odnoyko.valot": {
+   "strona": "https://valot.work",
+   "kod": "https://gitlab.com/valot/app/valot",
+   "screens": [
+    "https://dl.flathub.org/media/com/odnoyko/valot/ed388d3f7eeeb7913406df275eebc1c4/screenshots/image-1_624x429@1.png",
+    "https://dl.flathub.org/media/com/odnoyko/valot/ed388d3f7eeeb7913406df275eebc1c4/screenshots/image-2_624x429@1.png",
+    "https://dl.flathub.org/media/com/odnoyko/valot/ed388d3f7eeeb7913406df275eebc1c4/screenshots/image-3_624x429@1.png",
+    "https://dl.flathub.org/media/com/odnoyko/valot/ed388d3f7eeeb7913406df275eebc1c4/screenshots/image-4_624x429@1.png"
+   ]
+  },
+  "com.github.maoschanz.drawing": {
+   "strona": "https://maoschanz.github.io/drawing",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/github/maoschanz.drawing/353ee37bc2557f42e0d4fd0f5795db03/screenshots/image-1_624x392@1.png",
+    "https://dl.flathub.org/media/com/github/maoschanz.drawing/353ee37bc2557f42e0d4fd0f5795db03/screenshots/image-2_624x392@1.png",
+    "https://dl.flathub.org/media/com/github/maoschanz.drawing/353ee37bc2557f42e0d4fd0f5795db03/screenshots/image-3_624x392@1.png",
+    "https://dl.flathub.org/media/com/github/maoschanz.drawing/353ee37bc2557f42e0d4fd0f5795db03/screenshots/image-4_624x392@1.png"
+   ]
+  },
+  "org.kde.minuet": {
+   "strona": "https://minuet.kde.org",
+   "kod": "https://invent.kde.org/education/minuet",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/minuet.desktop/f293bffc0eb05f9fd508bd17c308a9ce/screenshots/image-1_624x345@1.png"
+   ]
+  },
+  "io.github.vinser.pixyne": {
+   "strona": "https://github.com/vinser/pixyne",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/vinser.pixyne/21a9a9e135779a319280aae296cbe40d/screenshots/image-1_624x416@1.png",
+    "https://dl.flathub.org/media/io/github/vinser.pixyne/21a9a9e135779a319280aae296cbe40d/screenshots/image-2_624x414@1.png",
+    "https://dl.flathub.org/media/io/github/vinser.pixyne/21a9a9e135779a319280aae296cbe40d/screenshots/image-3_624x416@1.png",
+    "https://dl.flathub.org/media/io/github/vinser.pixyne/21a9a9e135779a319280aae296cbe40d/screenshots/image-4_624x414@1.png"
+   ]
+  },
+  "org.gnome.design.IconLibrary": {
+   "strona": "https://gitlab.gnome.org/World/design/icon-library",
+   "kod": "https://gitlab.gnome.org/World/design/icon-library",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/design.IconLibrary/0fa76fdc7cfca1def589a9755bfc84b7/screenshots/image-1_624x599@1.png"
+   ]
+  },
+  "net.blumia.pineapple-pictures": {
+   "strona": "https://github.com/BLumia/pineapple-pictures",
+   "kod": "https://github.com/BLumia/pineapple-pictures",
+   "screens": [
+    "https://dl.flathub.org/media/net/blumia/pineapple-pictures/99bcf775b136f04842378b02c5535f37/screenshots/image-1_624x379@1.png",
+    "https://dl.flathub.org/media/net/blumia/pineapple-pictures/99bcf775b136f04842378b02c5535f37/screenshots/image-2_624x447@1.png",
+    "https://dl.flathub.org/media/net/blumia/pineapple-pictures/99bcf775b136f04842378b02c5535f37/screenshots/image-3_624x447@1.png"
+   ]
+  },
+  "org.gnome.gitlab.msduman.MeshMC": {
+   "strona": "https://projecttick.org",
+   "kod": "https://gitlab.gnome.org/msduman/MeshMC",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/gitlab.msduman.MeshMC/a241ca83e9d8b7e8f79cc07f4ce3719e/screenshots/image-1_624x534@1.png",
+    "https://dl.flathub.org/media/org/gnome/gitlab.msduman.MeshMC/a241ca83e9d8b7e8f79cc07f4ce3719e/screenshots/image-2_624x491@1.png",
+    "https://dl.flathub.org/media/org/gnome/gitlab.msduman.MeshMC/a241ca83e9d8b7e8f79cc07f4ce3719e/screenshots/image-3_624x560@1.png",
+    "https://dl.flathub.org/media/org/gnome/gitlab.msduman.MeshMC/a241ca83e9d8b7e8f79cc07f4ce3719e/screenshots/image-4_624x482@1.png"
+   ]
+  },
+  "de.gruetze_software.VideoScrap2000": {
+   "strona": "https://www.gruetze-software.de",
+   "kod": "https://github.com/gruetze-software/VideoScrap2000",
+   "screens": [
+    "https://dl.flathub.org/media/de/gruetze_software/VideoScrap2000/e411418e2ffd6de26d47e76b8d5e9ae8/screenshots/image-1_624x462@1.png",
+    "https://dl.flathub.org/media/de/gruetze_software/VideoScrap2000/e411418e2ffd6de26d47e76b8d5e9ae8/screenshots/image-2_624x462@1.png",
+    "https://dl.flathub.org/media/de/gruetze_software/VideoScrap2000/e411418e2ffd6de26d47e76b8d5e9ae8/screenshots/image-3_624x462@1.png"
+   ]
+  },
+  "app.ryujinx.Ryujinx": {
+   "strona": "https://ryujinx.app/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/app/ryujinx/Ryujinx/be8e545756f678004b447efd9f45dedb/screenshots/image-1_624x397@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16460,6 +16539,60 @@
    "haslo": "Zestaw gier edukacyjnych dla dzieci",
    "opis": "Zawiera liczne aktywności dla dzieci w wieku 2‑10 lat, uczące liczenia, czytania i logicznego myślenia. Każda gra ma prosty interfejs i jest przeznaczona do nauki w formie zabawy. Dostępne w wielu językach.",
    "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.gitlab.msduman.MeshMC": {
+   "haslo": "Launcher do Minecraft z obsługą wielu wersji",
+   "opis": "Pozwala tworzyć i zarządzać oddzielnymi instancjami gry, instalować modloadery i pakiety modów, a także kontrolować ustawienia Java i pamięci. Użyteczne dla graczy, którzy chcą testować różne wersje i mody.",
+   "kategoria": "Gry",
+   "zamiennik": "Minecraft Launcher"
+  },
+  "flathub:de.gruetze_software.VideoScrap2000": {
+   "haslo": "Zarządzanie biblioteką filmów i seriali",
+   "opis": "Przegląda kolekcję, pobiera metadane i grafikę z serwisów takich jak TMDB, a następnie zapisuje je w plikach NFO i obrazkach obok filmów. Obsługuje Kodi i pozwala na edycję opisów oraz ocen.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:app.ryujinx.Ryujinx": {
+   "haslo": "Emulator konsoli Nintendo Switch",
+   "opis": "Otwarty emulator, który stara się zapewnić wysoką dokładność i wydajność. Posiada przyjazny interfejs i regularne, spójne aktualizacje. Dla osób chcących uruchamiać gry z Switch na komputerze.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:com.odnoyko.valot": {
+   "haslo": "Śledzenie czasu pracy i zarobków",
+   "opis": "Rejestruje czas pracy, wylicza zarobki na podstawie ustawionej stawki godzinowej i wyświetla wyniki w czasie rzeczywistym. Umożliwia organizację projektów i klientów w kolorach.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:com.github.maoschanz.drawing": {
+   "haslo": "Prosty edytor obrazów z rysowaniem",
+   "opis": "Pozwala przycinać, zmieniać rozmiar, obracać obrazy oraz dodawać tekst i rysować przy pomocy pióra, linii i kształtów. Obsługuje PNG, JPEG i BMP. Idealny do szybkich poprawek i tworzenia memów.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.minuet": {
+   "haslo": "Narzędzie do nauki słuchania muzyki",
+   "opis": "Zawiera ćwiczenia na rozpoznawanie interwałów, akordów i skal. Pomaga w rozwijaniu słuchu muzycznego, szczególnie przydatne dla uczących się gry na instrumentach.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.vinser.pixyne": {
+   "haslo": "Organizacja i czyszczenie zdjęć",
+   "opis": "Pozwala oznaczać zdjęcia do usunięcia, edytować daty EXIF oraz przycinać. Zapamiętuje stan folderu, dzięki czemu można cofnąć zmiany. Przydatne przy dużych kolekcjach zdjęć.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.design.IconLibrary": {
+   "haslo": "Biblioteka ikon dla aplikacji GNOME",
+   "opis": "Umożliwia wyszukiwanie i pobieranie symbolicznych ikon, które można wykorzystać w projektach aplikacji GNOME. Nie wymaga instalacji dodatkowego oprogramowania.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:net.blumia.pineapple-pictures": {
+   "haslo": "Lekki przeglądarka obrazów",
+   "opis": "Pineapple Pictures to prosty i szybki program do podglądu zdjęć. Nie posiada funkcji zarządzania kolekcją, ale oferuje wygodne miniatury przy powiększeniu. Idealny dla osób szukających szybkiego podglądu obrazów.",
+   "kategoria": "Grafika i zdjęcia",
    "zamiennik": ""
   }
  }
