@@ -8834,6 +8834,47 @@
    "screens": [
     "https://dl.flathub.org/media/app/ryujinx/Ryujinx/be8e545756f678004b447efd9f45dedb/screenshots/image-1_624x397@1.png"
    ]
+  },
+  "org.kde.koko": {
+   "strona": "https://apps.kde.org/koko",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/koko.desktop/3e9ed76b6de6747643842390a30baa78/screenshots/image-1_624x489@1.png"
+   ]
+  },
+  "org.kde.kronometer": {
+   "strona": "https://apps.kde.org/kronometer",
+   "kod": "https://invent.kde.org/utilities/kronometer",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/kronometer/977f5b599b7ebc31931e3692486a706c/screenshots/image-1_624x280@1.png"
+   ]
+  },
+  "org.learningequality.Kolibri": {
+   "strona": "https://learningequality.org/kolibri/",
+   "kod": "https://github.com/learningequality/kolibri",
+   "screens": [
+    "https://dl.flathub.org/media/org/learningequality/Kolibri/666a9b10812f62b72188ad0556b175f8/screenshots/image-1_624x457@1.png",
+    "https://dl.flathub.org/media/org/learningequality/Kolibri/666a9b10812f62b72188ad0556b175f8/screenshots/image-2_624x457@1.png",
+    "https://dl.flathub.org/media/org/learningequality/Kolibri/666a9b10812f62b72188ad0556b175f8/screenshots/image-3_624x457@1.png"
+   ]
+  },
+  "app.drey.Warp": {
+   "strona": "https://apps.gnome.org/Warp/",
+   "kod": "https://gitlab.gnome.org/World/warp/",
+   "screens": [
+    "https://dl.flathub.org/media/app/drey/Warp/66b2b74abeecd4bc7aa79644c759a203/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/app/drey/Warp/66b2b74abeecd4bc7aa79644c759a203/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/app/drey/Warp/66b2b74abeecd4bc7aa79644c759a203/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/app/drey/Warp/66b2b74abeecd4bc7aa79644c759a203/screenshots/image-4_orig.png"
+   ]
+  },
+  "io.github.ryonakano.louper": {
+   "strona": "https://github.com/ryonakano/louper",
+   "kod": "https://github.com/ryonakano/louper",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/ryonakano.louper/eb76de3cddac0dbb8e8e1d4e82efef9f/screenshots/image-1_624x348@1.png",
+    "https://dl.flathub.org/media/io/github/ryonakano.louper/eb76de3cddac0dbb8e8e1d4e82efef9f/screenshots/image-2_624x348@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16593,6 +16634,36 @@
    "haslo": "Lekki przeglądarka obrazów",
    "opis": "Pineapple Pictures to prosty i szybki program do podglądu zdjęć. Nie posiada funkcji zarządzania kolekcją, ale oferuje wygodne miniatury przy powiększeniu. Idealny dla osób szukających szybkiego podglądu obrazów.",
    "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.ryonakano.louper": {
+   "haslo": "Rozszerza wybrany tekst",
+   "opis": "Aplikacja, która pokazuje zaznaczony tekst w dużej czcionce. Umożliwia kopiowanie fragmentów i szybkie zamknięcie. Przydatna przy czytaniu małych liter.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.koko": {
+   "haslo": "Przeglądarka zdjęć",
+   "opis": "Aplikacja do przeglądania i organizacji obrazów. Pokazuje miniatury i pozwala na podgląd w pełnym rozmiarze. Nie posiada edycji, tylko wyświetlanie.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.kronometer": {
+   "haslo": "Stoper z zapisami",
+   "opis": "Stoper z funkcjami pauzy, resetu i zapisu czasów. Można zapisywać i sortować przebiegi. Użyteczny przy treningach i pomiarach czasu.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.learningequality.Kolibri": {
+   "haslo": "Offline platforma edukacyjna",
+   "opis": "Dostarcza materiały edukacyjne w trybie offline. Zawiera lekcje, testy, książki i gry. Dostępne w wielu językach.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:app.drey.Warp": {
+   "haslo": "Bezpieczne przesyłanie plików",
+   "opis": "Wysyła pliki między urządzeniami, szyfrując je i wybierając najlepszy sposób transferu. Obsługuje kod słowny i QR. Wymaga połączenia internetowego.",
+   "kategoria": "Narzędzia",
    "zamiennik": ""
   }
  }
