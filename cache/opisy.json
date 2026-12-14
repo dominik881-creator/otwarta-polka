@@ -8875,6 +8875,49 @@
     "https://dl.flathub.org/media/io/github/ryonakano.louper/eb76de3cddac0dbb8e8e1d4e82efef9f/screenshots/image-1_624x348@1.png",
     "https://dl.flathub.org/media/io/github/ryonakano.louper/eb76de3cddac0dbb8e8e1d4e82efef9f/screenshots/image-2_624x348@1.png"
    ]
+  },
+  "io.github.seadve.Breathing": {
+   "strona": "https://github.com/SeaDve/Breathing",
+   "kod": "https://github.com/SeaDve/Breathing",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/seadve.Breathing/90dd2e46bed1d575730317731135b523/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/seadve.Breathing/90dd2e46bed1d575730317731135b523/screenshots/image-2_orig.png"
+   ]
+  },
+  "org.gnome.Geary": {
+   "strona": "https://gitlab.gnome.org/GNOME/geary/-/wikis",
+   "kod": "https://gitlab.gnome.org/GNOME/geary/",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/Geary/adee62328b9b1058cf378bcd1422c629/screenshots/image-1_624x306@1.png",
+    "https://dl.flathub.org/media/org/gnome/Geary/adee62328b9b1058cf378bcd1422c629/screenshots/image-2_624x409@1.png",
+    "https://dl.flathub.org/media/org/gnome/Geary/adee62328b9b1058cf378bcd1422c629/screenshots/image-3_624x506@1.png"
+   ]
+  },
+  "io.github.nate_xyz.Conjure": {
+   "strona": "https://github.com/nate-xyz/conjure",
+   "kod": "https://github.com/nate-xyz/conjure",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/nate_xyz.Conjure.desktop/ae9e36a540543693ac29327ff33151dc/screenshots/image-1_624x433@1.png",
+    "https://dl.flathub.org/media/io/github/nate_xyz.Conjure.desktop/ae9e36a540543693ac29327ff33151dc/screenshots/image-2_624x516@1.png",
+    "https://dl.flathub.org/media/io/github/nate_xyz.Conjure.desktop/ae9e36a540543693ac29327ff33151dc/screenshots/image-3_624x455@1.png"
+   ]
+  },
+  "me.dusansimic.DynamicWallpaper": {
+   "strona": "https://github.com/dusansimic/dynamic-wallpaper",
+   "kod": "https://github.com/dusansimic/dynamic-wallpaper",
+   "screens": [
+    "https://dl.flathub.org/media/me/dusansimic/DynamicWallpaper/a9d97fcc680473a2a1801180e2872f1b/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/me/dusansimic/DynamicWallpaper/a9d97fcc680473a2a1801180e2872f1b/screenshots/image-2_orig.png"
+   ]
+  },
+  "dev.nucleusframework.Lab": {
+   "strona": "https://github.com/NucleusFramework/Nucleus",
+   "kod": "https://github.com/NucleusFramework/Nucleus",
+   "screens": [
+    "https://dl.flathub.org/media/dev/nucleusframework/Lab/9f2c3e1be05aae8fc9207f210bdee52c/screenshots/image-1_624x390@1.png",
+    "https://dl.flathub.org/media/dev/nucleusframework/Lab/9f2c3e1be05aae8fc9207f210bdee52c/screenshots/image-2_624x390@1.png",
+    "https://dl.flathub.org/media/dev/nucleusframework/Lab/9f2c3e1be05aae8fc9207f210bdee52c/screenshots/image-3_624x390@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16663,6 +16706,36 @@
   "flathub:app.drey.Warp": {
    "haslo": "Bezpieczne przesyłanie plików",
    "opis": "Wysyła pliki między urządzeniami, szyfrując je i wybierając najlepszy sposób transferu. Obsługuje kod słowny i QR. Wymaga połączenia internetowego.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:dev.nucleusframework.Lab": {
+   "haslo": "Przeglądarka API dla aplikacji Java",
+   "opis": "Nucleus Lab pokazuje, jak działają funkcje desktopowe w systemie Linux. Umożliwia testowanie powiadomień, skrótów czy trybu ciemnego przed wdrożeniem w aplikacji. Jest przydatny dla programistów tworzących programy w Javie.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.seadve.Breathing": {
+   "haslo": "Aplikacja do relaksu i medytacji",
+   "opis": "Guiduje użytkownika w kontrolowanym oddechu, pomagając zmniejszyć lęk. Prosty interfejs i tryb ciemny ułatwiają korzystanie. Działa na Linuxie i obsługuje skróty klawiszowe.",
+   "kategoria": "Zdrowie i sport",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.Geary": {
+   "haslo": "Klient poczty e‑mail dla GNOME",
+   "opis": "Pozwala wysyłać i odbierać e‑maile w przeglądaniu konwersacji. Szybka konfiguracja konta i pełne wyszukiwanie ułatwiają zarządzanie wiadomościami. Działa w środowisku GNOME.",
+   "kategoria": "Komunikacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.nate_xyz.Conjure": {
+   "haslo": "Edytor obrazów oparty na ImageMagick",
+   "opis": "Pozwala zmieniać rozmiar, przycinać, obracać i stosować filtry do zdjęć. Wykorzystuje popularne polecenia ImageMagick w prostym interfejsie. Idealny dla osób potrzebujących szybkich zmian w obrazach.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:me.dusansimic.DynamicWallpaper": {
+   "haslo": "Tworzenie podwójnych tapet dla GNOME",
+   "opis": "Umożliwia wybór par tapet na tryb jasny i ciemny w GNOME 42+. Zapewnia łatwe dodawanie własnych zestawów tapet do ustawień systemowych. Działa na Linuxie.",
    "kategoria": "Narzędzia",
    "zamiennik": ""
   }
