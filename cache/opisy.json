@@ -8946,6 +8946,34 @@
     "https://dl.flathub.org/media/ir/imansalmani/IPlan/60ae06144baa4567c8a3a07266f40d64/screenshots/image-3_624x351@1.png",
     "https://dl.flathub.org/media/ir/imansalmani/IPlan/60ae06144baa4567c8a3a07266f40d64/screenshots/image-4_624x351@1.png"
    ]
+  },
+  "re.sonny.Workbench": {
+   "strona": "https://workbench.sonny.re",
+   "kod": "https://workbench.sonny.re/source",
+   "screens": [
+    "https://dl.flathub.org/media/re/sonny/Workbench/c14fdf8ff2c55c6be57f45c0898c2b7e/screenshots/image-1_624x457@1.png",
+    "https://dl.flathub.org/media/re/sonny/Workbench/c14fdf8ff2c55c6be57f45c0898c2b7e/screenshots/image-2_624x457@1.png",
+    "https://dl.flathub.org/media/re/sonny/Workbench/c14fdf8ff2c55c6be57f45c0898c2b7e/screenshots/image-3_624x457@1.png"
+   ]
+  },
+  "com.rafaelmardojai.SharePreview": {
+   "strona": "https://apps.gnome.org/SharePreview/",
+   "kod": "https://github.com/rafaelmardojai/share-preview/",
+   "screens": [
+    "https://dl.flathub.org/media/com/rafaelmardojai/SharePreview/e0b57118307f75daa31807173ba8009f/screenshots/image-1_624x660@1.png",
+    "https://dl.flathub.org/media/com/rafaelmardojai/SharePreview/e0b57118307f75daa31807173ba8009f/screenshots/image-2_624x451@1.png",
+    "https://dl.flathub.org/media/com/rafaelmardojai/SharePreview/e0b57118307f75daa31807173ba8009f/screenshots/image-3_624x660@1.png"
+   ]
+  },
+  "de.haeckerfelix.Fragments": {
+   "strona": "https://apps.gnome.org/Fragments/",
+   "kod": "https://gitlab.gnome.org/World/Fragments",
+   "screens": [
+    "https://dl.flathub.org/media/de/haeckerfelix/Fragments/c3b2409955862736af09110e2ca39097/screenshots/image-1_624x501@1.png",
+    "https://dl.flathub.org/media/de/haeckerfelix/Fragments/c3b2409955862736af09110e2ca39097/screenshots/image-2_624x501@1.png",
+    "https://dl.flathub.org/media/de/haeckerfelix/Fragments/c3b2409955862736af09110e2ca39097/screenshots/image-3_624x501@1.png",
+    "https://dl.flathub.org/media/de/haeckerfelix/Fragments/c3b2409955862736af09110e2ca39097/screenshots/image-4_624x501@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16782,6 +16810,24 @@
   "flathub:ir.imansalmani.IPlan": {
    "haslo": "Planowanie zadań i projektów",
    "opis": "Twórz listy, projekty i podzadania, ustaw timer i przeglądaj kalendarz. Wyszukiwanie globalne i porządkowanie przeciąganiem.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:re.sonny.Workbench": {
+   "haslo": "IDE do tworzenia aplikacji GNOME",
+   "opis": "Workbench to środowisko programistyczne dla GNOME, pozwalające na szybkie prototypowanie interfejsów GTK. Obsługuje JavaScript, Rust, Python i Vala oraz automatyczne podglądy CSS. Ułatwia naukę i testowanie kodu.",
+   "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:com.rafaelmardojai.SharePreview": {
+   "haslo": "Podgląd kart społecznościowych",
+   "opis": "Aplikacja umożliwia podgląd i debugowanie metadanych stron internetowych, które pojawiają się przy udostępnianiu w mediach społecznościowych. Pomaga sprawdzić, jak strona będzie wyglądać w Facebooku czy Twitterze.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:de.haeckerfelix.Fragments": {
+   "haslo": "Klient BitTorrent",
+   "opis": "Fragments to prosty klient BitTorrent, pozwalający pobierać pliki wideo, muzykę czy obrazy instalacyjne. Obsługuje kolejki, automatyczne wykrywanie linków magnet i zarządzanie poszczególnymi plikami w torrentach.",
    "kategoria": "Narzędzia",
    "zamiennik": ""
   }
