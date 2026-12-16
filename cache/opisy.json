@@ -8918,6 +8918,34 @@
     "https://dl.flathub.org/media/dev/nucleusframework/Lab/9f2c3e1be05aae8fc9207f210bdee52c/screenshots/image-2_624x390@1.png",
     "https://dl.flathub.org/media/dev/nucleusframework/Lab/9f2c3e1be05aae8fc9207f210bdee52c/screenshots/image-3_624x390@1.png"
    ]
+  },
+  "io.github.cleomenezesjr.Serigy": {
+   "strona": "https://github.com/CleoMenezesJr/Serigy",
+   "kod": "https://github.com/CleoMenezesJr/Serigy",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/cleomenezesjr.Serigy/c9e04b5b418f9aad4b6905766ecce37e/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/cleomenezesjr.Serigy/c9e04b5b418f9aad4b6905766ecce37e/screenshots/image-2_orig.png"
+   ]
+  },
+  "io.github.seadve.Mousai": {
+   "strona": "https://github.com/SeaDve/Mousai",
+   "kod": "https://github.com/SeaDve/Mousai",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/seadve.Mousai/e1e69a271c7db203e5c68d5e802a68e1/screenshots/image-1_624x495@1.png",
+    "https://dl.flathub.org/media/io/github/seadve.Mousai/e1e69a271c7db203e5c68d5e802a68e1/screenshots/image-2_624x495@1.png",
+    "https://dl.flathub.org/media/io/github/seadve.Mousai/e1e69a271c7db203e5c68d5e802a68e1/screenshots/image-3_624x495@1.png",
+    "https://dl.flathub.org/media/io/github/seadve.Mousai/e1e69a271c7db203e5c68d5e802a68e1/screenshots/image-4_624x495@1.png"
+   ]
+  },
+  "ir.imansalmani.IPlan": {
+   "strona": "https://github.com/iman-salmani/iplan",
+   "kod": "https://github.com/iman-salmani/iplan",
+   "screens": [
+    "https://dl.flathub.org/media/ir/imansalmani/IPlan/60ae06144baa4567c8a3a07266f40d64/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/ir/imansalmani/IPlan/60ae06144baa4567c8a3a07266f40d64/screenshots/image-2_624x780@1.png",
+    "https://dl.flathub.org/media/ir/imansalmani/IPlan/60ae06144baa4567c8a3a07266f40d64/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/ir/imansalmani/IPlan/60ae06144baa4567c8a3a07266f40d64/screenshots/image-4_624x351@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16736,6 +16764,24 @@
   "flathub:me.dusansimic.DynamicWallpaper": {
    "haslo": "Tworzenie podwójnych tapet dla GNOME",
    "opis": "Umożliwia wybór par tapet na tryb jasny i ciemny w GNOME 42+. Zapewnia łatwe dodawanie własnych zestawów tapet do ustawień systemowych. Działa na Linuxie.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.cleomenezesjr.Serigy": {
+   "haslo": "Minimalny menedżer schowka",
+   "opis": "Zbieraj tylko najważniejsze kopie tekstu i plików. Ograniczona liczba slotów, możliwość oznaczania ulubionych i tryb incognito. Szybki dostęp klawiszowo.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.seadve.Mousai": {
+   "haslo": "Rozpoznawanie piosenek w sekundach",
+   "opis": "Kliknij przycisk, a aplikacja podpowie tytuł i wykonawcę. Działa podobnie do Shazam, ale bez reklam. Można zapisywać wyniki na później.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:ir.imansalmani.IPlan": {
+   "haslo": "Planowanie zadań i projektów",
+   "opis": "Twórz listy, projekty i podzadania, ustaw timer i przeglądaj kalendarz. Wyszukiwanie globalne i porządkowanie przeciąganiem.",
    "kategoria": "Narzędzia",
    "zamiennik": ""
   }
