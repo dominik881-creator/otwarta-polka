@@ -8974,6 +8974,99 @@
     "https://dl.flathub.org/media/de/haeckerfelix/Fragments/c3b2409955862736af09110e2ca39097/screenshots/image-3_624x501@1.png",
     "https://dl.flathub.org/media/de/haeckerfelix/Fragments/c3b2409955862736af09110e2ca39097/screenshots/image-4_624x501@1.png"
    ]
+  },
+  "com.belmoussaoui.ReadItLater": {
+   "strona": "https://gitlab.gnome.org/World/read-it-later",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/belmoussaoui/ReadItLater/c0a43dc93324a79ccd97bdeeeb73d94c/screenshots/image-1_624x485@1.png",
+    "https://dl.flathub.org/media/com/belmoussaoui/ReadItLater/c0a43dc93324a79ccd97bdeeeb73d94c/screenshots/image-2_624x485@1.png",
+    "https://dl.flathub.org/media/com/belmoussaoui/ReadItLater/c0a43dc93324a79ccd97bdeeeb73d94c/screenshots/image-3_orig.png"
+   ]
+  },
+  "dev.linwood.butterfly": {
+   "strona": "https://butterfly.linwood.dev/",
+   "kod": "https://github.com/LinwoodDev/Butterfly.git",
+   "screens": [
+    "https://dl.flathub.org/media/dev/linwood/butterfly/d79b23a86ac0c5295af1d24c21e14b29/screenshots/image-1_624x380@1.png",
+    "https://dl.flathub.org/media/dev/linwood/butterfly/d79b23a86ac0c5295af1d24c21e14b29/screenshots/image-2_624x380@1.png"
+   ]
+  },
+  "org.siril.Siril": {
+   "strona": "https://www.siril.org",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/siril/Siril/962732254c24c69ff549645290cbdba1/screenshots/image-1_624x375@1.png",
+    "https://dl.flathub.org/media/org/siril/Siril/962732254c24c69ff549645290cbdba1/screenshots/image-2_624x375@1.png",
+    "https://dl.flathub.org/media/org/siril/Siril/962732254c24c69ff549645290cbdba1/screenshots/image-3_624x516@1.png"
+   ]
+  },
+  "io.github.nate_xyz.Resonance": {
+   "strona": "https://github.com/nate-xyz/resonance",
+   "kod": "https://github.com/nate-xyz/resonance",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/nate_xyz.Resonance/0ab40f5dfc0891800adf770b672962c9/screenshots/image-1_624x552@1.png",
+    "https://dl.flathub.org/media/io/github/nate_xyz.Resonance/0ab40f5dfc0891800adf770b672962c9/screenshots/image-2_624x532@1.png",
+    "https://dl.flathub.org/media/io/github/nate_xyz.Resonance/0ab40f5dfc0891800adf770b672962c9/screenshots/image-3_624x532@1.png",
+    "https://dl.flathub.org/media/io/github/nate_xyz.Resonance/0ab40f5dfc0891800adf770b672962c9/screenshots/image-4_624x891@1.png"
+   ]
+  },
+  "org.kde.neochat": {
+   "strona": "https://apps.kde.org/neochat",
+   "kod": "https://invent.kde.org/network/neochat",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/neochat/80a976562c943e99a6aa12da4ae19799/screenshots/image-1_624x488@1.png",
+    "https://dl.flathub.org/media/org/kde/neochat/80a976562c943e99a6aa12da4ae19799/screenshots/image-2_624x488@1.png"
+   ]
+  },
+  "io.github.Lambdasz.Aerial-Analytics-Platform": {
+   "strona": "https://github.com/Lambdasz/Aerial-Analytics-Platform",
+   "kod": "https://github.com/Lambdasz/Aerial-Analytics-Platform",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/Lambdasz.Aerial-Analytics-Platform/42726fbf07aa4393453a920b7dcf5345/screenshots/image-1_624x416@1.png"
+   ]
+  },
+  "io.github.yesser_studios.BDGM": {
+   "strona": "https://github.com/yesser-studios/bdgm",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/yesser_studios.BDGM/bb5cca81ada5e2841b5113ab33d1ec90/screenshots/image-1_624x445@1.png",
+    "https://dl.flathub.org/media/io/github/yesser_studios.BDGM/bb5cca81ada5e2841b5113ab33d1ec90/screenshots/image-2_624x445@1.png"
+   ]
+  },
+  "io.github.marcopcabrera.HiFiDvdMaker": {
+   "strona": "https://github.com/marcopcabrera/HiFiDvdMaker",
+   "kod": "https://github.com/marcopcabrera/HiFiDvdMaker",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/marcopcabrera.HiFiDvdMaker/e04b1e2878e8d48b12c00caa3adb7045/screenshots/image-1_624x614@1.png"
+   ]
+  },
+  "org.tabos.stamp": {
+   "strona": "https://www.tabos.org/",
+   "kod": "https://gitlab.gnome.org/jbrummer/stamp",
+   "screens": [
+    "https://dl.flathub.org/media/org/tabos/stamp/3f7921e89175446b564dd3c1bcde0334/screenshots/image-1_624x395@1.png",
+    "https://dl.flathub.org/media/org/tabos/stamp/3f7921e89175446b564dd3c1bcde0334/screenshots/image-2_624x395@1.png",
+    "https://dl.flathub.org/media/org/tabos/stamp/3f7921e89175446b564dd3c1bcde0334/screenshots/image-3_624x395@1.png",
+    "https://dl.flathub.org/media/org/tabos/stamp/3f7921e89175446b564dd3c1bcde0334/screenshots/image-4_624x442@1.png"
+   ]
+  },
+  "io.github.sopaco.CLV3000-Plus": {
+   "strona": "https://github.com/sopaco/CLV3000-Plus",
+   "kod": "https://github.com/sopaco/CLV3000-Plus",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/sopaco.CLV3000-Plus/28a8efd60226b4a76a012b0078382492/screenshots/image-1_624x382@1.png",
+    "https://dl.flathub.org/media/io/github/sopaco.CLV3000-Plus/28a8efd60226b4a76a012b0078382492/screenshots/image-2_624x383@1.png",
+    "https://dl.flathub.org/media/io/github/sopaco.CLV3000-Plus/28a8efd60226b4a76a012b0078382492/screenshots/image-3_624x385@1.png",
+    "https://dl.flathub.org/media/io/github/sopaco.CLV3000-Plus/28a8efd60226b4a76a012b0078382492/screenshots/image-4_624x382@1.png"
+   ]
+  },
+  "io.github.voidworks_interactive.DronefallGame": {
+   "strona": "https://voidworksinteractive.itch.io/dronefall",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/voidworks_interactive.DronefallGame/cda8aaa4e9d0fc90411e53a0732f7f9e/screenshots/image-1_624x351@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16829,6 +16922,72 @@
    "haslo": "Klient BitTorrent",
    "opis": "Fragments to prosty klient BitTorrent, pozwalający pobierać pliki wideo, muzykę czy obrazy instalacyjne. Obsługuje kolejki, automatyczne wykrywanie linków magnet i zarządzanie poszczególnymi plikami w torrentach.",
    "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.Lambdasz.Aerial-Analytics-Platform": {
+   "haslo": "Analiza zdjęć z dronów",
+   "opis": "Aplikacja pozwala importować zdjęcia z dronów i dopasowywać metadane do różnych producentów. Użytkownik może łatwo przygotować dane do dalszej analizy. Jest przeznaczona dla osób zajmujących się geolokalizacją i badaniami terenowymi.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.yesser_studios.BDGM": {
+   "haslo": "Odtwarzacz dysków BDGM",
+   "opis": "Odtwarza dyski i obrazy w formacie BDGM, obsługując CD, DVD i Blu-ray. Umożliwia uruchamianie zamontowanych nośników oraz przechowywanie danych zapisu. Przeznaczony dla graczy i kolekcjonerów.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:io.github.marcopcabrera.HiFiDvdMaker": {
+   "haslo": "Tworzenie DVD z dźwiękiem wysokiej jakości",
+   "opis": "Pozwala na nagrywanie niekompresowanego dźwięku CD‑jakości na DVD. Opcjonalnie można użyć kompresji AC3. Pliki można wypalić na płytę lub odtworzyć bezpośrednio.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:org.tabos.stamp": {
+   "haslo": "Zarządzanie pocztą i kontaktami",
+   "opis": "Aplikacja integruje pocztę e‑mail i kontakty, obsługując standardowe formaty i protokoły. Wspiera podpisywanie i szyfrowanie wiadomości. Umożliwia bezpieczne przechowywanie danych.",
+   "kategoria": "Komunikacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.sopaco.CLV3000-Plus": {
+   "haslo": "Czyszczenie niepotrzebnych plików",
+   "opis": "Skanuje katalogi projektów i pamięci podręcznych, wyjaśniając ich przeznaczenie. Usunięte elementy przechowywane są w bezpiecznym miejscu, z możliwością przywrócenia. Pomaga utrzymać porządek w systemie.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:io.github.voidworks_interactive.DronefallGame": {
+   "haslo": "Strzelanka 3D z dronem",
+   "opis": "Gra w pierwszej osobie, w której sterujesz dronem w trójwymiarowym świecie. Skupia się na akcji i eksploracji. Dla miłośników dynamicznych gier.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:com.belmoussaoui.ReadItLater": {
+   "haslo": "Zapisuj i czytaj artykuły online",
+   "opis": "Klient Wallabag, pozwalający zapisywać artykuły do późniejszego odczytu. Obsługuje tryb czytania z podświetleniem kodu i tryb ciemny. Ułatwia przeglądanie treści w sieci.",
+   "kategoria": "Czytanie",
+   "zamiennik": ""
+  },
+  "flathub:dev.linwood.butterfly": {
+   "haslo": "Notatki na nieskończonym obszarze",
+   "opis": "Aplikacja do tworzenia notatek, szkiców i diagramów na nieograniczonej przestrzeni. Umożliwia dowolne rozmieszczanie elementów, co sprzyja kreatywności i organizacji projektów.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:org.siril.Siril": {
+   "haslo": "Przetwarzanie obrazów astronomicznych",
+   "opis": "Siril służy do redukcji szumów i poprawy jakości zdjęć z wielu kadru, które są potrzebne w astronomii. Umożliwia automatyczne wyrównywanie, łączenie i ulepszanie obrazów w różnych formatach, w tym sekwencjach filmowych.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.nate_xyz.Resonance": {
+   "haslo": "Odtwarzacz muzyki z czystym interfejsem",
+   "opis": "Resonance to prosty odtwarzacz muzyki obsługujący najpopularniejsze formaty plików. Pozwala tworzyć listy odtwarzania i kontrolować odtwarzanie przez MPRIS. Interfejs aktualizuje się, pokazując kolory okładki aktualnie odtwarzanego utworu.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.neochat": {
+   "haslo": "Komunikator oparty na Matrix",
+   "opis": "NeoChat umożliwia bezpieczne wysyłanie wiadomości tekstowych, wideo i dźwięku w sieci Matrix. Obsługuje większość funkcji specyfikacji Matrix, w tym szyfrowanie end-to-end. Nie wspiera jeszcze połączeń głosowych ani wątków.",
+   "kategoria": "Komunikacja",
    "zamiennik": ""
   }
  }
