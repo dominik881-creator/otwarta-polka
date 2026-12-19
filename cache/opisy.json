@@ -9067,6 +9067,134 @@
    "screens": [
     "https://dl.flathub.org/media/io/github/voidworks_interactive.DronefallGame/cda8aaa4e9d0fc90411e53a0732f7f9e/screenshots/image-1_624x351@1.png"
    ]
+  },
+  "io.github.simoonas.marca": {
+   "strona": "https://github.com/simoonas/Marca",
+   "kod": "https://github.com/simoonas/Marca",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/simoonas.marca/38b0b1c81d4790ab3fd03114ab3e6d0e/screenshots/image-1_624x517@1.png",
+    "https://dl.flathub.org/media/io/github/simoonas.marca/38b0b1c81d4790ab3fd03114ab3e6d0e/screenshots/image-2_624x547@1.png",
+    "https://dl.flathub.org/media/io/github/simoonas.marca/38b0b1c81d4790ab3fd03114ab3e6d0e/screenshots/image-3_624x547@1.png",
+    "https://dl.flathub.org/media/io/github/simoonas.marca/38b0b1c81d4790ab3fd03114ab3e6d0e/screenshots/image-4_624x517@1.png"
+   ]
+  },
+  "fr.arnaudmichel.launcherstudio": {
+   "strona": "https://arnaudmichel.fr/projects/launcher-studio",
+   "kod": "https://github.com/MrArnaudMichel/LauncherStudio",
+   "screens": [
+    "https://dl.flathub.org/media/fr/arnaudmichel/launcherstudio/3993d8cd67c52461f5b0029c45224959/screenshots/image-1_624x445@1.png",
+    "https://dl.flathub.org/media/fr/arnaudmichel/launcherstudio/3993d8cd67c52461f5b0029c45224959/screenshots/image-2_624x445@1.png",
+    "https://dl.flathub.org/media/fr/arnaudmichel/launcherstudio/3993d8cd67c52461f5b0029c45224959/screenshots/image-3_624x445@1.png",
+    "https://dl.flathub.org/media/fr/arnaudmichel/launcherstudio/3993d8cd67c52461f5b0029c45224959/screenshots/image-4_624x445@1.png"
+   ]
+  },
+  "org.gnome.gitg": {
+   "strona": "https://wiki.gnome.org/Apps/Gitg",
+   "kod": "https://gitlab.gnome.org/GNOME/gitg",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/gitg/901d10b6dbdfcf282e760a1938006635/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/org/gnome/gitg/901d10b6dbdfcf282e760a1938006635/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/org/gnome/gitg/901d10b6dbdfcf282e760a1938006635/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/org/gnome/gitg/901d10b6dbdfcf282e760a1938006635/screenshots/image-4_624x351@1.png"
+   ]
+  },
+  "io.github.ychsue.nonblockinglife": {
+   "strona": "https://github.com/ychsue/NonBlockingLife",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/ychsue.nonblockinglife/491c8f6a0ec5dc29b432dc37306223d2/screenshots/image-1_624x583@1.png",
+    "https://dl.flathub.org/media/io/github/ychsue.nonblockinglife/491c8f6a0ec5dc29b432dc37306223d2/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/io/github/ychsue.nonblockinglife/491c8f6a0ec5dc29b432dc37306223d2/screenshots/image-3_orig.png"
+   ]
+  },
+  "de.atomlogik.MitchellGravitySet": {
+   "strona": "https://github.com/flajann2/mitchell-gravity-set-hs#readme",
+   "kod": "https://github.com/flajann2/mitchell-gravity-set-hs",
+   "screens": [
+    "https://dl.flathub.org/media/de/atomlogik/MitchellGravitySet/6e85b86dffd2fc26f29f0060b424d575/screenshots/image-1_624x442@1.png",
+    "https://dl.flathub.org/media/de/atomlogik/MitchellGravitySet/6e85b86dffd2fc26f29f0060b424d575/screenshots/image-2_624x441@1.png",
+    "https://dl.flathub.org/media/de/atomlogik/MitchellGravitySet/6e85b86dffd2fc26f29f0060b424d575/screenshots/image-3_624x615@1.png"
+   ]
+  },
+  "com._2ksbox._2ksbox": {
+   "strona": "https://2ksbox.com",
+   "kod": "https://github.com/Roboport-Tecnologia/2ksbox",
+   "screens": [
+    "https://dl.flathub.org/media/com/_2ksbox/_2ksbox/7908e84c617d4f33b6da97daee51b4ae/screenshots/image-1_624x478@1.png",
+    "https://dl.flathub.org/media/com/_2ksbox/_2ksbox/7908e84c617d4f33b6da97daee51b4ae/screenshots/image-2_624x364@1.png",
+    "https://dl.flathub.org/media/com/_2ksbox/_2ksbox/7908e84c617d4f33b6da97daee51b4ae/screenshots/image-3_624x504@1.png",
+    "https://dl.flathub.org/media/com/_2ksbox/_2ksbox/7908e84c617d4f33b6da97daee51b4ae/screenshots/image-4_624x504@1.png"
+   ]
+  },
+  "de.atomlogik.SlitScan": {
+   "strona": "https://github.com/flajann2/slit-scan-cpp",
+   "kod": "https://github.com/flajann2/slit-scan-cpp",
+   "screens": [
+    "https://dl.flathub.org/media/de/atomlogik/SlitScan/6f1eedc3df2dd76c5b9727b3df6ad9be/screenshots/image-1_624x420@1.png",
+    "https://dl.flathub.org/media/de/atomlogik/SlitScan/6f1eedc3df2dd76c5b9727b3df6ad9be/screenshots/image-2_624x468@1.png",
+    "https://dl.flathub.org/media/de/atomlogik/SlitScan/6f1eedc3df2dd76c5b9727b3df6ad9be/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/de/atomlogik/SlitScan/6f1eedc3df2dd76c5b9727b3df6ad9be/screenshots/image-4_orig.png"
+   ]
+  },
+  "com.commandprompt.audax_data_manager": {
+   "strona": "https://www.commandprompt.com/products/audax-data-manager/",
+   "kod": "https://github.com/commandprompt/Audax-Data-Manager",
+   "screens": [
+    "https://dl.flathub.org/media/com/commandprompt/audax_data_manager/197f62d7c15155ccbc1e2b32d35775a3/screenshots/image-1_624x390@1.png",
+    "https://dl.flathub.org/media/com/commandprompt/audax_data_manager/197f62d7c15155ccbc1e2b32d35775a3/screenshots/image-2_624x390@1.png",
+    "https://dl.flathub.org/media/com/commandprompt/audax_data_manager/197f62d7c15155ccbc1e2b32d35775a3/screenshots/image-3_624x390@1.png",
+    "https://dl.flathub.org/media/com/commandprompt/audax_data_manager/197f62d7c15155ccbc1e2b32d35775a3/screenshots/image-4_624x390@1.png"
+   ]
+  },
+  "ms.air.Air": {
+   "strona": "https://air.ms",
+   "kod": "https://github.com/phnx-im/air",
+   "screens": [
+    "https://dl.flathub.org/media/ms/air/Air/318f9602b0fd50ccc16fa515ab8013f8/screenshots/image-1_624x422@1.png",
+    "https://dl.flathub.org/media/ms/air/Air/318f9602b0fd50ccc16fa515ab8013f8/screenshots/image-2_624x422@1.png",
+    "https://dl.flathub.org/media/ms/air/Air/318f9602b0fd50ccc16fa515ab8013f8/screenshots/image-3_624x422@1.png",
+    "https://dl.flathub.org/media/ms/air/Air/318f9602b0fd50ccc16fa515ab8013f8/screenshots/image-4_624x422@1.png"
+   ]
+  },
+  "net.trowell.mojitori": {
+   "strona": "https://gitlab.gnome.org/haydn/mojitori",
+   "kod": "https://gitlab.gnome.org/haydn/mojitori",
+   "screens": [
+    "https://dl.flathub.org/media/net/trowell/mojitori/9564240ba2b1920acfcb649988945dcd/screenshots/image-1_624x426@1.png"
+   ]
+  },
+  "net.blumia.pineapple-notepad": {
+   "strona": "https://github.com/BLumia/pineapple-notepad",
+   "kod": "https://github.com/BLumia/pineapple-notepad",
+   "screens": [
+    "https://dl.flathub.org/media/net/blumia/pineapple-notepad/d975b9d3547b9992db8b954c305528dd/screenshots/image-1_624x452@1.png"
+   ]
+  },
+  "io.onlykey.OnlyKey-App": {
+   "strona": "https://onlykey.io",
+   "kod": "https://github.com/trustcrypto/OnlyKey-App",
+   "screens": [
+    "https://dl.flathub.org/media/io/onlykey/OnlyKey-App/d4677eef6b9965c1b0b5f05be75feff2/screenshots/image-1_624x468@1.png"
+   ]
+  },
+  "io.github.gessendarien.petra-clipboard": {
+   "strona": "https://gessendarien.github.io/petra-clipboard/",
+   "kod": "https://github.com/gessendarien/petra-clipboard",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/gessendarien.petra-clipboard/691fe64046100fc0b5d9f2e385a1ad81/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/gessendarien.petra-clipboard/691fe64046100fc0b5d9f2e385a1ad81/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/io/github/gessendarien.petra-clipboard/691fe64046100fc0b5d9f2e385a1ad81/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/io/github/gessendarien.petra-clipboard/691fe64046100fc0b5d9f2e385a1ad81/screenshots/image-4_orig.png"
+   ]
+  },
+  "gg.gleem.Crossfade": {
+   "strona": "https://gleem.gg/crossfade",
+   "kod": "https://github.com/gleem-gg/crossfade",
+   "screens": [
+    "https://dl.flathub.org/media/gg/gleem/Crossfade/6ba1492a48a586ecabbed0c901ca9ca2/screenshots/image-1_624x329@1.png",
+    "https://dl.flathub.org/media/gg/gleem/Crossfade/6ba1492a48a586ecabbed0c901ca9ca2/screenshots/image-2_624x306@1.png",
+    "https://dl.flathub.org/media/gg/gleem/Crossfade/6ba1492a48a586ecabbed0c901ca9ca2/screenshots/image-3_624x345@1.png"
+   ]
   }
  },
  "opisy": {
@@ -16988,6 +17116,90 @@
    "haslo": "Komunikator oparty na Matrix",
    "opis": "NeoChat umożliwia bezpieczne wysyłanie wiadomości tekstowych, wideo i dźwięku w sieci Matrix. Obsługuje większość funkcji specyfikacji Matrix, w tym szyfrowanie end-to-end. Nie wspiera jeszcze połączeń głosowych ani wątków.",
    "kategoria": "Komunikacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.ychsue.nonblockinglife": {
+   "haslo": "Pomaga skupić się na zadaniach",
+   "opis": "Rejestruje pomysły i przerwy, zapisuje kiedy zaczynasz i kończysz zadanie, by potem łatwo ocenić, co zrobić dalej. Dla osób, które mają trudności z utrzymaniem koncentracji. Wyróżnia się prostym interfejsem i możliwością przechowywania wszystkich pomysłów w jednym miejscu",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:de.atomlogik.MitchellGravitySet": {
+   "haslo": "Wizualizacja fraktali grawitacyjnych",
+   "opis": "Symuluje cząsteczki poruszające się pod wpływem grawitacji Newtona, tworząc trójwymiarowy fraktal. Dla entuzjastów fizyki i grafiki. Różni się interaktywną zmianą pozycji gwiazd i natychmiastowym odświeżaniem obrazu na GPU",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:com._2ksbox._2ksbox": {
+   "haslo": "Emulator starych systemów Windows",
+   "opis": "Uruchamia maszyny wirtualne z Windows 98, XP, 7, 10 i 11 oraz DOS na Linux, macOS i Windows. Umożliwia granie w gry z lat 90‑tych i 2000‑tych z pełnym wsparciem 3D. Wyróżnia się shaderem CRT i prostym interfejsem",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:de.atomlogik.SlitScan": {
+   "haslo": "Tworzy efekty slitu świetlnego",
+   "opis": "Przetwarza obrazy i filmy, przesuwając wąski pasek i łącząc fragmenty w płynny efekt. Dla twórców multimediów i fanów efektów filmowych. Wyróżnia się możliwością użycia kamery na żywo i różnych ustawień slitu",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:com.commandprompt.audax_data_manager": {
+   "haslo": "Klient baz danych w jednym miejscu",
+   "opis": "Obsługuje PostgreSQL, MySQL, MariaDB, SQL Server, SQLite i Oracle. Pozwala na jednoczesne połączenia, edycję zapytań i przeglądanie wyników w formie arkusza. Dla programistów i administratorów baz danych. Wyróżnia się brakiem śledzenia i prostym interfejsem",
+   "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:ms.air.Air": {
+   "haslo": "Bezpieczne czaty grupowe",
+   "opis": "Wysyłaj wiadomości, zdjęcia i dokumenty z szyfrowaniem typu end‑to‑end, bez podawania numeru telefonu czy e‑maila. Dla osób ceniących prywatność. Wyróżnia się brakiem reklam i hostowaniem w UE",
+   "kategoria": "Komunikacja",
+   "zamiennik": ""
+  },
+  "flathub:net.trowell.mojitori": {
+   "haslo": "Rozpoznawanie tekstu w obrazach offline",
+   "opis": "Wykorzystuje silnik OCR PP‑OCRv6, obsługuje 46 języków i działa bez połączenia z internetem. Dla użytkowników potrzebujących szybkiego wydobycia tekstu z dokumentów. Wyróżnia się wysoką dokładnością i przyspieszeniem GPU",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:net.blumia.pineapple-notepad": {
+   "haslo": "Wielodokumentowy edytor tekstu",
+   "opis": "Obsługuje ponad 300 formatów, automatyczne wykrywanie kodowania i nagrywanie makr. Dla pisarzy, programistów i wszystkich, którzy potrzebują prostego edytora. Wyróżnia się bogatymi funkcjami i wsparciem dla Windows, macOS i Linux",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:io.onlykey.OnlyKey-App": {
+   "haslo": "Ustaw i zarządzaj kluczem OnlyKey",
+   "opis": "Aplikacja służy do konfiguracji kluczy sprzętowych OnlyKey i OnlyKey DUO. Umożliwia ustawienie PIN, hasła zapasowego, slotów oraz kluczy PGP i SSH. Dostarcza aktualizacje firmware z kontrolą SHA-256.",
+   "kategoria": "Prywatność i bezpieczeństwo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.gessendarien.petra-clipboard": {
+   "haslo": "Menadżer schowka z podglądem obrazów",
+   "opis": "Petra pozwala przechowywać i przeszukiwać tekst, obrazy, linki i emoji. Można przypinać elementy, filtrować po typie i wyświetlać miniatury bezpośrednio w programie. Obsługuje skróty klawiszowe i zmiany motywu.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:gg.gleem.Crossfade": {
+   "haslo": "Wirtualny mikser audio dla PipeWire",
+   "opis": "Crossfade umożliwia miksowanie wielu kanałów audio z osobnymi faderami dla monitorowania i strumieniowania. Występuje jako wirtualny mikrofon, który można wybrać w OBS czy Discord. Nie wymaga dodatkowego sprzętu.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.simoonas.marca": {
+   "haslo": "Menadżer adresów URL z tagami",
+   "opis": "Marca pozwala szybko znajdować zapisane strony i linki aplikacji dzięki tagom i pełnemu wyszukiwaniu tekstowemu. Obsługuje import/eksport JSON/HTML i filtrowanie włączające lub wyłączające tagi.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:fr.arnaudmichel.launcherstudio": {
+   "haslo": "Tworzenie i edycja skrótów aplikacji",
+   "opis": "Launcher Studio upraszcza tworzenie plików .desktop na Linuksa. Pozwala edytować nazwę, ścieżkę wykonywalną i ikonę oraz zarządzać skrótami systemowymi i Flatpakowymi. Interfejs jest prosty i intuicyjny.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.gitg": {
+   "haslo": "Graficzny interfejs do Git",
+   "opis": "Gitg to lekki program do wizualizacji historii repozytoriów Git. Umożliwia przeglądanie commitów, klonowanie repozytoriów oraz wykonywanie podstawowych operacji, takich jak commit czy pobieranie patchów.",
+   "kategoria": "Programowanie",
    "zamiennik": ""
   }
  }
