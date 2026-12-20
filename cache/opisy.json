@@ -9195,6 +9195,42 @@
     "https://dl.flathub.org/media/gg/gleem/Crossfade/6ba1492a48a586ecabbed0c901ca9ca2/screenshots/image-2_624x306@1.png",
     "https://dl.flathub.org/media/gg/gleem/Crossfade/6ba1492a48a586ecabbed0c901ca9ca2/screenshots/image-3_624x345@1.png"
    ]
+  },
+  "org.mixxx.Mixxx": {
+   "strona": "https://mixxx.org",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/mixxx/Mixxx/d015ccf88220e7e77528a31f92318a32/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/org/mixxx/Mixxx/d015ccf88220e7e77528a31f92318a32/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/org/mixxx/Mixxx/d015ccf88220e7e77528a31f92318a32/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/org/mixxx/Mixxx/d015ccf88220e7e77528a31f92318a32/screenshots/image-4_624x351@1.png"
+   ]
+  },
+  "edu.mit.Scratch": {
+   "strona": "https://scratch.mit.edu",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/edu/mit/Scratch/c3123c9b891a319d1aa4e2acaf6ab42c/screenshots/image-1_624x390@1.png"
+   ]
+  },
+  "de.berny23.virtual_surround_manager": {
+   "strona": "https://github.com/Berny23/virtual-surround-manager",
+   "kod": "https://github.com/Berny23/virtual-surround-manager",
+   "screens": [
+    "https://dl.flathub.org/media/de/berny23/virtual_surround_manager/77d6d9e29d02f42b35cfd13e4ff4c27c/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/de/berny23/virtual_surround_manager/77d6d9e29d02f42b35cfd13e4ff4c27c/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/de/berny23/virtual_surround_manager/77d6d9e29d02f42b35cfd13e4ff4c27c/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/de/berny23/virtual_surround_manager/77d6d9e29d02f42b35cfd13e4ff4c27c/screenshots/image-4_orig.png"
+   ]
+  },
+  "ca.vtrlx.Telepipe": {
+   "strona": "https://www.vtrlx.ca/apps/telepipe/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/ca/vtrlx/Telepipe/eca9b211ed44254963b339d8fe558ace/screenshots/image-1_624x479@1.png",
+    "https://dl.flathub.org/media/ca/vtrlx/Telepipe/eca9b211ed44254963b339d8fe558ace/screenshots/image-2_624x479@1.png",
+    "https://dl.flathub.org/media/ca/vtrlx/Telepipe/eca9b211ed44254963b339d8fe558ace/screenshots/image-3_624x479@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17200,6 +17236,30 @@
    "haslo": "Graficzny interfejs do Git",
    "opis": "Gitg to lekki program do wizualizacji historii repozytoriów Git. Umożliwia przeglądanie commitów, klonowanie repozytoriów oraz wykonywanie podstawowych operacji, takich jak commit czy pobieranie patchów.",
    "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:edu.mit.Scratch": {
+   "haslo": "Twórz interaktywne historie i gry",
+   "opis": "Programujesz własne opowieści, gry i animacje, a potem udostępniasz je w społeczności online. Aplikacja uczy kreatywnego myślenia i współpracy. Dostępna bezpłatnie.",
+   "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:de.berny23.virtual_surround_manager": {
+   "haslo": "Wirtualne dźwięk 3D na słuchawki",
+   "opis": "Ustaw realistyczne 7.1 lub 5.1 dźwięk w dowolnym odtwarzaczu lub grze. Nie wymaga zmian w ustawieniach systemowych. Można wprowadzić własne pliki dźwiękowe.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:ca.vtrlx.Telepipe": {
+   "haslo": "Alternatywa terminala z wygodnym interfejsem",
+   "opis": "Uruchamiaj programy wiersza poleceń w oknie z pełną obsługą kopiowania, wklejania i przeciągania. Ułatwia pracę z tekstem wyjściowym bez tradycyjnego terminala.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.mixxx.Mixxx": {
+   "haslo": "Otwarty program do miksowania muzyki",
+   "opis": "Miksuj utwory na żywo, dopasowując tempo i dodając pętle oraz hot cues. Obsługuje popularne formaty i kontrolery DJ‑owe. Darmowy i dostępny na Linux.",
+   "kategoria": "Muzyka i wideo",
    "zamiennik": ""
   }
  }
