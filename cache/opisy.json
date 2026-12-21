@@ -9231,6 +9231,16 @@
     "https://dl.flathub.org/media/ca/vtrlx/Telepipe/eca9b211ed44254963b339d8fe558ace/screenshots/image-2_624x479@1.png",
     "https://dl.flathub.org/media/ca/vtrlx/Telepipe/eca9b211ed44254963b339d8fe558ace/screenshots/image-3_624x479@1.png"
    ]
+  },
+  "dev.skeditor.SkEditor": {
+   "strona": "https://skeditor.dev",
+   "kod": "https://github.com/SkEditorTeam/SkEditor",
+   "screens": [
+    "https://dl.flathub.org/media/dev/skeditor/SkEditor/dcca290e2f4a30fb31ff115ed3b8c2a7/screenshots/image-1_624x360@1.png",
+    "https://dl.flathub.org/media/dev/skeditor/SkEditor/dcca290e2f4a30fb31ff115ed3b8c2a7/screenshots/image-2_624x360@1.png",
+    "https://dl.flathub.org/media/dev/skeditor/SkEditor/dcca290e2f4a30fb31ff115ed3b8c2a7/screenshots/image-3_624x358@1.png",
+    "https://dl.flathub.org/media/dev/skeditor/SkEditor/dcca290e2f4a30fb31ff115ed3b8c2a7/screenshots/image-4_624x358@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17260,6 +17270,12 @@
    "haslo": "Otwarty program do miksowania muzyki",
    "opis": "Miksuj utwory na żywo, dopasowując tempo i dodając pętle oraz hot cues. Obsługuje popularne formaty i kontrolery DJ‑owe. Darmowy i dostępny na Linux.",
    "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:dev.skeditor.SkEditor": {
+   "haslo": "Edytor plików Skript dla Linuxa",
+   "opis": "SkEditor to nowoczesny edytor kodu przeznaczony do pisania plików Skript. Umożliwia podświetlanie składni, sprawdzanie błędów w czasie rzeczywistym oraz zdalne edytowanie skryptów na serwerze. Dodatkowo posiada terminal i generator GUI dla Minecrafta.",
+   "kategoria": "Nauka i edukacja",
    "zamiennik": ""
   }
  }
