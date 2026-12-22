@@ -9241,6 +9241,15 @@
     "https://dl.flathub.org/media/dev/skeditor/SkEditor/dcca290e2f4a30fb31ff115ed3b8c2a7/screenshots/image-3_624x358@1.png",
     "https://dl.flathub.org/media/dev/skeditor/SkEditor/dcca290e2f4a30fb31ff115ed3b8c2a7/screenshots/image-4_624x358@1.png"
    ]
+  },
+  "app.drey.Dialect": {
+   "strona": "https://dialectapp.org/",
+   "kod": "https://github.com/dialect-app/dialect/",
+   "screens": [
+    "https://dl.flathub.org/media/app/drey/Dialect/e11bf86daeb67a9ae4f777290e4267da/screenshots/image-1_624x285@1.png",
+    "https://dl.flathub.org/media/app/drey/Dialect/e11bf86daeb67a9ae4f777290e4267da/screenshots/image-2_624x285@1.png",
+    "https://dl.flathub.org/media/app/drey/Dialect/e11bf86daeb67a9ae4f777290e4267da/screenshots/image-3_orig.png"
+   ]
   }
  },
  "opisy": {
@@ -17275,6 +17284,12 @@
   "flathub:dev.skeditor.SkEditor": {
    "haslo": "Edytor plików Skript dla Linuxa",
    "opis": "SkEditor to nowoczesny edytor kodu przeznaczony do pisania plików Skript. Umożliwia podświetlanie składni, sprawdzanie błędów w czasie rzeczywistym oraz zdalne edytowanie skryptów na serwerze. Dodatkowo posiada terminal i generator GUI dla Minecrafta.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:app.drey.Dialect": {
+   "haslo": "Aplikacja tłumacząca w środowisku GNOME",
+   "opis": "Pozwala na tłumaczenie tekstów między językami przy użyciu różnych serwisów, w tym Google Translate, LibreTranslate, Bing, Yandex i DeepL. Obsługuje nagrywanie głosu i historię tłumaczeń. Działa na Linuksie w środowisku GNOME.",
    "kategoria": "Nauka i edukacja",
    "zamiennik": ""
   }
