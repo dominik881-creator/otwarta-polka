@@ -9250,6 +9250,51 @@
     "https://dl.flathub.org/media/app/drey/Dialect/e11bf86daeb67a9ae4f777290e4267da/screenshots/image-2_624x285@1.png",
     "https://dl.flathub.org/media/app/drey/Dialect/e11bf86daeb67a9ae4f777290e4267da/screenshots/image-3_orig.png"
    ]
+  },
+  "org.desktop_plus.desktop-plus": {
+   "strona": "https://desktop-plus.org",
+   "kod": "https://github.com/desktop-plus/desktop-plus",
+   "screens": [
+    "https://dl.flathub.org/media/org/desktop_plus/desktop-plus/43b25e8cdb9cab3a2f56e73085d82389/screenshots/image-1_624x353@1.png",
+    "https://dl.flathub.org/media/org/desktop_plus/desktop-plus/43b25e8cdb9cab3a2f56e73085d82389/screenshots/image-2_624x353@1.png",
+    "https://dl.flathub.org/media/org/desktop_plus/desktop-plus/43b25e8cdb9cab3a2f56e73085d82389/screenshots/image-3_624x353@1.png",
+    "https://dl.flathub.org/media/org/desktop_plus/desktop-plus/43b25e8cdb9cab3a2f56e73085d82389/screenshots/image-4_624x353@1.png"
+   ]
+  },
+  "com.deepseek.harness": {
+   "strona": "https://deepseek.com/harness",
+   "kod": "https://github.com/deepseek-ai/deepseek-harness",
+   "screens": [
+    "https://dl.flathub.org/media/com/deepseek/harness/79295e5cf29b355da1caf49f8dbfeac0/screenshots/image-1_624x454@1.png"
+   ]
+  },
+  "app.irori.Irori": {
+   "strona": "https://irori.app",
+   "kod": "https://github.com/irori-app/irori",
+   "screens": [
+    "https://dl.flathub.org/media/app/irori/Irori/18d905ea4487f552bb6419d376f1e062/screenshots/image-1_624x390@1.png",
+    "https://dl.flathub.org/media/app/irori/Irori/18d905ea4487f552bb6419d376f1e062/screenshots/image-2_624x390@1.png",
+    "https://dl.flathub.org/media/app/irori/Irori/18d905ea4487f552bb6419d376f1e062/screenshots/image-3_624x390@1.png",
+    "https://dl.flathub.org/media/app/irori/Irori/18d905ea4487f552bb6419d376f1e062/screenshots/image-4_624x390@1.png"
+   ]
+  },
+  "io.github.marcomsousa.Imprint": {
+   "strona": "https://github.com/marcomsousa/imprint",
+   "kod": "https://github.com/marcomsousa/imprint",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/marcomsousa.Imprint/2e53e7bae0f18e64a5e0a57c345a0d1e/screenshots/image-1_624x432@1.png",
+    "https://dl.flathub.org/media/io/github/marcomsousa.Imprint/2e53e7bae0f18e64a5e0a57c345a0d1e/screenshots/image-2_624x432@1.png"
+   ]
+  },
+  "io.github.andreyabdulkayumov.CoreBus": {
+   "strona": "https://andreyabdulkayumov.github.io/TerminalProgram_Website/",
+   "kod": "https://github.com/AndreyAbdulkayumov/CoreBus",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/andreyabdulkayumov.CoreBus/b91b959cd3c2ff24753b2a4ae77a32cd/screenshots/image-1_624x398@1.png",
+    "https://dl.flathub.org/media/io/github/andreyabdulkayumov.CoreBus/b91b959cd3c2ff24753b2a4ae77a32cd/screenshots/image-2_624x398@1.png",
+    "https://dl.flathub.org/media/io/github/andreyabdulkayumov.CoreBus/b91b959cd3c2ff24753b2a4ae77a32cd/screenshots/image-3_624x510@1.png",
+    "https://dl.flathub.org/media/io/github/andreyabdulkayumov.CoreBus/b91b959cd3c2ff24753b2a4ae77a32cd/screenshots/image-4_624x398@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17291,6 +17336,36 @@
    "haslo": "Aplikacja tłumacząca w środowisku GNOME",
    "opis": "Pozwala na tłumaczenie tekstów między językami przy użyciu różnych serwisów, w tym Google Translate, LibreTranslate, Bing, Yandex i DeepL. Obsługuje nagrywanie głosu i historię tłumaczeń. Działa na Linuksie w środowisku GNOME.",
    "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:com.deepseek.harness": {
+   "haslo": "Agent do pracy z pluginami",
+   "opis": "DeepSeek Harness pozwala tworzyć i uruchamiać agenty z wykorzystaniem architektury pluginów. Umożliwia łatwe dodawanie funkcji i integrację z innymi narzędziami. Jest przeznaczony dla programistów i badaczy AI.",
+   "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:app.irori.Irori": {
+   "haslo": "Łączy wszystkie twoje gry w jedną bibliotekę",
+   "opis": "Irori łączy konta z Epic, GOG, Amazon, Steam i innymi, pokazując wszystkie gry w jednej aplikacji. Uruchamianie, pobieranie i zarządzanie emulatorami odbywa się jednym kliknięciem. Działa na Linuxie.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:io.github.marcomsousa.Imprint": {
+   "haslo": "Drukuj bez sterowników na sieci IPP",
+   "opis": "Imprint pozwala wysyłać dokumenty bezpośrednio do drukarek sieciowych IPP/IPPS. Obsługuje automatyczne wykrywanie, podgląd stanu drukarki i druk PDF. Nie wymaga instalacji dodatkowych sterowników.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.andreyabdulkayumov.CoreBus": {
+   "haslo": "GUI terminal Modbus",
+   "opis": "CoreBus to terminal do pracy z portami szeregowymi i socketami TCP, obsługujący protokoły Modbus TCP/RTU/ASCII. Umożliwia wysyłanie danych w trybie ciągłym, plikowym i ręcznym. Przydatny dla inżynierów i programistów.",
+   "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:org.desktop_plus.desktop-plus": {
+   "haslo": "Zaawansowany klient Git z integracją wielu serwerów",
+   "opis": "Desktop Plus to fork GitHub Desktop z dodatkowymi funkcjami: obsługa Bitbucket, GitLab, Codeberg i Gitea, wizualizacja historii, zarządzanie stashami i folderami. Działa na Linuxie i innych systemach.",
+   "kategoria": "Programowanie",
    "zamiennik": ""
   }
  }
