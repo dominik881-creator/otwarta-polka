@@ -9295,6 +9295,50 @@
     "https://dl.flathub.org/media/io/github/andreyabdulkayumov.CoreBus/b91b959cd3c2ff24753b2a4ae77a32cd/screenshots/image-3_624x510@1.png",
     "https://dl.flathub.org/media/io/github/andreyabdulkayumov.CoreBus/b91b959cd3c2ff24753b2a4ae77a32cd/screenshots/image-4_624x398@1.png"
    ]
+  },
+  "org.qownnotes.QOwnNotes": {
+   "strona": "https://www.qownnotes.org/",
+   "kod": "https://github.com/pbek/QOwnNotes",
+   "screens": [
+    "https://dl.flathub.org/media/org/qownnotes/QOwnNotes/6b1c2c08324ebcf11b99dc6fb53e7785/screenshots/image-1_624x433@1.png"
+   ]
+  },
+  "net.codelogistics.clicker": {
+   "strona": "https://gitlab.gnome.org/eyekay/clicker/",
+   "kod": "https://gitlab.gnome.org/eyekay/clicker/",
+   "screens": [
+    "https://dl.flathub.org/media/net/codelogistics/clicker/dcc3b133b191220e557ad558284c819c/screenshots/image-1_624x319@1.png",
+    "https://dl.flathub.org/media/net/codelogistics/clicker/dcc3b133b191220e557ad558284c819c/screenshots/image-2_624x319@1.png",
+    "https://dl.flathub.org/media/net/codelogistics/clicker/dcc3b133b191220e557ad558284c819c/screenshots/image-3_624x346@1.png"
+   ]
+  },
+  "org.gnome.Notes": {
+   "strona": "https://gitlab.gnome.org/GNOME/bijiben",
+   "kod": "https://gitlab.gnome.org/GNOME/bijiben",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/Notes/72ea241f9108b38150ae49eac86ad2cb/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/org/gnome/Notes/72ea241f9108b38150ae49eac86ad2cb/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/org/gnome/Notes/72ea241f9108b38150ae49eac86ad2cb/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/org/gnome/Notes/72ea241f9108b38150ae49eac86ad2cb/screenshots/image-4_624x351@1.png"
+   ]
+  },
+  "org.wizardchat.WizardChat": {
+   "strona": "https://wizardchat.org",
+   "kod": "https://gitlab.com/wizardchat/wizardchat",
+   "screens": [
+    "https://dl.flathub.org/media/org/wizardchat/WizardChat/0a82ab62de02d470fb1fb5533bf89a2a/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/org/wizardchat/WizardChat/0a82ab62de02d470fb1fb5533bf89a2a/screenshots/image-2_624x351@1.png"
+   ]
+  },
+  "com.leinardi.Cautes": {
+   "strona": "https://github.com/leinardi/cautes",
+   "kod": "https://github.com/leinardi/cautes",
+   "screens": [
+    "https://dl.flathub.org/media/com/leinardi/Cautes/2e568ee1a8d44231760b9cee7153d7df/screenshots/image-1_624x448@1.png",
+    "https://dl.flathub.org/media/com/leinardi/Cautes/2e568ee1a8d44231760b9cee7153d7df/screenshots/image-2_624x448@1.png",
+    "https://dl.flathub.org/media/com/leinardi/Cautes/2e568ee1a8d44231760b9cee7153d7df/screenshots/image-3_624x448@1.png",
+    "https://dl.flathub.org/media/com/leinardi/Cautes/2e568ee1a8d44231760b9cee7153d7df/screenshots/image-4_624x448@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17366,6 +17410,36 @@
    "haslo": "Zaawansowany klient Git z integracją wielu serwerów",
    "opis": "Desktop Plus to fork GitHub Desktop z dodatkowymi funkcjami: obsługa Bitbucket, GitLab, Codeberg i Gitea, wizualizacja historii, zarządzanie stashami i folderami. Działa na Linuxie i innych systemach.",
    "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:org.wizardchat.WizardChat": {
+   "haslo": "Klient Matrix z szyfrowaniem koniec‑do‑końca",
+   "opis": "WizardChat pozwala rozmawiać z przyjaciółmi i w społecznościach na dowolnym serwerze Matrix. Obsługuje czaty, połączenia głosowe i wideo oraz wymianę plików. Wyróżnia się prostym interfejsem i wbudowaną weryfikacją urządzeń.",
+   "kategoria": "Komunikacja",
+   "zamiennik": "Matrix Client"
+  },
+  "flathub:com.leinardi.Cautes": {
+   "haslo": "Testowanie wydajności procesora i pamięci",
+   "opis": "Cautes sprawdza obciążenie CPU i RAM, monitoruje temperatury oraz zużycie energii. Po zakończeniu testu podaje wynik na podstawie raportów silników testowych. Umożliwia analizę wydajności pod kątem podkręcania i stabilności.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:org.qownnotes.QOwnNotes": {
+   "haslo": "Notatnik Markdown z listą zadań",
+   "opis": "QOwnNotes to edytor tekstowy obsługujący Markdown oraz menedżer zadań. Notatki zapisuje w zwykłych plikach tekstowych, a opcjonalnie synchronizuje je z ownCloud lub Nextcloud. Działa na Linux, macOS i Windows.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:net.codelogistics.clicker": {
+   "haslo": "Automatyczne klikanie i wprowadzanie klawiszy",
+   "opis": "Clicker symuluje kliknięcia myszy i naciśnięcia klawiszy w określonych odstępach czasu. Przydatny w grach i testach automatyzacji. Obsługuje środowiska Wayland i X11 oraz pozwala na wstrzymanie automatyzacji klawiszem F5.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.Notes": {
+   "haslo": "Prosty notatnik dla środowiska GNOME",
+   "opis": "Notes umożliwia szybkie tworzenie notatek i list. Notatki można przechowywać lokalnie lub synchronizować z usługami online, np. ownCloud. Aplikacja jest lekka i łatwa w użyciu.",
+   "kategoria": "Biuro i notatki",
    "zamiennik": ""
   }
  }
