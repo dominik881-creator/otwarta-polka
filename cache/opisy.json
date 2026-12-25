@@ -9339,6 +9339,42 @@
     "https://dl.flathub.org/media/com/leinardi/Cautes/2e568ee1a8d44231760b9cee7153d7df/screenshots/image-3_624x448@1.png",
     "https://dl.flathub.org/media/com/leinardi/Cautes/2e568ee1a8d44231760b9cee7153d7df/screenshots/image-4_624x448@1.png"
    ]
+  },
+  "org.cosmic_utils.enroll": {
+   "strona": "https://cosmic-utils.org",
+   "kod": "https://github.com/cosmic-utils/enroll",
+   "screens": [
+    "https://dl.flathub.org/media/org/cosmic_utils/enroll/0ede94fed13c03f16cc40b83a4440abf/screenshots/image-1_624x408@1.png",
+    "https://dl.flathub.org/media/org/cosmic_utils/enroll/0ede94fed13c03f16cc40b83a4440abf/screenshots/image-2_624x477@1.png",
+    "https://dl.flathub.org/media/org/cosmic_utils/enroll/0ede94fed13c03f16cc40b83a4440abf/screenshots/image-3_624x408@1.png",
+    "https://dl.flathub.org/media/org/cosmic_utils/enroll/0ede94fed13c03f16cc40b83a4440abf/screenshots/image-4_624x408@1.png"
+   ]
+  },
+  "io.gdevelop.ide": {
+   "strona": "https://gdevelop.io",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/gdevelop/ide/0325574a2d8e8fb633aace7aedc103c8/screenshots/image-1_624x368@1.png"
+   ]
+  },
+  "org.gnome.Polari": {
+   "strona": "https://apps.gnome.org/Polari",
+   "kod": "https://gitlab.gnome.org/GNOME/polari/",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/Polari.desktop/39e83f496b70bd6b9b837e10897fb4e3/screenshots/image-1_624x445@1.png",
+    "https://dl.flathub.org/media/org/gnome/Polari.desktop/39e83f496b70bd6b9b837e10897fb4e3/screenshots/image-2_624x445@1.png",
+    "https://dl.flathub.org/media/org/gnome/Polari.desktop/39e83f496b70bd6b9b837e10897fb4e3/screenshots/image-3_624x445@1.png"
+   ]
+  },
+  "io.github.dzheremi2.lrcmake-gtk": {
+   "strona": "https://github.com/Dzheremi2/Chronograph/",
+   "kod": "https://github.com/Dzheremi2/Chronograph/",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/dzheremi2.lrcmake-gtk/9585aa3993b6ec302fc15a5043488346/screenshots/image-1_624x526@1.png",
+    "https://dl.flathub.org/media/io/github/dzheremi2.lrcmake-gtk/9585aa3993b6ec302fc15a5043488346/screenshots/image-2_624x504@1.png",
+    "https://dl.flathub.org/media/io/github/dzheremi2.lrcmake-gtk/9585aa3993b6ec302fc15a5043488346/screenshots/image-3_624x504@1.png",
+    "https://dl.flathub.org/media/io/github/dzheremi2.lrcmake-gtk/9585aa3993b6ec302fc15a5043488346/screenshots/image-4_624x504@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17441,6 +17477,30 @@
    "opis": "Notes umożliwia szybkie tworzenie notatek i list. Notatki można przechowywać lokalnie lub synchronizować z usługami online, np. ownCloud. Aplikacja jest lekka i łatwa w użyciu.",
    "kategoria": "Biuro i notatki",
    "zamiennik": ""
+  },
+  "flathub:org.gnome.Polari": {
+   "haslo": "Klient IRC dla GNOME",
+   "opis": "Prosty program do rozmów w kanałach i prywatnych czatów. Pozwala na szybkie połączenie z serwerami IRC i otrzymywanie powiadomień o nowych wiadomościach. Integruje się z środowiskiem GNOME, aby nie rozpraszać użytkownika.",
+   "kategoria": "Komunikacja",
+   "zamiennik": ""
+  },
+  "flathub:io.github.dzheremi2.lrcmake-gtk": {
+   "haslo": "Synchronizator tekstów piosenek",
+   "opis": "Aplikacja do tworzenia i publikowania zsynchronizowanych tekstów piosenek. Umożliwia dokładne dopasowanie linii lub słów do momentów w utworze. Publikuje gotowe pliki na LRCLib, które są używane przez wiele odtwarzaczy muzyki.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": "Musixmatch"
+  },
+  "flathub:org.cosmic_utils.enroll": {
+   "haslo": "Rejestrator odcisków palców",
+   "opis": "Program pozwalający na rejestrację, weryfikację i usuwanie odcisków palców. Obsługuje wielu użytkowników i umożliwia zarządzanie danymi biometrycznymi. Dostępne są ustawienia i pomoc w menu.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:io.gdevelop.ide": {
+   "haslo": "Tworzenie gier bez kodowania",
+   "opis": "Otwarty edytor do tworzenia gier na różne platformy. Używa systemu zdarzeń, dzięki czemu nie trzeba pisać kodu. Nadaje się zarówno dla początkujących, jak i profesjonalistów.",
+   "kategoria": "Gry",
+   "zamiennik": "Unity"
   }
  }
 }
