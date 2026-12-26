@@ -9375,6 +9375,30 @@
     "https://dl.flathub.org/media/io/github/dzheremi2.lrcmake-gtk/9585aa3993b6ec302fc15a5043488346/screenshots/image-3_624x504@1.png",
     "https://dl.flathub.org/media/io/github/dzheremi2.lrcmake-gtk/9585aa3993b6ec302fc15a5043488346/screenshots/image-4_624x504@1.png"
    ]
+  },
+  "net.sourceforge.GrandOrgue": {
+   "strona": "https://github.com/GrandOrgue/grandorgue",
+   "kod": "https://github.com/GrandOrgue/grandorgue",
+   "screens": [
+    "https://dl.flathub.org/media/net/sourceforge/GrandOrgue/8b624c74f2c1e31ec7951a54a182e465/screenshots/image-1_624x494@1.png"
+   ]
+  },
+  "org.gnome.design.AppIconPreview": {
+   "strona": "https://gitlab.gnome.org/World/design/app-icon-preview",
+   "kod": "https://l10n.gnome.org/module/app-icon-preview/",
+   "screens": [
+    "https://dl.flathub.org/media/org/gnome/design.AppIconPreview/fa7edeed015ac3b799485290d1690a21/screenshots/image-1_624x390@1.png"
+   ]
+  },
+  "me.fouquet.Stencil": {
+   "strona": "https://codeberg.org/fouquet/Stencil",
+   "kod": "https://codeberg.org/fouquet/Stencil",
+   "screens": [
+    "https://dl.flathub.org/media/me/fouquet/Stencil/14aca17f57bfd9bca2062752f92fb9f6/screenshots/image-1_624x445@1.png",
+    "https://dl.flathub.org/media/me/fouquet/Stencil/14aca17f57bfd9bca2062752f92fb9f6/screenshots/image-2_624x445@1.png",
+    "https://dl.flathub.org/media/me/fouquet/Stencil/14aca17f57bfd9bca2062752f92fb9f6/screenshots/image-3_624x445@1.png",
+    "https://dl.flathub.org/media/me/fouquet/Stencil/14aca17f57bfd9bca2062752f92fb9f6/screenshots/image-4_624x445@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17501,6 +17525,24 @@
    "opis": "Otwarty edytor do tworzenia gier na różne platformy. Używa systemu zdarzeń, dzięki czemu nie trzeba pisać kodu. Nadaje się zarówno dla początkujących, jak i profesjonalistów.",
    "kategoria": "Gry",
    "zamiennik": "Unity"
+  },
+  "flathub:net.sourceforge.GrandOrgue": {
+   "haslo": "Symulator organy dźwiękowej",
+   "opis": "GrandOrgue odtwarza dźwięki organów na komputerze. Umożliwia odtwarzanie plików w formacie kompatybilnym z HW1. Idealny dla muzyków i entuzjastów organów.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:org.gnome.design.AppIconPreview": {
+   "haslo": "Narzędzie do projektowania ikon",
+   "opis": "App Icon Preview pomaga tworzyć i podglądać ikony dla środowiska GNOME. Pozwala sprawdzić wygląd w różnych rozmiarach i kontekstach. Przydatne dla grafików i twórców aplikacji.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:me.fouquet.Stencil": {
+   "haslo": "Masowy zmieniacz nazw plików",
+   "opis": "Stencil pozwala zmieniać nazwy wielu plików i folderów jednocześnie. Można dodawać liczby, zmieniać rozszerzenia, wstawiać tekst, używać wyrażeń regularnych i podglądać zmiany przed zapisaniem. Ułatwia organizację plików.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
   }
  }
 }
