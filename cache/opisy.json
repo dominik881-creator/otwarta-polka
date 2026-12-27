@@ -9399,6 +9399,58 @@
     "https://dl.flathub.org/media/me/fouquet/Stencil/14aca17f57bfd9bca2062752f92fb9f6/screenshots/image-3_624x445@1.png",
     "https://dl.flathub.org/media/me/fouquet/Stencil/14aca17f57bfd9bca2062752f92fb9f6/screenshots/image-4_624x445@1.png"
    ]
+  },
+  "de.swsnr.pictureoftheday": {
+   "strona": "https://codeberg.org/swsnr/picture-of-the-day",
+   "kod": "https://codeberg.org/swsnr/picture-of-the-day",
+   "screens": [
+    "https://dl.flathub.org/media/de/swsnr/pictureoftheday/a959fceb96b6af24ea68f6d776c71813/screenshots/image-1_624x484@1.png",
+    "https://dl.flathub.org/media/de/swsnr/pictureoftheday/a959fceb96b6af24ea68f6d776c71813/screenshots/image-2_624x688@1.png",
+    "https://dl.flathub.org/media/de/swsnr/pictureoftheday/a959fceb96b6af24ea68f6d776c71813/screenshots/image-3_624x484@1.png"
+   ]
+  },
+  "io.github.sugarycandybar.Hosty": {
+   "strona": "https://github.com/sugarycandybar/Hosty",
+   "kod": "https://github.com/sugarycandybar/Hosty",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/sugarycandybar.Hosty/748775ba7093f5060bcaf046795868da/screenshots/image-1_624x493@1.png",
+    "https://dl.flathub.org/media/io/github/sugarycandybar.Hosty/748775ba7093f5060bcaf046795868da/screenshots/image-2_624x445@1.png",
+    "https://dl.flathub.org/media/io/github/sugarycandybar.Hosty/748775ba7093f5060bcaf046795868da/screenshots/image-3_624x493@1.png",
+    "https://dl.flathub.org/media/io/github/sugarycandybar.Hosty/748775ba7093f5060bcaf046795868da/screenshots/image-4_624x493@1.png"
+   ]
+  },
+  "org.kde.kaffeine": {
+   "strona": "https://kde.org/applications/multimedia/kaffeine/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/kde/kaffeine.desktop/ec093036cfd717111df1c6bd4ccf2e11/screenshots/image-1_624x356@1.png"
+   ]
+  },
+  "com.hunterwittenborn.Alto": {
+   "strona": "https://alto.hunterwittenborn.com",
+   "kod": "https://github.com/hwittenborn/alto",
+   "screens": [
+    "https://dl.flathub.org/media/com/hunterwittenborn/Alto/bd27a8b2ddbb34c913b3a19589b345d5/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/com/hunterwittenborn/Alto/bd27a8b2ddbb34c913b3a19589b345d5/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/com/hunterwittenborn/Alto/bd27a8b2ddbb34c913b3a19589b345d5/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/com/hunterwittenborn/Alto/bd27a8b2ddbb34c913b3a19589b345d5/screenshots/image-4_orig.png"
+   ]
+  },
+  "app.felrax.Felrax": {
+   "strona": "https://felrax.app/",
+   "kod": "https://github.com/Somepub/felrax",
+   "screens": [
+    "https://dl.flathub.org/media/app/felrax/Felrax/fab6bbd40e1d1f6682eb5aa132ed68d6/screenshots/image-1_624x333@1.png"
+   ]
+  },
+  "io.github.hananel_hazan.VibeSuperTonic": {
+   "strona": "https://github.com/Hananel-Hazan/VibeSuperTonic",
+   "kod": "https://github.com/Hananel-Hazan/VibeSuperTonic",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/hananel_hazan.VibeSuperTonic/b1da0521a969da0f88c53dff002fb039/screenshots/image-1_624x536@1.png",
+    "https://dl.flathub.org/media/io/github/hananel_hazan.VibeSuperTonic/b1da0521a969da0f88c53dff002fb039/screenshots/image-2_624x536@1.png",
+    "https://dl.flathub.org/media/io/github/hananel_hazan.VibeSuperTonic/b1da0521a969da0f88c53dff002fb039/screenshots/image-3_624x536@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17542,6 +17594,42 @@
    "haslo": "Masowy zmieniacz nazw plików",
    "opis": "Stencil pozwala zmieniać nazwy wielu plików i folderów jednocześnie. Można dodawać liczby, zmieniać rozszerzenia, wstawiać tekst, używać wyrażeń regularnych i podglądać zmiany przed zapisaniem. Ułatwia organizację plików.",
    "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:com.hunterwittenborn.Alto": {
+   "haslo": "Synchronizuje foldery z chmurą",
+   "opis": "Alto trzyma foldery na komputerze w synchronizacji z usługami takimi jak Google Drive, Dropbox czy OneDrive. Obsługuje dwukierunkową synchronizację, więc zmiany w chmurze i na dysku są odzwierciedlane w obu miejscach. Umożliwia połączenie wielu kont jednocześnie.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:app.felrax.Felrax": {
+   "haslo": "Mapowanie terenowe i współpraca zespołowa",
+   "opis": "Felrax pozwala na tworzenie map terenowych, dzielenie się pozycjami i wiadomościami z zespołem. Obsługuje mapy online i offline oraz zapisuje historię tras. Może łączyć się z serwerami Felrax lub TAK.",
+   "kategoria": "Mapy i podróże",
+   "zamiennik": ""
+  },
+  "flathub:io.github.hananel_hazan.VibeSuperTonic": {
+   "haslo": "Odczyt tekstu offline",
+   "opis": "VibeSuperTonic zamienia zaznaczony tekst na mowę przy pomocy silnika neuralnego. Działa całkowicie offline, nie wysyła danych do internetu. Wystarczy wybrać tekst i nacisnąć klawisz.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:de.swsnr.pictureoftheday": {
+   "haslo": "Codzienny tapeta z różnych źródeł",
+   "opis": "Picture of the Day pobiera zdjęcia z NASA, Bing, Wikimedia i innych, a następnie ustawia je jako tapetę. Użytkownik może wybrać źródło i włączyć automatyczne aktualizacje. Obrazy są chronione prawem autorskim.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.sugarycandybar.Hosty": {
+   "haslo": "Prosty hosting serwerów Minecraft",
+   "opis": "Hosty ułatwia tworzenie i zarządzanie serwerami Minecraft na Linuxie. Automatycznie instaluje potrzebne pliki i środowisko Java, obsługuje Modrinth i Playit, a interfejs graficzny pozwala na monitorowanie wydajności.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.kde.kaffeine": {
+   "haslo": "Odtwarzacz multimedialny z obsługą TV cyfrowego",
+   "opis": "Kaffeine to odtwarzacz wideo i audio, który wyróżnia się wsparciem dla cyfrowego TV (DVB). Umożliwia odtwarzanie DVD, VCD oraz plików wideo. Interfejs jest prosty i intuicyjny.",
+   "kategoria": "Muzyka i wideo",
    "zamiennik": ""
   }
  }
