@@ -9451,6 +9451,25 @@
     "https://dl.flathub.org/media/io/github/hananel_hazan.VibeSuperTonic/b1da0521a969da0f88c53dff002fb039/screenshots/image-2_624x536@1.png",
     "https://dl.flathub.org/media/io/github/hananel_hazan.VibeSuperTonic/b1da0521a969da0f88c53dff002fb039/screenshots/image-3_624x536@1.png"
    ]
+  },
+  "io.github.diegoivanme.flowtime": {
+   "strona": "https://github.com/Diego-Ivan/Flowtime",
+   "kod": "https://github.com/Diego-Ivan/Flowtime",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/diegoivanme.flowtime/e7adf7c5ba542dce43166cbd42719560/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/diegoivanme.flowtime/e7adf7c5ba542dce43166cbd42719560/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/io/github/diegoivanme.flowtime/e7adf7c5ba542dce43166cbd42719560/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/io/github/diegoivanme.flowtime/e7adf7c5ba542dce43166cbd42719560/screenshots/image-4_orig.png"
+   ]
+  },
+  "org.godotengine.Godot3Sharp": {
+   "strona": "https://godotengine.org/",
+   "kod": "https://github.com/godotengine/godot/tree/3.x",
+   "screens": [
+    "https://dl.flathub.org/media/org/godotengine/Godot3Sharp/d5c85ca8714cd0b23fffc6a817c711ce/screenshots/image-1_624x358@1.png",
+    "https://dl.flathub.org/media/org/godotengine/Godot3Sharp/d5c85ca8714cd0b23fffc6a817c711ce/screenshots/image-2_624x357@1.png",
+    "https://dl.flathub.org/media/org/godotengine/Godot3Sharp/d5c85ca8714cd0b23fffc6a817c711ce/screenshots/image-3_624x317@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17630,6 +17649,18 @@
    "haslo": "Odtwarzacz multimedialny z obsługą TV cyfrowego",
    "opis": "Kaffeine to odtwarzacz wideo i audio, który wyróżnia się wsparciem dla cyfrowego TV (DVB). Umożliwia odtwarzanie DVD, VCD oraz plików wideo. Interfejs jest prosty i intuicyjny.",
    "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.diegoivanme.flowtime": {
+   "haslo": "Pomodoro z elastycznymi przerwami",
+   "opis": "Flowtime pozwala pracować w cyklach, które dopasowują przerwy do Twojego tempa. Idealny dla osób, które potrzebują pomocy w utrzymaniu koncentracji. Nie wymaga ustawiania stałych interwałów.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:org.godotengine.Godot3Sharp": {
+   "haslo": "Tworzenie gier 2D i 3D w C#",
+   "opis": "Godot 3 (C#/.NET) to silnik do budowy gier, który oferuje narzędzia do projektowania i eksportu na wiele platform. Umożliwia tworzenie zarówno prostych, jak i skomplikowanych tytułów bez konieczności pisania wszystkiego od zera.",
+   "kategoria": "Programowanie",
    "zamiennik": ""
   }
  }
