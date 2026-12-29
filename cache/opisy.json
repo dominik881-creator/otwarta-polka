@@ -9470,6 +9470,13 @@
     "https://dl.flathub.org/media/org/godotengine/Godot3Sharp/d5c85ca8714cd0b23fffc6a817c711ce/screenshots/image-2_624x357@1.png",
     "https://dl.flathub.org/media/org/godotengine/Godot3Sharp/d5c85ca8714cd0b23fffc6a817c711ce/screenshots/image-3_624x317@1.png"
    ]
+  },
+  "io.github.mparry96.PicPad-Avalonia": {
+   "strona": "https://github.com/mparry96/PicPad-Avalonia",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/mparry96.PicPad-Avalonia/fd39af8bef9dabff7b4a01ea7d91d288/screenshots/image-1_624x575@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17661,6 +17668,24 @@
    "haslo": "Tworzenie gier 2D i 3D w C#",
    "opis": "Godot 3 (C#/.NET) to silnik do budowy gier, który oferuje narzędzia do projektowania i eksportu na wiele platform. Umożliwia tworzenie zarówno prostych, jak i skomplikowanych tytułów bez konieczności pisania wszystkiego od zera.",
    "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "flathub:io.github.mparry96.PicPad-Avalonia": {
+   "haslo": "Menedżer zrzutów ekranu na Linux",
+   "opis": "PicPad pozwala robić zrzuty ekranu, przechowywać je w nazwanych przestrzeniach roboczych i otwierać w edytorze Pinta. Umożliwia kopiowanie i wklejanie obrazów oraz zachowywanie wersji edytowanych obok oryginałów. Idealny dla użytkowników potrzebujących prostego zarządzania grafiką.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "fdroid:sh.paseo": {
+   "haslo": "Zdalny klient do lokalnych agentów AI",
+   "opis": "Paseo łączy się z serwerem uruchomionym na twoim komputerze i wyświetla w czasie rzeczywistym wyniki pracy agentów AI, takich jak Claude czy Copilot. Kod nigdy nie opuszcza twojego urządzenia, więc nie ma potrzeby korzystania z chmury. Przydatne dla programistów, którzy chcą kontrolować AI w swoim środowisku.",
+   "kategoria": "Programowanie",
+   "zamiennik": ""
+  },
+  "fdroid:com.nesbox.tic": {
+   "haslo": "Emulator 8‑bitowej konsoli do tworzenia gier",
+   "opis": "TIC‑80 to wirtualna konsola, która pozwala tworzyć, testować i udostępniać gry w stylu 80‑tych. Wbudowane edytory kodu, sprite’ów, map i dźwięków umożliwiają pełne tworzenie w jednym miejscu. Gry można eksportować jako wirtualne karty do różnych platform.",
+   "kategoria": "Gry",
    "zamiennik": ""
   }
  }
