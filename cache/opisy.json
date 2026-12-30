@@ -9477,6 +9477,42 @@
    "screens": [
     "https://dl.flathub.org/media/io/github/mparry96.PicPad-Avalonia/fd39af8bef9dabff7b4a01ea7d91d288/screenshots/image-1_624x575@1.png"
    ]
+  },
+  "org.gabmus.notorious": {
+   "strona": "https://notorious.gabmus.org",
+   "kod": "https://gitlab.gnome.org/GabMus/notorious",
+   "screens": [
+    "https://dl.flathub.org/media/org/gabmus/notorious/9c8755907c8ab7ddad36b1bbd6fbe894/screenshots/image-1_orig.png"
+   ]
+  },
+  "io.github.mmarco94.tambourine": {
+   "strona": "https://github.com/MMarco94/tambourine-music-player/",
+   "kod": "https://github.com/MMarco94/tambourine-music-player",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/mmarco94.tambourine/bbcf4f23028f75c81f3b97df07f6c6a9/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/mmarco94.tambourine/bbcf4f23028f75c81f3b97df07f6c6a9/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/io/github/mmarco94.tambourine/bbcf4f23028f75c81f3b97df07f6c6a9/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/io/github/mmarco94.tambourine/bbcf4f23028f75c81f3b97df07f6c6a9/screenshots/image-4_orig.png"
+   ]
+  },
+  "io.github.eminfedar.vaktisalah-gtk-rs": {
+   "strona": "https://github.com/eminfedar/vaktisalah-gtk-rs",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/eminfedar.vaktisalah-gtk-rs/0edeccb237a293a2b52d535520ea01db/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/eminfedar.vaktisalah-gtk-rs/0edeccb237a293a2b52d535520ea01db/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/io/github/eminfedar.vaktisalah-gtk-rs/0edeccb237a293a2b52d535520ea01db/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/io/github/eminfedar.vaktisalah-gtk-rs/0edeccb237a293a2b52d535520ea01db/screenshots/image-4_orig.png"
+   ]
+  },
+  "moe.spencer.Aletheia": {
+   "strona": "https://aletheia.spencer.moe",
+   "kod": "https://github.com/Spencer-0003/aletheia",
+   "screens": [
+    "https://dl.flathub.org/media/moe/spencer/Aletheia/6b81d4057c121199213db04d20815de5/screenshots/image-1_624x388@1.png",
+    "https://dl.flathub.org/media/moe/spencer/Aletheia/6b81d4057c121199213db04d20815de5/screenshots/image-2_624x388@1.png",
+    "https://dl.flathub.org/media/moe/spencer/Aletheia/6b81d4057c121199213db04d20815de5/screenshots/image-3_624x388@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17686,6 +17722,30 @@
    "haslo": "Emulator 8‑bitowej konsoli do tworzenia gier",
    "opis": "TIC‑80 to wirtualna konsola, która pozwala tworzyć, testować i udostępniać gry w stylu 80‑tych. Wbudowane edytory kodu, sprite’ów, map i dźwięków umożliwiają pełne tworzenie w jednym miejscu. Gry można eksportować jako wirtualne karty do różnych platform.",
    "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:moe.spencer.Aletheia": {
+   "haslo": "Narzędzie do kopii zapasowych zapisów gier",
+   "opis": "Umożliwia łatwe tworzenie kopii zapasowych i przywracanie zapisów gier na różnych uruchamianiach i urządzeniach. Obsługuje m.in. Steam, Lutris i Heroic. Nie wymaga konta online.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:org.gabmus.notorious": {
+   "haslo": "Notatnik sterowany klawiaturą",
+   "opis": "Aplikacja, w której wszystko kontrolujesz klawiaturą. Notatki zapisują się automatycznie, a obsługa Markdown jest opcjonalna. Nie potrzebujesz myszy ani synchronizacji online.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:io.github.mmarco94.tambourine": {
+   "haslo": "Prosty odtwarzacz muzyki lokalnej",
+   "opis": "Odtwarza muzykę z lokalnej biblioteki bez połączenia z internetem. Posiada funkcje takie jak wyświetlanie tekstów piosenek, falę dźwiękową i bezprzewodową odtwarzanie bez przerw.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.eminfedar.vaktisalah-gtk-rs": {
+   "haslo": "Aplikacja z czasem modlitwy",
+   "opis": "Wyświetla i odtwarza dźwięk przypominający o modlitwach. Czas pobierany jest z internetowego źródła w Turcji. Nie używa mikrofonu.",
+   "kategoria": "Narzędzia",
    "zamiennik": ""
   }
  }
