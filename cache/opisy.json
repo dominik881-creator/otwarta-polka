@@ -9513,6 +9513,114 @@
     "https://dl.flathub.org/media/moe/spencer/Aletheia/6b81d4057c121199213db04d20815de5/screenshots/image-2_624x388@1.png",
     "https://dl.flathub.org/media/moe/spencer/Aletheia/6b81d4057c121199213db04d20815de5/screenshots/image-3_624x388@1.png"
    ]
+  },
+  "net.sourceforge.Klavaro": {
+   "strona": "https://klavaro.sourceforge.net",
+   "kod": "https://sourceforge.net/p/klavaro/code/",
+   "screens": [
+    "https://dl.flathub.org/media/net/sourceforge/Klavaro/057dfa0ae2c56afd3b1ee4b9247b6884/screenshots/image-1_624x452@1.png",
+    "https://dl.flathub.org/media/net/sourceforge/Klavaro/057dfa0ae2c56afd3b1ee4b9247b6884/screenshots/image-2_orig.png"
+   ]
+  },
+  "io.liri.Text": {
+   "strona": "https://liri.io",
+   "kod": "https://github.com/lirios/text",
+   "screens": [
+    "https://dl.flathub.org/media/io/liri/Text/ae71569f62a6fa0e86136ca4d61e3015/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/io/liri/Text/ae71569f62a6fa0e86136ca4d61e3015/screenshots/image-2_624x351@1.png"
+   ]
+  },
+  "io.github.kalaksi.Lightkeeper": {
+   "strona": "https://github.com/kalaksi/lightkeeper",
+   "kod": "https://github.com/kalaksi/lightkeeper",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/kalaksi.Lightkeeper/534e37140b8befc2ca7646ad1d55a0b2/screenshots/image-1_624x412@1.png",
+    "https://dl.flathub.org/media/io/github/kalaksi.Lightkeeper/534e37140b8befc2ca7646ad1d55a0b2/screenshots/image-2_624x412@1.png",
+    "https://dl.flathub.org/media/io/github/kalaksi.Lightkeeper/534e37140b8befc2ca7646ad1d55a0b2/screenshots/image-3_624x412@1.png",
+    "https://dl.flathub.org/media/io/github/kalaksi.Lightkeeper/534e37140b8befc2ca7646ad1d55a0b2/screenshots/image-4_624x370@1.png"
+   ]
+  },
+  "io.github.phastmike.tags": {
+   "strona": "https://github.com/phastmike/tags",
+   "kod": "https://github.com/phastmike/tags",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/phastmike.tags/aaef734a1e2f7d8c11d0aff06c416c77/screenshots/image-1_624x445@1.png",
+    "https://dl.flathub.org/media/io/github/phastmike.tags/aaef734a1e2f7d8c11d0aff06c416c77/screenshots/image-2_624x445@1.png",
+    "https://dl.flathub.org/media/io/github/phastmike.tags/aaef734a1e2f7d8c11d0aff06c416c77/screenshots/image-3_624x445@1.png",
+    "https://dl.flathub.org/media/io/github/phastmike.tags/aaef734a1e2f7d8c11d0aff06c416c77/screenshots/image-4_624x445@1.png"
+   ]
+  },
+  "io.github.OkuBrowser.oku": {
+   "strona": "https://okubrowser.github.io",
+   "kod": "https://github.com/OkuBrowser/oku",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/OkuBrowser.oku/dfba5aa98f78ff30a753be94195cf6f6/screenshots/image-1_624x457@1.png",
+    "https://dl.flathub.org/media/io/github/OkuBrowser.oku/dfba5aa98f78ff30a753be94195cf6f6/screenshots/image-2_624x457@1.png",
+    "https://dl.flathub.org/media/io/github/OkuBrowser.oku/dfba5aa98f78ff30a753be94195cf6f6/screenshots/image-3_624x457@1.png",
+    "https://dl.flathub.org/media/io/github/OkuBrowser.oku/dfba5aa98f78ff30a753be94195cf6f6/screenshots/image-4_624x457@1.png"
+   ]
+  },
+  "se.trixon.Mapollage": {
+   "strona": "https://trixon.se/projects/mapollage/",
+   "kod": "https://github.com/trixon/mapollage/",
+   "screens": [
+    "https://dl.flathub.org/media/se/trixon/Mapollage/15bfc9cda9a4b4bb023810c56f6a68ff/screenshots/image-1_624x436@1.png",
+    "https://dl.flathub.org/media/se/trixon/Mapollage/15bfc9cda9a4b4bb023810c56f6a68ff/screenshots/image-2_624x614@1.png"
+   ]
+  },
+  "com.github.birros.WebArchives": {
+   "strona": "https://github.com/birros/web-archives",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/github/birros.WebArchives.desktop/b586fb02fb2fe80f42b6401ad768e8cf/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/com/github/birros.WebArchives.desktop/b586fb02fb2fe80f42b6401ad768e8cf/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/com/github/birros.WebArchives.desktop/b586fb02fb2fe80f42b6401ad768e8cf/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/com/github/birros.WebArchives.desktop/b586fb02fb2fe80f42b6401ad768e8cf/screenshots/image-4_624x351@1.png"
+   ]
+  },
+  "io.github.erenseymen.android-tv-remote": {
+   "strona": "https://github.com/erenseymen/android-tv-remote",
+   "kod": "https://github.com/erenseymen/android-tv-remote",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/erenseymen.android-tv-remote/9a5ce85b7d6a56bc4ee329693febe150/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/erenseymen.android-tv-remote/9a5ce85b7d6a56bc4ee329693febe150/screenshots/image-2_orig.png"
+   ]
+  },
+  "io.github.dlippok.photometric-viewer": {
+   "strona": "https://github.com/dlippok/photometric-viewer",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/dlippok.photometric-viewer/74ea887bc936f4f936918d6c170cc1b3/screenshots/image-1_624x474@1.png",
+    "https://dl.flathub.org/media/io/github/dlippok.photometric-viewer/74ea887bc936f4f936918d6c170cc1b3/screenshots/image-2_624x474@1.png",
+    "https://dl.flathub.org/media/io/github/dlippok.photometric-viewer/74ea887bc936f4f936918d6c170cc1b3/screenshots/image-3_624x474@1.png",
+    "https://dl.flathub.org/media/io/github/dlippok.photometric-viewer/74ea887bc936f4f936918d6c170cc1b3/screenshots/image-4_624x474@1.png"
+   ]
+  },
+  "app.devsuite.Schemes": {
+   "strona": "https://gitlab.gnome.org/chergert/schemes",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/app/devsuite/Schemes/4372a8fef32b9a601d41d808dd006b71/screenshots/image-1_624x394@1.png"
+   ]
+  },
+  "io.github.rinigus.PureMaps": {
+   "strona": "https://github.com/rinigus/pure-maps",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/rinigus.PureMaps/a89ff11007bd1eecec38e65eb346da0d/screenshots/image-1_624x1247@1.png",
+    "https://dl.flathub.org/media/io/github/rinigus.PureMaps/a89ff11007bd1eecec38e65eb346da0d/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/io/github/rinigus.PureMaps/a89ff11007bd1eecec38e65eb346da0d/screenshots/image-3_orig.png"
+   ]
+  },
+  "io.github.fovty.HushMic": {
+   "strona": "https://hushmic.org",
+   "kod": "https://github.com/Fovty/HushMic",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/fovty.HushMic/f763e50e71b5ca39304b9356b7750b69/screenshots/image-1_624x447@1.png",
+    "https://dl.flathub.org/media/io/github/fovty.HushMic/f763e50e71b5ca39304b9356b7750b69/screenshots/image-2_624x447@1.png",
+    "https://dl.flathub.org/media/io/github/fovty.HushMic/f763e50e71b5ca39304b9356b7750b69/screenshots/image-3_624x447@1.png",
+    "https://dl.flathub.org/media/io/github/fovty.HushMic/f763e50e71b5ca39304b9356b7750b69/screenshots/image-4_624x447@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17746,6 +17854,96 @@
    "haslo": "Aplikacja z czasem modlitwy",
    "opis": "Wyświetla i odtwarza dźwięk przypominający o modlitwach. Czas pobierany jest z internetowego źródła w Turcji. Nie używa mikrofonu.",
    "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.fovty.HushMic": {
+   "haslo": "Usuwa szumy z mikrofonu",
+   "opis": "HushMic usuwa dźwięki tła, takie jak stukot klawiatury czy hałas uliczny, pozostawiając naturalny głos. Dostępny jest jako dodatkowy mikrofon w systemie, który można wybrać w aplikacjach do rozmów, gier czy nagrywania. Umożliwia podgląd i regulację poziomu redukcji szumów.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "fdroid:com.droidspaces.app": {
+   "haslo": "Uruchamia pełne dystrybucje Linuksa na telefonie",
+   "opis": "Droidspaces pozwala uruchomić kontenery z pełnymi systemami Linux (systemd, OpenRC itp.) na zrootowanym telefonie Android. Nie wymaga emulacji ani maszyny wirtualnej, więc programy działają z natywną prędkością. Jedyny binarny plik ma około 450 KB.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "fdroid:io.github.jqssun.helium": {
+   "haslo": "Bezpieczna przeglądarka oparta na Chromium",
+   "opis": "Titanium to otwarta przeglądarka internetowa, która obsługuje rozszerzenia z Chrome Web Store, Opera Add-ons i Microsoft Edge Add-ons. Działa szybko i natywnie, a dodatkowe funkcje są modularne. Umożliwia instalację rozszerzeń z plików CRX lub ZIP.",
+   "kategoria": "Internet i przeglądarki",
+   "zamiennik": ""
+  },
+  "flathub:net.sourceforge.Klavaro": {
+   "haslo": "Trening pisania na klawiaturze",
+   "opis": "Klavaro to program do nauki pisania na klawiaturze, który obsługuje dowolne układy klawiszy. Pozwala tworzyć i zapisywać nowe układy oraz śledzić postępy. Interfejs jest prosty, a dostępne są wykresy postępów i ranking online.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:io.liri.Text": {
+   "haslo": "Prosty edytor tekstu z podświetlaniem składni",
+   "opis": "Liri Text to edytor tekstu oparty na Material Design, przeznaczony do notatek, pisania dokumentów i szybkiego kodowania. Obsługuje podświetlanie składni dla wielu języków programowania. Interfejs jest minimalistyczny i przyjazny użytkownikowi.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:io.github.kalaksi.Lightkeeper": {
+   "haslo": "Zarządzanie serwerami przez SSH",
+   "opis": "Lightkeeper to narzędzie do monitorowania i zarządzania serwerami, działające bezpośrednio przez SSH. Umożliwia konfigurację i kontrolę serwerów zdalnych oraz obsługuje protokół MCP.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:io.github.phastmike.tags": {
+   "haslo": "Kolorowanie logów według tagów",
+   "opis": "Tags pozwala tworzyć tagi z kolorami i przypisywać je do logów lub plików tekstowych. Obsługuje wyrażenia regularne i wrażliwość na wielkość liter. Umożliwia łatwe przeglądanie linii z tymi samymi tagami.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.OkuBrowser.oku": {
+   "haslo": "Przeglądarka z decentralizowanym zakresem treści",
+   "opis": "Oku to przeglądarka, która pozwala na przeglądanie tradycyjnych stron oraz tworzenie i udostępnianie treści w sieci peer‑to‑peer. Użytkownicy mogą odkrywać zawartość bez centralnych korporacji, wspierając prywatność i wolność wypowiedzi.",
+   "kategoria": "Internet i przeglądarki",
+   "zamiennik": ""
+  },
+  "flathub:se.trixon.Mapollage": {
+   "haslo": "Tworzy pliki KML z geotagowanymi zdjęciami",
+   "opis": "Mapollage pozwala zbudować pliki KML, które można otworzyć w Google Earth. Umożliwia ustawienie folderów, ścieżek, znaczników i opisów oraz dołączanie zdjęć. Jest przydatny dla osób chcących wizualizować miejsca, w których zostały zrobione zdjęcia.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:com.github.birros.WebArchives": {
+   "haslo": "Przegląda archiwa internetowe offline",
+   "opis": "WebArchives pozwala otwierać i przeglądać miliony artykułów z Wikipedii i Wikisource bez połączenia z internetem. Obsługuje tryb nocny, wyszukiwanie, zakładki i wiele okien. Ułatwia czytanie treści offline.",
+   "kategoria": "Czytanie",
+   "zamiennik": ""
+  },
+  "flathub:io.github.erenseymen.android-tv-remote": {
+   "haslo": "Steruje Android TV z komputera Linux",
+   "opis": "TV Remote umożliwia zdalne sterowanie telewizorem Android z pulpitu Linux. Znajduje urządzenia w sieci, paruje je PIN-em i wysyła polecenia z niskim opóźnieniem. Działa podobnie do oficjalnej aplikacji Google TV Remote.",
+   "kategoria": "Komunikacja",
+   "zamiennik": "Google TV Remote"
+  },
+  "flathub:io.github.dlippok.photometric-viewer": {
+   "haslo": "Wyświetla i edytuje pliki fotometryczne",
+   "opis": "Photometry pokazuje krzywe rozkładu światła i metadane plików IESNA i EULUMDAT, które opisują dystrybucję światła lamp. Umożliwia edycję zawartości pliku i podgląd danych. Przydatne w projektowaniu oświetlenia i grafice 3D.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:app.devsuite.Schemes": {
+   "haslo": "Tworzy schematy podświetlania kodu",
+   "opis": "Schemes pozwala tworzyć własne style podświetlania składni dla aplikacji opartych na GtkSourceView, np. Builder czy Text Editor. Umożliwia dostosowanie kolorów i czcionek w edytorach tekstu.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": ""
+  },
+  "flathub:org.vim.Vim": {
+   "haslo": "Zaawansowany edytor tekstu",
+   "opis": "Vim to konfigurowalny edytor tekstu, który obsługuje tryb wierszy i poleceń. Może służyć do pisania kodu, edycji plików konfiguracyjnych czy tworzenia e‑maili. Dostarcza wiele skrótów klawiszowych i wtyczek.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:io.github.rinigus.PureMaps": {
+   "haslo": "Mapy i nawigacja offline",
+   "opis": "Pure Maps wyświetla mapy wektorowe i rastrowe oraz oferuje nawigację. Może korzystać z usług online lub, przy użyciu OSM Scout Server, działać całkowicie offline. Jest przydatny dla osób podróżujących bez dostępu do internetu.",
+   "kategoria": "Mapy i podróże",
    "zamiennik": ""
   }
  }
