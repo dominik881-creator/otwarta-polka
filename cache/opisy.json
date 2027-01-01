@@ -9621,6 +9621,188 @@
     "https://dl.flathub.org/media/io/github/fovty.HushMic/f763e50e71b5ca39304b9356b7750b69/screenshots/image-3_624x447@1.png",
     "https://dl.flathub.org/media/io/github/fovty.HushMic/f763e50e71b5ca39304b9356b7750b69/screenshots/image-4_624x447@1.png"
    ]
+  },
+  "de.zwarf.picplanner": {
+   "strona": "https://gitlab.com/Zwarf/picplanner",
+   "kod": "https://gitlab.com/Zwarf/picplanner",
+   "screens": [
+    "https://dl.flathub.org/media/de/zwarf/picplanner/07cb00dd7909ea397facfb99b2434855/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/de/zwarf/picplanner/07cb00dd7909ea397facfb99b2434855/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/de/zwarf/picplanner/07cb00dd7909ea397facfb99b2434855/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/de/zwarf/picplanner/07cb00dd7909ea397facfb99b2434855/screenshots/image-4_624x351@1.png"
+   ]
+  },
+  "io.github.IshuSinghSE.aurynk": {
+   "strona": "https://github.com/IshuSinghSE/aurynk",
+   "kod": "https://github.com/IshuSinghSE/aurynk",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/IshuSinghSE.aurynk/8620b3c47017b31eda5b709b5184a03c/screenshots/image-1_624x350@1.png",
+    "https://dl.flathub.org/media/io/github/IshuSinghSE.aurynk/8620b3c47017b31eda5b709b5184a03c/screenshots/image-2_624x350@1.png",
+    "https://dl.flathub.org/media/io/github/IshuSinghSE.aurynk/8620b3c47017b31eda5b709b5184a03c/screenshots/image-3_624x350@1.png"
+   ]
+  },
+  "io.github.gimletlove.imagecompare": {
+   "strona": "https://github.com/gimletlove/imagecompare",
+   "kod": "https://github.com/gimletlove/imagecompare",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/gimletlove.imagecompare/d3423fbd2d835fc06f7b96d74b4c52a7/screenshots/image-1_624x448@1.png",
+    "https://dl.flathub.org/media/io/github/gimletlove.imagecompare/d3423fbd2d835fc06f7b96d74b4c52a7/screenshots/image-2_624x448@1.png",
+    "https://dl.flathub.org/media/io/github/gimletlove.imagecompare/d3423fbd2d835fc06f7b96d74b4c52a7/screenshots/image-3_624x448@1.png",
+    "https://dl.flathub.org/media/io/github/gimletlove.imagecompare/d3423fbd2d835fc06f7b96d74b4c52a7/screenshots/image-4_624x448@1.png"
+   ]
+  },
+  "com.ktechpit.colorsmith": {
+   "strona": "https://ktechpit.com/USS/public/product.php?slug=colorsmith",
+   "kod": "https://github.com/keshavbhatt/ColorSmith",
+   "screens": [
+    "https://dl.flathub.org/media/com/ktechpit/colorsmith/06b9f3e005eaebb92491ce8d1383fecf/screenshots/image-1_624x426@1.png",
+    "https://dl.flathub.org/media/com/ktechpit/colorsmith/06b9f3e005eaebb92491ce8d1383fecf/screenshots/image-2_624x332@1.png",
+    "https://dl.flathub.org/media/com/ktechpit/colorsmith/06b9f3e005eaebb92491ce8d1383fecf/screenshots/image-3_624x374@1.png",
+    "https://dl.flathub.org/media/com/ktechpit/colorsmith/06b9f3e005eaebb92491ce8d1383fecf/screenshots/image-4_624x332@1.png"
+   ]
+  },
+  "net.sourceforge.artha.Artha": {
+   "strona": "https://artha.sourceforge.net",
+   "kod": "https://sourceforge.net/p/artha/code/",
+   "screens": [
+    "https://dl.flathub.org/media/net/sourceforge/artha.Artha/3684d80d4a788684c8edf916e50bd3a6/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/net/sourceforge/artha.Artha/3684d80d4a788684c8edf916e50bd3a6/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/net/sourceforge/artha.Artha/3684d80d4a788684c8edf916e50bd3a6/screenshots/image-3_orig.png",
+    "https://dl.flathub.org/media/net/sourceforge/artha.Artha/3684d80d4a788684c8edf916e50bd3a6/screenshots/image-4_orig.png"
+   ]
+  },
+  "com.yktoo.ymuse": {
+   "strona": "https://yktoo.com/en/software/ymuse/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/yktoo/ymuse/109650bdc34a63ef89b19979b60aa1a8/screenshots/image-1_624x418@1.png"
+   ]
+  },
+  "net.zdechov.app.C-evo": {
+   "strona": "https://app.zdechov.net/c-evo/",
+   "kod": "https://app.zdechov.net/c-evo/browser",
+   "screens": [
+    "https://dl.flathub.org/media/net/zdechov/app.C-evo/9ca1c1b88aebfbc9cd5669cf49cbf0dd/screenshots/image-1_624x321@1.png",
+    "https://dl.flathub.org/media/net/zdechov/app.C-evo/9ca1c1b88aebfbc9cd5669cf49cbf0dd/screenshots/image-2_624x321@1.png",
+    "https://dl.flathub.org/media/net/zdechov/app.C-evo/9ca1c1b88aebfbc9cd5669cf49cbf0dd/screenshots/image-3_624x321@1.png",
+    "https://dl.flathub.org/media/net/zdechov/app.C-evo/9ca1c1b88aebfbc9cd5669cf49cbf0dd/screenshots/image-4_624x351@1.png"
+   ]
+  },
+  "io.github.rinigus.OSMScoutServer": {
+   "strona": "https://rinigus.github.io/osmscout-server",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/rinigus.OSMScoutServer/71aaee61a3d148fab21e9e880a872e5b/screenshots/image-1_624x731@1.png",
+    "https://dl.flathub.org/media/io/github/rinigus.OSMScoutServer/71aaee61a3d148fab21e9e880a872e5b/screenshots/image-2_624x731@1.png",
+    "https://dl.flathub.org/media/io/github/rinigus.OSMScoutServer/71aaee61a3d148fab21e9e880a872e5b/screenshots/image-3_624x731@1.png"
+   ]
+  },
+  "page.codeberg.dudenix.escritoire": {
+   "strona": "https://codeberg.org/dudenix/escritoire",
+   "kod": "https://codeberg.org/dudenix/escritoire",
+   "screens": [
+    "https://dl.flathub.org/media/page/codeberg/dudenix.escritoire/2fcbd7856febe7fa4d91b36260fb97a0/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/page/codeberg/dudenix.escritoire/2fcbd7856febe7fa4d91b36260fb97a0/screenshots/image-2_orig.png",
+    "https://dl.flathub.org/media/page/codeberg/dudenix.escritoire/2fcbd7856febe7fa4d91b36260fb97a0/screenshots/image-3_orig.png"
+   ]
+  },
+  "eu.vcmi.VCMI": {
+   "strona": "https://vcmi.eu/",
+   "kod": "https://github.com/vcmi/vcmi",
+   "screens": [
+    "https://dl.flathub.org/media/eu/vcmi/VCMI/d9ecc08cc5eed7f1efa6db3fe9ee173e/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/eu/vcmi/VCMI/d9ecc08cc5eed7f1efa6db3fe9ee173e/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/eu/vcmi/VCMI/d9ecc08cc5eed7f1efa6db3fe9ee173e/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/eu/vcmi/VCMI/d9ecc08cc5eed7f1efa6db3fe9ee173e/screenshots/image-4_624x351@1.png"
+   ]
+  },
+  "io.github.hugomg.xjump-sdl": {
+   "strona": "https://github.com/hugomg/xjump-sdl",
+   "kod": "https://github.com/hugomg/xjump-sdl",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/hugomg.xjump-sdl/85d8c3ed33cc0cd577e7c87f2d0031e5/screenshots/image-1_orig.png",
+    "https://dl.flathub.org/media/io/github/hugomg.xjump-sdl/85d8c3ed33cc0cd577e7c87f2d0031e5/screenshots/image-2_orig.png"
+   ]
+  },
+  "com.github.philip_scott.spice-up": {
+   "strona": "https://github.com/Philip-Scott/Spice-up",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/com/github/philip_scott.spice-up/c7010cfa4ed6106352d7ad3cfd1fd8d1/screenshots/image-1_624x367@1.png",
+    "https://dl.flathub.org/media/com/github/philip_scott.spice-up/c7010cfa4ed6106352d7ad3cfd1fd8d1/screenshots/image-2_624x358@1.png",
+    "https://dl.flathub.org/media/com/github/philip_scott.spice-up/c7010cfa4ed6106352d7ad3cfd1fd8d1/screenshots/image-3_624x387@1.png",
+    "https://dl.flathub.org/media/com/github/philip_scott.spice-up/c7010cfa4ed6106352d7ad3cfd1fd8d1/screenshots/image-4_624x389@1.png"
+   ]
+  },
+  "org.gottcode.CuteMaze": {
+   "strona": "https://gottcode.org/cutemaze/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/gottcode/CuteMaze/e0d7dac8390344d623df5cc0a37be5b5/screenshots/image-1_orig.png"
+   ]
+  },
+  "org.manasource.Mana": {
+   "strona": "https://manasource.org/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/manasource/Mana/486b736ff8f0aedf6b4eadc38c385a4a/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/org/manasource/Mana/486b736ff8f0aedf6b4eadc38c385a4a/screenshots/image-2_624x351@1.png"
+   ]
+  },
+  "net.blockattack.game": {
+   "strona": "https://blockattack.net",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/net/blockattack/game/b5cee96eeadb2a6658def7f81a829d42/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/net/blockattack/game/b5cee96eeadb2a6658def7f81a829d42/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/net/blockattack/game/b5cee96eeadb2a6658def7f81a829d42/screenshots/image-3_624x351@1.png"
+   ]
+  },
+  "com.ktechpit.olivia": {
+   "strona": "https://ktechpit.com/USS/public/product.php?slug=olivia",
+   "kod": "https://github.com/keshavbhatt/olivia",
+   "screens": [
+    "https://dl.flathub.org/media/com/ktechpit/olivia/4f34df07386771ad88bf6f17f02e449d/screenshots/image-1_624x351@1.png",
+    "https://dl.flathub.org/media/com/ktechpit/olivia/4f34df07386771ad88bf6f17f02e449d/screenshots/image-2_624x351@1.png",
+    "https://dl.flathub.org/media/com/ktechpit/olivia/4f34df07386771ad88bf6f17f02e449d/screenshots/image-3_624x351@1.png",
+    "https://dl.flathub.org/media/com/ktechpit/olivia/4f34df07386771ad88bf6f17f02e449d/screenshots/image-4_624x351@1.png"
+   ]
+  },
+  "io.github.asulwer.rquickshare": {
+   "strona": "https://github.com/asulwer/rquickshare",
+   "kod": "https://github.com/asulwer/rquickshare",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/asulwer.rquickshare/8060fee97c1c9da5ec540200692f2eb6/screenshots/image-1_624x416@1.png"
+   ]
+  },
+  "io.github.thevolecitor.beatboss": {
+   "strona": "https://beatboss.thevolecitor.qzz.io/",
+   "kod": "https://github.com/TheVolecitor/BeatBoss",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/thevolecitor.beatboss/32d7376c1387c0028d73e97dc1767051/screenshots/image-1_624x319@1.png",
+    "https://dl.flathub.org/media/io/github/thevolecitor.beatboss/32d7376c1387c0028d73e97dc1767051/screenshots/image-2_624x320@1.png",
+    "https://dl.flathub.org/media/io/github/thevolecitor.beatboss/32d7376c1387c0028d73e97dc1767051/screenshots/image-3_624x320@1.png",
+    "https://dl.flathub.org/media/io/github/thevolecitor.beatboss/32d7376c1387c0028d73e97dc1767051/screenshots/image-4_624x321@1.png"
+   ]
+  },
+  "com.hihusky.wavora": {
+   "strona": "https://github.com/ming2k/wavora",
+   "kod": "https://github.com/ming2k/wavora",
+   "screens": [
+    "https://dl.flathub.org/media/com/hihusky/wavora/66aba4f657810cd1726ff595146e54a6/screenshots/image-1_624x406@1.png",
+    "https://dl.flathub.org/media/com/hihusky/wavora/66aba4f657810cd1726ff595146e54a6/screenshots/image-2_624x449@1.png",
+    "https://dl.flathub.org/media/com/hihusky/wavora/66aba4f657810cd1726ff595146e54a6/screenshots/image-3_624x407@1.png",
+    "https://dl.flathub.org/media/com/hihusky/wavora/66aba4f657810cd1726ff595146e54a6/screenshots/image-4_624x435@1.png"
+   ]
+  },
+  "io.github.ali3nated0.RateMe": {
+   "strona": "https://ali3nated0.github.io/RateMe/",
+   "kod": "https://github.com/ALi3naTEd0/RateMe",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/ali3nated0.RateMe/9cc948508de8071ce56d09c63e732a5b/screenshots/image-1_624x390@1.png",
+    "https://dl.flathub.org/media/io/github/ali3nated0.RateMe/9cc948508de8071ce56d09c63e732a5b/screenshots/image-2_624x390@1.png",
+    "https://dl.flathub.org/media/io/github/ali3nated0.RateMe/9cc948508de8071ce56d09c63e732a5b/screenshots/image-3_624x390@1.png"
+   ]
   }
  },
  "opisy": {
@@ -17944,6 +18126,126 @@
    "haslo": "Mapy i nawigacja offline",
    "opis": "Pure Maps wyświetla mapy wektorowe i rastrowe oraz oferuje nawigację. Może korzystać z usług online lub, przy użyciu OSM Scout Server, działać całkowicie offline. Jest przydatny dla osób podróżujących bez dostępu do internetu.",
    "kategoria": "Mapy i podróże",
+   "zamiennik": ""
+  },
+  "flathub:com.ktechpit.olivia": {
+   "haslo": "Odtwarzacz muzyki z internetem i lokalnymi plikami",
+   "opis": "Odtwarzacz muzyki dla Linuxa, łączy muzykę z internetu, własne pliki MP3/FLAC, synchronizowane teksty i wizualizator. Po odtworzeniu jednej piosenki, system automatycznie odtwarza kolejne podobne utwory. Brak wymagań konta online.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.asulwer.rquickshare": {
+   "haslo": "Udostępnianie plików z Androidem na Linuxa",
+   "opis": "Aplikacja obsługuje protokół Quick Share, dzięki czemu można wysyłać i odbierać pliki, linki oraz teksty między Androidem a komputerem przez Wi‑Fi lub Bluetooth. Otrzymywane pliki pojawiają się w powiadomieniu, a aplikacja działa w zasobniku systemowym.",
+   "kategoria": "Narzędzia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.thevolecitor.beatboss": {
+   "haslo": "Modularny odtwarzacz muzyki na wielu platformach",
+   "opis": "Odtwarzacz muzyki napisan w Dart/Flutter, oferuje 5 adaptacyjnych motywów i możliwość podłączenia serwerów takich jak Navidrome czy Jellyfin. Umożliwia odkrywanie muzyki z czterech głównych sklepów bez logowania oraz instalację dodatków serwerowych i wtyczek JS.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:com.hihusky.wavora": {
+   "haslo": "Lokalny odtwarzacz muzyki z wizualizacją",
+   "opis": "Odtwarzacz, który odtwarza muzykę z lokalnych folderów i wyświetla audio‑reaktywny ekran. Skanuje katalogi, zapisuje ulubione i nie wymaga konta online.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:io.github.ali3nated0.RateMe": {
+   "haslo": "Ocena albumów i utworów muzycznych",
+   "opis": "Aplikacja pozwala oceniać każdy utwór w albumie od 1 do 10, a następnie oblicza średnią albumu. Można przeszukiwać Apple Music i Deezer bez konta, a także importować linki z Spotify czy Bandcamp. Lista ocen i notatki można eksportować jako obraz.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": ""
+  },
+  "flathub:de.zwarf.picplanner": {
+   "haslo": "Planowanie miejsc i czasu na zdjęcia",
+   "opis": "Program oblicza pozycję słońca, księżyca i drogi Mlecznej, aby pomóc fotografom wybrać najlepszy moment i miejsce na zdjęcia. Umożliwia planowanie zdjęć krajobrazowych przed wyjazdem.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:io.github.IshuSinghSE.aurynk": {
+   "haslo": "Narzędzie do podłączania i odtwarzania ekranów Androida",
+   "opis": "Aplikacja pozwala na bezprzewodowe parowanie z urządzeniami Android przez ADB i QR code oraz na mirroring ekranu przy użyciu scrcpy. Ma natywny interfejs GTK4, integrację z zasobnikiem i możliwość robienia zrzutów ekranu.",
+   "kategoria": "System",
+   "zamiennik": ""
+  },
+  "flathub:io.github.gimletlove.imagecompare": {
+   "haslo": "Porównywanie obrazów obok siebie",
+   "opis": "Pozwala na porównywanie dwóch lub więcej obrazów w trybie obok siebie lub w stosie, z synchronizacją zoomu i przesuwania. Generuje mapę ciepła, aby zobaczyć różnice między wersjami, np. przy kompresji czy edycji.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": ""
+  },
+  "flathub:com.ktechpit.colorsmith": {
+   "haslo": "Wybieranie i zarządzanie kolorami",
+   "opis": "ColorSmith pozwala wybrać kolor z ekranu, zobaczyć jego kod hex, RGB, HSL, HSV i CMYK oraz stworzyć paletę. Umożliwia generowanie gradientów CSS i sprawdzanie kontrastu tekstu. Jest przydatny dla projektantów i programistów stron.",
+   "kategoria": "Grafika i zdjęcia",
+   "zamiennik": "Adobe Color"
+  },
+  "flathub:net.sourceforge.artha.Artha": {
+   "haslo": "Offlineowy synonimiczny słownik",
+   "opis": "Artha to darmowy słownik oparty na WordNet, który działa offline. Pozwala na szybkie wyszukiwanie synonimów, antonimów i definicji przy pomocy skrótu klawiszowego. Jest przydatny dla pisarzy i uczących się języka.",
+   "kategoria": "Nauka i edukacja",
+   "zamiennik": "WordWeb Pro"
+  },
+  "flathub:com.yktoo.ymuse": {
+   "haslo": "Klient do odtwarzania muzyki na serwerze",
+   "opis": "Ymuse to prosty interfejs GTK dla Music Player Daemon, który pozwala na odtwarzanie muzyki zdalnie. Umożliwia przeglądanie biblioteki, tworzenie playlist i sterowanie odtwarzaniem. Jest przeznaczony dla użytkowników Linuksa, którzy chcą kontrolować MPD z pulpitu.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": "MPD Client"
+  },
+  "flathub:net.zdechov.app.C-evo": {
+   "haslo": "Strategia na wyścig czasu",
+   "opis": "C-evo to gra turowa o budowaniu imperium, obejmująca eksplorację, rozwój przemysłu i dyplomację. Gracz zarządza cywilizacją przez tysiące lat, podejmując decyzje taktyczne i polityczne. Gra wyróżnia się głęboką sztuczną inteligencją i rozbudowanymi zasadami.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:io.github.rinigus.OSMScoutServer": {
+   "haslo": "Serwer map offline",
+   "opis": "OSM Scout Server dostarcza kafelki map, wyszukiwanie adresów i trasy. Pozwala na działanie offline, jeśli zainstalowany jest serwer i klient map. Obsługuje aplikacje takie jak Pure Maps i modRana. Jest przydatny dla osób potrzebujących map bez dostępu do internetu.",
+   "kategoria": "Mapy i podróże",
+   "zamiennik": ""
+  },
+  "flathub:page.codeberg.dudenix.escritoire": {
+   "haslo": "Tworzenie listów zgodnych z normą",
+   "opis": "Escritoire umożliwia pisanie listów w formacie DIN 5008, wybór stylu i automatyczne formatowanie. Zawiera książkę adresową i obsługuje różne adresy nadawcy. Jest przydatny dla osób piszących formalne korespondencje.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:eu.vcmi.VCMI": {
+   "haslo": "Silnik do gry Heroes of Might and Magic III",
+   "opis": "VCMI to otwarty silnik, który pozwala grać w klasyczną grę Heroes of Might and Magic III na nowoczesnych systemach. Obsługuje pełne mechaniki gry, sztuczną inteligencję i modowanie. Jest przeznaczony dla fanów retro strategii.",
+   "kategoria": "Gry",
+   "zamiennik": "Heroes of Might and Magic III"
+  },
+  "flathub:io.github.hugomg.xjump-sdl": {
+   "haslo": "Gra platformowa z upadaniem",
+   "opis": "Xjump to gra, w której gracz skacze po platformach w spadającej wieży. Każdy poziom wymaga szybkich reakcji, aby uniknąć upadku. Jest to odtworzenie klasycznej gry Xjump, dostępne na Linuksie.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:com.github.philip_scott.spice-up": {
+   "haslo": "Twórz proste i estetyczne prezentacje",
+   "opis": "Spice-Up pozwala tworzyć prezentacje z gotowymi szablonami lub od zera. Umożliwia dodawanie wzorów tła i kolorów, a także eksport do PDF. Idealny dla osób potrzebujących szybkiego narzędzia do wizualizacji pomysłów.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": "LibreOffice Impress"
+  },
+  "flathub:org.gottcode.CuteMaze": {
+   "haslo": "Gra logiczna w labiryncie",
+   "opis": "CuteMaze to prosta gra z widokiem z góry, w której generowane są losowe labirynty. Gracz przemierza labirynt, zbierając cele (np. serka). Wygrywa, gdy wszystkie cele zostaną odnalezione.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:org.manasource.Mana": {
+   "haslo": "Klient MMORPG 2D",
+   "opis": "The Mana Client umożliwia granie w The Mana World i podobne gry online oparte na serwerach tmwAthena lub Manaserv. Gra wykorzystuje grafikę 2D i oferuje duży, otwarty świat.",
+   "kategoria": "Gry",
+   "zamiennik": ""
+  },
+  "flathub:net.blockattack.game": {
+   "haslo": "Szybka gra typu match‑3",
+   "opis": "Block Attack – Rise of the Blocks toczy się w stylu Tetris Attack, ale z szybszym tempem. Gracz musi szybko łączyć bloki, aby tworzyć łańcuchy, zanim spadną kolejne elementy.",
+   "kategoria": "Gry",
    "zamiennik": ""
   }
  }
