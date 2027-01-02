@@ -9803,6 +9803,43 @@
     "https://dl.flathub.org/media/io/github/ali3nated0.RateMe/9cc948508de8071ce56d09c63e732a5b/screenshots/image-2_624x390@1.png",
     "https://dl.flathub.org/media/io/github/ali3nated0.RateMe/9cc948508de8071ce56d09c63e732a5b/screenshots/image-3_624x390@1.png"
    ]
+  },
+  "app.comaps.comaps": {
+   "strona": "https://comaps.app",
+   "kod": "https://codeberg.org/comaps/comaps",
+   "screens": [
+    "https://dl.flathub.org/media/app/comaps/comaps/c6ee674c1f68b4138b96582c1c7cfda7/screenshots/image-1_624x458@1.png",
+    "https://dl.flathub.org/media/app/comaps/comaps/c6ee674c1f68b4138b96582c1c7cfda7/screenshots/image-2_624x458@1.png",
+    "https://dl.flathub.org/media/app/comaps/comaps/c6ee674c1f68b4138b96582c1c7cfda7/screenshots/image-3_624x458@1.png",
+    "https://dl.flathub.org/media/app/comaps/comaps/c6ee674c1f68b4138b96582c1c7cfda7/screenshots/image-4_624x458@1.png"
+   ]
+  },
+  "io.github.nokse22.Exhibit": {
+   "strona": "https://github.com/Nokse22/Exhibit",
+   "kod": "https://github.com/Nokse22/Exhibit",
+   "screens": [
+    "https://dl.flathub.org/media/io/github/nokse22.Exhibit/3aadeee82414eeff52b10205a669f64a/screenshots/image-1_624x443@1.png",
+    "https://dl.flathub.org/media/io/github/nokse22.Exhibit/3aadeee82414eeff52b10205a669f64a/screenshots/image-2_624x443@1.png",
+    "https://dl.flathub.org/media/io/github/nokse22.Exhibit/3aadeee82414eeff52b10205a669f64a/screenshots/image-3_624x443@1.png",
+    "https://dl.flathub.org/media/io/github/nokse22.Exhibit/3aadeee82414eeff52b10205a669f64a/screenshots/image-4_624x443@1.png"
+   ]
+  },
+  "org.gottcode.Tanglet": {
+   "strona": "https://gottcode.org/tanglet/",
+   "kod": "",
+   "screens": [
+    "https://dl.flathub.org/media/org/gottcode/Tanglet/e900fbf7420ec24efe5e723d29387552/screenshots/image-1_orig.png"
+   ]
+  },
+  "page.codeberg.libre_menu_editor.LibreMenuEditor": {
+   "strona": "https://codeberg.org/libre-menu-editor/libre-menu-editor",
+   "kod": "https://codeberg.org/libre-menu-editor/libre-menu-editor",
+   "screens": [
+    "https://dl.flathub.org/media/page/codeberg/libre_menu_editor.LibreMenuEditor/cebb3cb97982b509aaed8ae1910a279e/screenshots/image-1_624x435@1.png",
+    "https://dl.flathub.org/media/page/codeberg/libre_menu_editor.LibreMenuEditor/cebb3cb97982b509aaed8ae1910a279e/screenshots/image-2_624x435@1.png",
+    "https://dl.flathub.org/media/page/codeberg/libre_menu_editor.LibreMenuEditor/cebb3cb97982b509aaed8ae1910a279e/screenshots/image-3_624x435@1.png",
+    "https://dl.flathub.org/media/page/codeberg/libre_menu_editor.LibreMenuEditor/cebb3cb97982b509aaed8ae1910a279e/screenshots/image-4_624x435@1.png"
+   ]
   }
  },
  "opisy": {
@@ -18247,6 +18284,24 @@
    "opis": "Block Attack – Rise of the Blocks toczy się w stylu Tetris Attack, ale z szybszym tempem. Gracz musi szybko łączyć bloki, aby tworzyć łańcuchy, zanim spadną kolejne elementy.",
    "kategoria": "Gry",
    "zamiennik": ""
+  },
+  "fdroid:com.chethan616.clearpdf": {
+   "haslo": "Zbiór PDF, notatek i list w jednym miejscu",
+   "opis": "Artefact pozwala przechowywać i przeglądać pliki PDF, notatki, listy zadań oraz nagrania głosowe w jednym interfejsie. Nie wymaga konta ani reklam, wszystko pozostaje na telefonie. Umożliwia filtrowanie, przypinanie i edycję PDF‑ów bezpośrednio w aplikacji.",
+   "kategoria": "Biuro i notatki",
+   "zamiennik": ""
+  },
+  "flathub:app.comaps.comaps": {
+   "haslo": "Offline mapy bez reklam i śledzenia",
+   "opis": "CoMaps oferuje darmowe mapy offline oparte na OpenStreetMap, przeznaczone dla podróżników, turystów i rowerzystów. Aplikacja nie gromadzi danych i nie wyświetla reklam. Wersja Linux jest wciąż rozwijana, ale działa na wszystkich głównych dystrybucjach.",
+   "kategoria": "Mapy i podróże",
+   "zamiennik": ""
+  },
+  "fdroid:org.xbmc.kodi": {
+   "haslo": "Odtwarzacz multimedialny z funkcją biblioteki",
+   "opis": "Kodi umożliwia odtwarzanie najpopularniejszych formatów audio i wideo oraz tworzenie biblioteki z okładkami i opisami. Obsługuje odtwarzanie z sieci i z lokalnych nośników. Aplikacja jest darmowa i otwarto‑źródłowa.",
+   "kategoria": "Muzyka i wideo",
+   "zamiennik": "VLC"
   }
  }
 }
